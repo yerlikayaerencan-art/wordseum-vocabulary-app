@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AssemblyName>Wordseum</AssemblyName>
+    <RootNamespace>DillerCemberi</RootNamespace>
+    <Version>3.4.0</Version>
+    <Product>Wordseum</Product>
+    <AssemblyTitle>Wordseum</AssemblyTitle>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <DebugType>none</DebugType>
+    <NoWarn>$(NoWarn);CS0649</NoWarn>
+    <GenerateSupportedRuntime>true</GenerateSupportedRuntime>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <AutomaticallyUseReferenceAssemblyPackages>false</AutomaticallyUseReferenceAssemblyPackages>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <!-- Kelime verisi ve çeviriler Mac sürümüyle ortaktır. -->
+    <Ortak Condition="'$(Ortak)' == ''">../mac</Ortak>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Checks)' == 'true'"><DefineConstants>$(DefineConstants);CHECKS</DefineConstants><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src/*.cs" />
+    <None Include="$(Ortak)/Data/*.tsv;$(Ortak)/Data/advanced.json;$(Ortak)/Data/hsk?.json;$(Ortak)/Data/textbook-lessons*.json;$(Ortak)/Shared/Diller/ceviri.tsv;Veri/*" LinkBase="Veri" CopyToOutputDirectory="PreserveNewest" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Speech" />
+    <EmbeddedResource Include="app.ico" LogicalName="app.ico" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net48" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,8652 @@
+A1	'm	fiil
+A1	're	fiil
+A1	's	fiil
+A1	a	belirleyici
+A1	a.m.	zarf
+A1	about	zarf · edat
+A1	above	sıfat · zarf · edat
+A1	action	isim
+A1	activity	isim
+A1	actor	isim
+A1	add	fiil
+A1	address	isim · fiil
+A1	afraid	sıfat
+A1	after	zarf · bağlaç · edat
+A1	afternoon	isim
+A1	again	zarf
+A1	age	isim
+A1	ago	zarf
+A1	agree	fiil
+A1	airplane	isim
+A1	airport	isim
+A1	album	isim
+A1	all	zarf · belirleyici · zamir
+A1	all right	sıfat · zarf
+A1	almost	zarf
+A1	alone	sıfat · zarf
+A1	along	zarf · edat
+A1	already	zarf
+A1	also	zarf
+A1	always	zarf
+A1	am	fiil
+A1	an	belirleyici
+A1	and	bağlaç
+A1	angry	sıfat
+A1	animal	isim
+A1	another	belirleyici · zamir
+A1	answer	isim · fiil
+A1	any	belirleyici · zamir
+A1	anybody	zamir
+A1	anyone	zamir
+A1	anything	zamir
+A1	apple	isim
+A1	April	isim
+A1	apron	isim
+A1	are	fiil
+A1	arm	isim · fiil
+A1	around	zarf · edat
+A1	arrive	fiil
+A1	art	isim
+A1	article	isim
+A1	as	bağlaç · edat
+A1	ask	fiil
+A1	at	edat
+A1	August	isim
+A1	aunt	isim
+A1	autumn	isim
+A1	awake	sıfat
+A1	away	zarf
+A1	baby	isim
+A1	back	sıfat · zarf · isim · fiil
+A1	bad	sıfat
+A1	bag	isim
+A1	ball	isim
+A1	banana	isim
+A1	band	isim
+A1	bank	isim · fiil
+A1	bar	isim · fiil
+A1	baseball	isim
+A1	basketball	isim
+A1	bat	isim · fiil
+A1	bath	isim
+A1	bathroom	isim
+A1	be	fiil
+A1	beach	isim
+A1	bean	isim
+A1	bear	isim · fiil
+A1	beautiful	sıfat
+A1	because	bağlaç
+A1	become	fiil
+A1	bed	isim
+A1	bedroom	isim
+A1	bee	isim
+A1	beef	isim
+A1	before	zarf · bağlaç · edat
+A1	begin	fiil
+A1	behind	zarf · edat
+A1	believe	fiil
+A1	bell	isim
+A1	below	zarf · edat
+A1	beside	edat
+A1	best	sıfat · zarf
+A1	better	sıfat · zarf
+A1	between	edat
+A1	bicycle	isim
+A1	big	sıfat
+A1	bike	isim
+A1	bird	isim
+A1	birth	isim
+A1	birthday	isim
+A1	biscuit	isim
+A1	black	sıfat · isim
+A1	blank	sıfat
+A1	block	isim · fiil
+A1	blow	isim · fiil
+A1	blue	sıfat · isim
+A1	board	isim · fiil
+A1	boat	isim
+A1	body	isim
+A1	bone	isim
+A1	book	isim · fiil
+A1	bookstore	isim
+A1	boring	sıfat
+A1	borrow	fiil
+A1	both	zarf · belirleyici · zamir
+A1	bottle	isim · fiil
+A1	bottom	isim
+A1	bowl	isim · fiil
+A1	box	isim
+A1	boy	isim
+A1	boyfriend	isim
+A1	brain	isim
+A1	bread	isim
+A1	break	isim · fiil
+A1	breakfast	isim
+A1	breathe	fiil
+A1	bridge	isim
+A1	bright	sıfat
+A1	bring	fiil
+A1	broken	sıfat
+A1	brother	isim
+A1	brown	sıfat · isim
+A1	brush	isim · fiil
+A1	bucket	isim
+A1	build	fiil
+A1	building	isim
+A1	burger	isim
+A1	bus	isim
+A1	business	isim
+A1	busy	sıfat
+A1	but	bağlaç · edat
+A1	butter	isim
+A1	butterfly	isim
+A1	button	isim
+A1	buy	fiil
+A1	by	edat
+A1	bye	isim
+A1	cafe	isim
+A1	cake	isim
+A1	call	isim · fiil
+A1	camera	isim
+A1	camp	isim · fiil
+A1	can	fiil · isim
+A1	candy	isim
+A1	cap	isim
+A1	car	isim
+A1	card	isim
+A1	care	isim · fiil
+A1	careful	sıfat
+A1	carefully	zarf
+A1	carry	fiil
+A1	cartoon	isim
+A1	case	isim
+A1	cat	isim
+A1	catch	isim · fiil
+A1	CD	isim
+A1	CD player	isim
+A1	celebrate	fiil
+A1	celebration	isim
+A1	chair	isim
+A1	change	isim · fiil
+A1	character	isim
+A1	check	isim · fiil
+A1	cheese	isim
+A1	chicken	isim
+A1	child	isim
+A1	chocolate	isim
+A1	choose	fiil
+A1	church	isim
+A1	cinema	isim
+A1	circle	isim · fiil
+A1	city	isim
+A1	class	isim · fiil
+A1	classmate	isim
+A1	classroom	isim
+A1	clean	sıfat · fiil
+A1	clever	sıfat
+A1	climb	isim · fiil
+A1	clock	isim
+A1	close	sıfat · fiil
+A1	closed	sıfat
+A1	cloth	isim
+A1	clothes	isim
+A1	cloud	isim
+A1	cloudy	sıfat
+A1	club	isim
+A1	coach	isim · fiil
+A1	coat	isim
+A1	code	isim
+A1	coffee	isim
+A1	coke	isim
+A1	cold	sıfat · isim
+A1	collect	fiil
+A1	collection	isim
+A1	college	isim
+A1	color	isim · fiil
+A1	come	fiil
+A1	computer	isim
+A1	concert	isim
+A1	contest	isim · fiil
+A1	conversation	isim
+A1	cook	isim · fiil
+A1	cookie	isim
+A1	cool	sıfat · fiil
+A1	cop	isim
+A1	copy	isim · fiil
+A1	corn	isim
+A1	corner	isim
+A1	correct	sıfat · fiil
+A1	couch	isim
+A1	could	fiil
+A1	course	isim
+A1	cousin	isim
+A1	cover	isim · fiil
+A1	cow	isim
+A1	cream	sıfat · isim
+A1	credit card	isim
+A1	cry	isim · fiil
+A1	culture	isim
+A1	cup	isim
+A1	cut	isim · fiil
+A1	cute	sıfat
+A1	dad	isim
+A1	daddy	isim
+A1	dance	isim · fiil
+A1	dancing	isim
+A1	dark	sıfat
+A1	date	isim · fiil
+A1	daughter	isim
+A1	day	isim
+A1	dear	sıfat · isim
+A1	December	isim
+A1	delicious	sıfat
+A1	describe	fiil
+A1	design	isim · fiil
+A1	desk	isim
+A1	dictionary	isim
+A1	did	fiil
+A1	difference	isim
+A1	different	sıfat
+A1	difficult	sıfat
+A1	dig	isim · fiil
+A1	dining room	isim
+A1	dinner	isim
+A1	dirty	sıfat
+A1	discuss	fiil
+A1	dish	isim
+A1	do	fiil
+A1	doctor	isim
+A1	does	fiil
+A1	dog	isim
+A1	doing	fiil
+A1	doll	isim
+A1	dollar	isim
+A1	door	isim
+A1	down	sıfat · zarf · edat
+A1	drama	isim
+A1	draw	isim · fiil
+A1	dream	isim · fiil
+A1	dress	isim · fiil
+A1	drink	isim · fiil
+A1	drive	isim · fiil
+A1	driver	isim
+A1	drop	isim · fiil
+A1	drum	isim
+A1	dry	sıfat · fiil
+A1	due	sıfat
+A1	DVD	isim
+A1	each	belirleyici · zamir
+A1	each other	zamir
+A1	ear	isim
+A1	early	sıfat · zarf
+A1	easy	sıfat
+A1	eat	fiil
+A1	egg	isim
+A1	eight	sayı
+A1	eighteen	sayı
+A1	eighty	sayı
+A1	either	zarf · bağlaç · belirleyici · zamir
+A1	elementary	sıfat
+A1	eleven	sayı
+A1	else	zarf
+A1	email	fiil · isim
+A1	end	isim · fiil
+A1	engineer	isim · fiil
+A1	enjoy	fiil
+A1	evening	isim
+A1	event	isim
+A1	every	belirleyici
+A1	everybody	zamir
+A1	everyday	sıfat
+A1	everyone	zamir
+A1	everything	zamir
+A1	everywhere	zarf
+A1	example	isim
+A1	excellent	sıfat
+A1	excited	sıfat
+A1	exciting	sıfat
+A1	excuse	isim · fiil
+A1	exercise	isim · fiil
+A1	expensive	sıfat
+A1	eye	isim
+A1	face	isim · fiil
+A1	factory	isim
+A1	fair	sıfat · isim
+A1	fairy	isim
+A1	false	sıfat
+A1	family	isim
+A1	famous	sıfat
+A1	fan	isim
+A1	farm	isim
+A1	farmer	isim
+A1	fast	sıfat · zarf
+A1	fat	sıfat · isim
+A1	father	isim
+A1	favorite	sıfat · isim
+A1	February	isim
+A1	feed	isim · fiil
+A1	feel	isim · fiil
+A1	feeling	isim
+A1	festival	isim
+A1	fever	isim
+A1	field	isim
+A1	fifteen	sayı
+A1	fifty	sayı
+A1	fight	isim · fiil
+A1	file	isim · fiil
+A1	fill	fiil
+A1	find	fiil
+A1	fine	sıfat · zarf · isim · fiil
+A1	finish	isim · fiil
+A1	fire	isim · fiil
+A1	first	sıfat · zarf
+A1	fish	isim · fiil
+A1	fishing	isim
+A1	five	sayı
+A1	flag	isim
+A1	flat	sıfat · zarf · isim
+A1	floor	isim
+A1	flower	isim
+A1	fly	isim · fiil
+A1	focus	isim · fiil
+A1	foggy	sıfat
+A1	following	sıfat · edat
+A1	food	isim
+A1	football	isim
+A1	for	bağlaç · edat
+A1	foreign	sıfat
+A1	foreigner	isim
+A1	forget	fiil
+A1	form	isim · fiil
+A1	forty	sayı
+A1	four	sayı
+A1	fourteen	sayı
+A1	free	sıfat · zarf · fiil
+A1	Friday	isim
+A1	friend	isim
+A1	frog	isim
+A1	from	edat
+A1	front	sıfat · isim
+A1	fruit	isim
+A1	full	sıfat
+A1	fun	sıfat · isim
+A1	funny	sıfat
+A1	future	sıfat · isim
+A1	game	isim
+A1	garbage	isim
+A1	garden	isim
+A1	get	fiil
+A1	ghost	isim
+A1	gift	isim
+A1	girl	isim
+A1	girlfriend	isim
+A1	give	fiil
+A1	glad	sıfat
+A1	glass	isim
+A1	glasses	isim
+A1	go	isim · fiil
+A1	goal	isim
+A1	gold	sıfat · isim
+A1	good	sıfat · isim
+A1	good afternoon	ünlem
+A1	good morning	ünlem
+A1	good night	ünlem
+A1	grade	isim · fiil
+A1	grammar	isim
+A1	grandfather	isim
+A1	grandma	isim
+A1	grandmother	isim
+A1	grandpa	isim
+A1	grandparent	isim
+A1	grape	isim
+A1	grass	isim
+A1	gray	sıfat · isim
+A1	great	sıfat
+A1	green	sıfat · isim
+A1	greet	fiil
+A1	ground	isim · fiil
+A1	group	isim · fiil
+A1	grow	fiil
+A1	guess	isim · fiil
+A1	guest	isim
+A1	guitar	isim
+A1	guy	isim
+A1	habit	isim
+A1	had	fiil
+A1	hair	isim
+A1	haircut	isim
+A1	half	zarf · belirleyici · isim · zamir
+A1	hall	isim
+A1	hamburger	isim
+A1	hand	isim · fiil
+A1	handsome	sıfat
+A1	happen	fiil
+A1	happy	sıfat
+A1	hard	sıfat · zarf
+A1	has	fiil
+A1	hat	isim
+A1	have	fiil
+A1	have to	fiil
+A1	he	zamir
+A1	head	isim · fiil
+A1	headache	isim
+A1	health	isim
+A1	healthy	sıfat
+A1	hear	fiil
+A1	heart	isim
+A1	heavy	sıfat
+A1	hello	isim
+A1	help	isim · fiil
+A1	her	belirleyici · zamir
+A1	here	zarf
+A1	hers	zamir
+A1	hi	ünlem
+A1	hide	fiil
+A1	high	sıfat · zarf
+A1	hill	isim
+A1	him	zamir
+A1	his	belirleyici · zamir
+A1	history	isim
+A1	hobby	isim
+A1	hold	isim · fiil
+A1	hole	isim
+A1	holiday	isim
+A1	home	zarf · isim
+A1	hometown	isim
+A1	homework	isim
+A1	hope	isim · fiil
+A1	horse	isim
+A1	hospital	isim
+A1	hot	sıfat
+A1	hotel	isim
+A1	hour	isim
+A1	house	isim · fiil
+A1	how	zarf
+A1	hungry	sıfat
+A1	hurry	isim · fiil
+A1	hurt	sıfat · fiil
+A1	husband	isim
+A1	I	zamir
+A1	ice	isim
+A1	ice cream	isim
+A1	idea	isim
+A1	ideal	sıfat
+A1	if	bağlaç
+A1	imagine	fiil
+A1	important	sıfat
+A1	in	zarf · edat
+A1	information	isim
+A1	inside	sıfat · zarf · isim · edat
+A1	interested	sıfat
+A1	interesting	sıfat
+A1	Internet	isim
+A1	interview	isim · fiil
+A1	interviewer	isim
+A1	into	edat
+A1	introduce	fiil
+A1	is	fiil
+A1	island	isim
+A1	it	zamir
+A1	item	isim
+A1	its	belirleyici · zamir
+A1	jacket	isim
+A1	January	isim
+A1	jeans	isim
+A1	jet	isim
+A1	jewelry	isim
+A1	job	isim
+A1	join	fiil
+A1	judge	isim · fiil
+A1	juice	isim
+A1	July	isim
+A1	jump	isim · fiil
+A1	June	isim
+A1	just	zarf
+A1	keep	fiil
+A1	key	sıfat · isim
+A1	kick	isim · fiil
+A1	kid	isim · fiil
+A1	kill	fiil
+A1	kind	sıfat · isim
+A1	king	isim
+A1	kiss	isim · fiil
+A1	kitchen	isim
+A1	kite	isim
+A1	knee	isim
+A1	knife	isim
+A1	know	fiil
+A1	lady	isim
+A1	language	isim
+A1	large	sıfat
+A1	last name	isim
+A1	late	sıfat · zarf
+A1	later	sıfat · zarf
+A1	laugh	isim · fiil
+A1	lazy	sıfat
+A1	leader	isim
+A1	leaf	isim
+A1	learn	fiil
+A1	leave	isim · fiil
+A1	left	sıfat · zarf · isim
+A1	leg	isim
+A1	lesson	isim
+A1	let	fiil
+A1	letter	isim
+A1	library	isim
+A1	life	isim
+A1	light	sıfat · isim · fiil
+A1	like	bağlaç · edat · fiil
+A1	lily	isim
+A1	line	isim · fiil
+A1	lion	isim
+A1	list	isim · fiil
+A1	listen	fiil
+A1	little	sıfat · zarf · belirleyici · zamir
+A1	live	sıfat · fiil
+A1	living	sıfat · isim
+A1	living room	isim
+A1	lonely	sıfat
+A1	long	sıfat · zarf
+A1	look	isim · fiil
+A1	lot	zarf · isim · zamir
+A1	love	isim · fiil
+A1	lovely	sıfat
+A1	luck	isim
+A1	lucky	sıfat
+A1	lunch	isim
+A1	machine	isim
+A1	magazine	isim
+A1	mail	isim · fiil
+A1	make	isim · fiil
+A1	man	isim · fiil
+A1	many	belirleyici · zamir
+A1	map	isim
+A1	March	isim
+A1	match	isim · fiil
+A1	math	isim
+A1	matter	isim · fiil
+A1	may	fiil
+A1	May	isim
+A1	maybe	zarf
+A1	me	zamir
+A1	meal	isim
+A1	mean	sıfat · isim · fiil
+A1	meat	isim
+A1	medicine	isim
+A1	meet	fiil
+A1	meeting	isim
+A1	memory	isim
+A1	merry	sıfat
+A1	message	isim
+A1	middle	sıfat · isim
+A1	milk	isim
+A1	mind	isim · fiil
+A1	mine	isim · zamir
+A1	minute	isim
+A1	Miss	isim
+A1	miss	fiil
+A1	mobile	sıfat · isim
+A1	mobile phone	isim
+A1	mom	isim
+A1	moment	isim
+A1	mommy	isim
+A1	Monday	isim
+A1	money	isim
+A1	monkey	isim
+A1	month	isim
+A1	moon	isim
+A1	more	zarf · belirleyici · zamir
+A1	morning	isim
+A1	most	zarf · belirleyici · zamir
+A1	mother	isim
+A1	mountain	isim
+A1	mouse	isim
+A1	mouth	isim
+A1	move	isim · fiil
+A1	movie	isim
+A1	Mr.	isim
+A1	Mrs.	isim
+A1	much	zarf · belirleyici · zamir
+A1	mum	isim
+A1	music	isim
+A1	musician	isim
+A1	must	fiil
+A1	my	belirleyici
+A1	name	isim · fiil
+A1	nationality	isim
+A1	near	sıfat · zarf · edat
+A1	neck	isim
+A1	need	fiil · isim
+A1	neighbor	isim
+A1	never	zarf
+A1	new	sıfat
+A1	news	isim
+A1	newspaper	isim
+A1	nice	sıfat
+A1	night	isim
+A1	nine	sayı
+A1	nineteen	sayı
+A1	ninety	sayı
+A1	no	zarf · belirleyici
+A1	noise	isim
+A1	nose	isim
+A1	not	zarf
+A1	note	isim · fiil
+A1	notebook	isim
+A1	nothing	zamir
+A1	November	isim
+A1	now	zarf · bağlaç
+A1	number	isim
+A1	nurse	isim · fiil
+A1	o'clock	zarf
+A1	October	isim
+A1	of	edat
+A1	off	sıfat · zarf · edat
+A1	office	isim
+A1	officer	isim
+A1	often	zarf
+A1	OK	sıfat · zarf
+A1	old	sıfat
+A1	Olympics	isim
+A1	on	zarf · edat
+A1	once	zarf · bağlaç
+A1	one	belirleyici · sayı · zamir
+A1	only	sıfat · zarf
+A1	open	sıfat · fiil
+A1	opera	isim
+A1	or	bağlaç
+A1	orange	sıfat · isim
+A1	order	isim · fiil
+A1	other	belirleyici · zamir
+A1	our	belirleyici
+A1	ours	zamir
+A1	out	zarf
+A1	outside	sıfat · zarf · isim · edat
+A1	over	zarf · edat
+A1	own	sıfat · zamir · fiil
+A1	owner	isim
+A1	p.m.	zarf
+A1	page	isim
+A1	paint	isim · fiil
+A1	painting	isim
+A1	pair	isim
+A1	palace	isim
+A1	pants	isim
+A1	paper	isim
+A1	paragraph	isim
+A1	pardon	isim · fiil
+A1	parent	isim
+A1	park	isim · fiil
+A1	partner	isim
+A1	party	isim
+A1	past	sıfat · zarf · edat
+A1	pay	isim · fiil
+A1	peace	isim
+A1	pen	isim
+A1	pencil	isim
+A1	people	isim
+A1	period	isim
+A1	person	isim
+A1	personal	sıfat
+A1	pet	isim
+A1	phone	isim · fiil
+A1	photo	isim
+A1	piano	isim
+A1	pick	isim · fiil
+A1	picnic	isim
+A1	picture	isim · fiil
+A1	piece	isim
+A1	pig	isim
+A1	pink	sıfat · isim
+A1	pizza	isim
+A1	place	isim · fiil
+A1	plan	isim · fiil
+A1	plane	isim
+A1	play	isim · fiil
+A1	player	isim
+A1	please	zarf · fiil
+A1	pleasure	isim
+A1	pocket	isim
+A1	poem	isim
+A1	point	isim · fiil
+A1	pollution	isim
+A1	pool	isim
+A1	poor	sıfat
+A1	pop	isim · fiil
+A1	post	isim · fiil
+A1	poster	isim
+A1	potato	isim
+A1	practice	isim · fiil
+A1	pray	fiil
+A1	present	sıfat · isim · fiil
+A1	pretty	sıfat · zarf
+A1	price	isim · fiil
+A1	prince	isim
+A1	princess	isim
+A1	problem	isim
+A1	program	isim · fiil
+A1	purple	sıfat · isim
+A1	push	isim · fiil
+A1	put	fiil
+A1	quarter	isim
+A1	question	isim · fiil
+A1	quickly	zarf
+A1	quiet	sıfat · isim
+A1	rabbit	isim
+A1	radio	isim
+A1	rain	isim · fiil
+A1	rainy	sıfat
+A1	rat	isim
+A1	read	fiil
+A1	reader	isim
+A1	reading	isim
+A1	ready	sıfat
+A1	real	sıfat · zarf
+A1	really	zarf
+A1	reason	isim
+A1	red	sıfat · isim
+A1	remember	fiil
+A1	repeat	fiil
+A1	reporter	isim
+A1	restaurant	isim
+A1	result	isim · fiil
+A1	review	isim · fiil
+A1	ribbon	isim
+A1	rice	isim
+A1	rich	sıfat
+A1	ride	isim · fiil
+A1	right	sıfat · zarf · isim
+A1	ring	isim · fiil
+A1	river	isim
+A1	role	isim
+A1	room	isim · fiil
+A1	rose	isim
+A1	row	isim · fiil
+A1	rude	sıfat
+A1	rule	isim · fiil
+A1	ruler	isim
+A1	run	isim · fiil
+A1	sad	sıfat
+A1	sailor	isim
+A1	salad	isim
+A1	sale	isim
+A1	same	sıfat · zarf · zamir
+A1	sandwich	isim
+A1	Saturday	isim
+A1	save	fiil
+A1	saw	isim · fiil
+A1	say	isim · fiil
+A1	school	isim
+A1	science	isim
+A1	scientist	isim
+A1	sea	isim
+A1	seat	isim
+A1	second	sıfat · zarf · isim · zamir
+A1	section	isim
+A1	see	fiil
+A1	self	isim
+A1	sell	fiil
+A1	sentence	isim · fiil
+A1	September	isim
+A1	set	isim · fiil
+A1	seven	sayı
+A1	seventeen	sayı
+A1	seventy	sayı
+A1	shake	isim · fiil
+A1	share	isim · fiil
+A1	she	zamir
+A1	sheep	isim
+A1	shelf	isim
+A1	ship	isim · fiil
+A1	shirt	isim
+A1	shoe	isim
+A1	shop	isim · fiil
+A1	shopping	isim
+A1	short	sıfat · zarf · isim
+A1	should	fiil
+A1	shoulder	isim
+A1	show	isim · fiil
+A1	shower	isim · fiil
+A1	shy	sıfat
+A1	sick	sıfat
+A1	side	isim
+A1	sight	isim
+A1	sign	isim · fiil
+A1	sing	fiil
+A1	singer	isim
+A1	sir	isim
+A1	sister	isim
+A1	sit	fiil
+A1	site	isim
+A1	six	sayı
+A1	sixteen	sayı
+A1	sixty	sayı
+A1	size	isim
+A1	skill	isim
+A1	skirt	isim
+A1	sky	isim
+A1	sleep	isim · fiil
+A1	slow	sıfat · zarf · fiil
+A1	small	sıfat
+A1	smart	sıfat
+A1	smell	isim · fiil
+A1	smile	isim · fiil
+A1	smith	isim
+A1	smoke	isim · fiil
+A1	smoking	isim
+A1	snake	isim
+A1	snow	isim · fiil
+A1	snowy	sıfat
+A1	so	zarf · bağlaç
+A1	soccer	isim
+A1	social	sıfat
+A1	sofa	isim
+A1	solve	fiil
+A1	some	belirleyici · zamir
+A1	someone	zamir
+A1	something	zamir
+A1	son	isim
+A1	song	isim
+A1	soon	zarf
+A1	sorry	sıfat
+A1	soup	isim
+A1	speak	fiil
+A1	special	sıfat
+A1	speech	isim
+A1	spell	isim · fiil
+A1	spend	fiil
+A1	sport	isim
+A1	spot	isim · fiil
+A1	spring	isim
+A1	spy	isim
+A1	stage	isim
+A1	stand	isim · fiil
+A1	star	isim · fiil
+A1	start	isim · fiil
+A1	station	isim
+A1	stay	isim · fiil
+A1	step	isim · fiil
+A1	still	sıfat · zarf
+A1	stone	isim
+A1	stop	isim · fiil
+A1	store	isim · fiil
+A1	story	isim
+A1	straight	sıfat · zarf
+A1	strange	sıfat
+A1	street	isim
+A1	strict	sıfat
+A1	strong	sıfat
+A1	student	isim
+A1	study	isim · fiil
+A1	subject	isim
+A1	subway	isim
+A1	successful	sıfat
+A1	sugar	isim
+A1	suggestion	isim
+A1	sum	isim
+A1	summer	isim
+A1	sun	isim
+A1	Sunday	isim
+A1	sunny	sıfat
+A1	sunshine	isim
+A1	super	sıfat
+A1	supermarket	isim
+A1	sure	sıfat · zarf
+A1	surf	isim · fiil
+A1	surprise	isim · fiil
+A1	survey	isim
+A1	sweet	sıfat · isim
+A1	swim	isim · fiil
+A1	swimming	isim
+A1	swimming pool	isim
+A1	T-shirt	isim
+A1	table	isim
+A1	take	isim · fiil
+A1	talk	isim · fiil
+A1	tall	sıfat
+A1	taxi	isim
+A1	tea	isim
+A1	teach	fiil
+A1	teacher	isim
+A1	team	isim
+A1	technology	isim
+A1	telephone	isim · fiil
+A1	television	isim
+A1	tell	fiil
+A1	temple	isim
+A1	ten	sayı
+A1	tennis	isim
+A1	terrible	sıfat
+A1	test	isim · fiil
+A1	than	bağlaç · edat
+A1	thank	fiil
+A1	thanks	isim
+A1	that	zarf · bağlaç · belirleyici · zamir
+A1	the	belirleyici
+A1	theater	isim
+A1	their	belirleyici
+A1	them	zamir
+A1	then	zarf
+A1	there	zarf
+A1	these	belirleyici · zamir
+A1	they	zamir
+A1	thick	sıfat
+A1	thin	sıfat
+A1	thing	isim
+A1	think	fiil
+A1	thirteen	sayı
+A1	thirty	sayı
+A1	this	belirleyici · zamir
+A1	those	belirleyici · zamir
+A1	three	sayı
+A1	through	zarf · edat
+A1	throw	isim · fiil
+A1	Thursday	isim
+A1	ticket	isim
+A1	tiger	isim
+A1	tight	sıfat · zarf
+A1	time	isim · fiil
+A1	tired	sıfat
+A1	to	edat
+A1	today	zarf · isim
+A1	together	zarf
+A1	toilet	isim
+A1	tomato	isim
+A1	tomorrow	zarf · isim
+A1	tonight	zarf · isim
+A1	too	zarf
+A1	tool	isim
+A1	tooth	isim
+A1	top	sıfat · isim
+A1	topic	isim
+A1	touch	isim · fiil
+A1	towel	isim
+A1	tower	isim
+A1	town	isim
+A1	toy	isim
+A1	train	isim · fiil
+A1	travel	isim · fiil
+A1	tree	isim
+A1	trip	isim · fiil
+A1	trousers	isim
+A1	truck	isim
+A1	true	sıfat
+A1	try	isim · fiil
+A1	tube	isim
+A1	Tuesday	isim
+A1	turkey	isim
+A1	turn	isim · fiil
+A1	TV	isim
+A1	twelve	sayı
+A1	twenty	sayı
+A1	two	sayı
+A1	type	isim · fiil
+A1	ugly	sıfat
+A1	umbrella	isim
+A1	uncle	isim
+A1	under	edat
+A1	underline	isim · fiil
+A1	until	bağlaç · edat
+A1	up	zarf · edat
+A1	us	zamir
+A1	use	isim · fiil
+A1	usually	zarf
+A1	vacation	isim
+A1	vase	isim
+A1	vegetable	isim
+A1	very	sıfat · zarf
+A1	video	isim
+A1	visit	isim · fiil
+A1	volleyball	isim
+A1	vote	isim · fiil
+A1	wait	isim · fiil
+A1	waiter	isim
+A1	waitress	isim
+A1	wake	isim · fiil
+A1	walk	isim · fiil
+A1	wall	isim
+A1	want	isim · fiil
+A1	war	isim
+A1	warm	sıfat · fiil
+A1	was	fiil
+A1	wash	isim · fiil
+A1	watch	isim · fiil
+A1	water	isim · fiil
+A1	way	isim
+A1	we	zamir
+A1	wear	fiil
+A1	weather	isim
+A1	Wednesday	isim
+A1	week	isim
+A1	weekend	isim
+A1	welcome	sıfat · ünlem · isim · fiil
+A1	well	sıfat · zarf
+A1	were	fiil
+A1	what	belirleyici · zamir
+A1	wheel	isim
+A1	when	zarf · bağlaç
+A1	where	zarf · bağlaç
+A1	which	belirleyici · zamir
+A1	white	sıfat · isim
+A1	who	zamir
+A1	whose	belirleyici · zamir
+A1	why	zarf
+A1	wife	isim
+A1	will	fiil · isim
+A1	win	isim · fiil
+A1	wind	isim · fiil
+A1	window	isim
+A1	winter	isim
+A1	wish	isim · fiil
+A1	with	edat
+A1	woman	isim
+A1	wonderful	sıfat
+A1	word	isim
+A1	work	isim · fiil
+A1	worker	isim
+A1	world	isim
+A1	worry	isim · fiil
+A1	would	fiil
+A1	write	fiil
+A1	writer	isim
+A1	wrong	sıfat · zarf
+A1	yard	isim
+A1	year	isim
+A1	yellow	sıfat · isim
+A1	yes	zarf
+A1	yesterday	zarf
+A1	yet	zarf · bağlaç
+A1	yogurt	isim
+A1	you	zamir
+A1	young	sıfat
+A1	your	belirleyici
+A1	yours	zamir
+A1	yourself	zamir
+A1	zoo	isim
+A2	ability	isim
+A2	abroad	zarf
+A2	accept	fiil
+A2	acceptable	sıfat
+A2	accident	isim
+A2	account	isim · fiil
+A2	achieve	fiil
+A2	across	zarf · edat
+A2	act	isim · fiil
+A2	actually	zarf
+A2	addition	isim
+A2	additional	sıfat
+A2	adjective	isim
+A2	adjust	fiil
+A2	admire	fiil
+A2	admit	fiil
+A2	adult	sıfat · isim
+A2	advanced	sıfat
+A2	advantage	isim
+A2	adventure	isim
+A2	advertisement	isim
+A2	advertising	isim
+A2	advice	isim
+A2	advise	fiil
+A2	affair	isim
+A2	against	edat
+A2	aged	sıfat
+A2	agency	isim
+A2	agent	isim
+A2	ahead	zarf
+A2	air	isim
+A2	aisle	isim
+A2	alarm	isim · fiil
+A2	alarm clock	isim
+A2	alive	sıfat
+A2	allow	fiil
+A2	alright	sıfat · zarf
+A2	although	bağlaç
+A2	ambition	isim
+A2	among	edat
+A2	amused	sıfat
+A2	amusement	isim
+A2	ancestor	isim
+A2	ancient	sıfat
+A2	angel	isim
+A2	angrily	zarf
+A2	ankle	isim
+A2	anniversary	isim
+A2	annoy	fiil
+A2	annoying	sıfat
+A2	anxious	sıfat
+A2	anymore	zarf
+A2	anyway	zarf
+A2	anywhere	zarf
+A2	apart	zarf
+A2	apartment	isim
+A2	apologize	fiil
+A2	apparently	zarf
+A2	appear	fiil
+A2	appearance	isim
+A2	apply	fiil
+A2	appointment	isim
+A2	appreciate	fiil
+A2	appropriate	sıfat
+A2	architecture	isim
+A2	area	isim
+A2	argue	fiil
+A2	argument	isim
+A2	armchair	isim
+A2	armed	sıfat
+A2	artificial	sıfat
+A2	asleep	sıfat
+A2	assistant	sıfat · isim
+A2	association	isim
+A2	astronaut	isim
+A2	athlete	isim
+A2	atom	isim
+A2	attack	isim · fiil
+A2	attempt	isim · fiil
+A2	attention	isim
+A2	attitude	isim
+A2	attractive	sıfat
+A2	audience	isim
+A2	audio	sıfat
+A2	author	isim
+A2	automatic	sıfat · fiil
+A2	automatically	zarf
+A2	average	sıfat · isim
+A2	avoid	fiil
+A2	award	isim · fiil
+A2	awful	sıfat
+A2	background	isim
+A2	badly	zarf
+A2	badminton	isim
+A2	bake	fiil
+A2	balcony	isim
+A2	balloon	isim
+A2	banking	isim
+A2	barbecue	isim · fiil
+A2	barber	isim
+A2	bargain	isim · fiil
+A2	base	isim · fiil
+A2	basic	sıfat
+A2	basically	zarf
+A2	basket	isim
+A2	batch	isim
+A2	battery	isim
+A2	bay	isim
+A2	beauty	isim
+A2	been	fiil
+A2	beer	isim
+A2	beg	fiil
+A2	beginner	isim
+A2	beginning	isim
+A2	behavior	isim
+A2	being	isim
+A2	belly	isim
+A2	belong	fiil
+A2	belt	isim
+A2	bench	isim
+A2	bend	isim · fiil
+A2	besides	zarf · edat
+A2	beyond	edat
+A2	bill	isim · fiil
+A2	bit	isim
+A2	bite	isim · fiil
+A2	blackboard	isim
+A2	blame	isim · fiil
+A2	blanket	isim
+A2	blonde	sıfat
+A2	blood	isim
+A2	bloom	isim · fiil
+A2	board game	isim
+A2	boil	fiil
+A2	boiled	sıfat
+A2	bonus	isim
+A2	bookcase	isim
+A2	bookshelf	isim
+A2	bookshop	isim
+A2	bored	sıfat
+A2	boss	isim
+A2	bother	isim · fiil
+A2	bra	isim
+A2	brainstorm	isim
+A2	brake	isim · fiil
+A2	branch	isim · fiil
+A2	brand	isim
+A2	brave	sıfat
+A2	breeze	isim
+A2	bride	isim
+A2	brilliant	sıfat
+A2	budget	sıfat · isim
+A2	bug	isim
+A2	bulb	isim
+A2	burn	isim · fiil
+A2	bury	fiil
+A2	bus station	isim
+A2	bus stop	isim
+A2	bush	isim
+A2	businessman	isim
+A2	businesswoman	isim
+A2	cab	isim
+A2	cafeteria	isim
+A2	calendar	isim
+A2	camping	isim
+A2	campus	isim
+A2	capital	isim
+A2	capital letter	isim
+A2	captain	isim
+A2	car park	isim
+A2	carrot	isim
+A2	cash	isim
+A2	cassette	isim
+A2	castle	isim
+A2	cause	isim · fiil
+A2	cent	isim
+A2	center	isim
+A2	centimeter	isim
+A2	century	isim
+A2	cereal	isim
+A2	certain	sıfat
+A2	certainly	zarf
+A2	chain	isim
+A2	chairman	isim
+A2	challenge	isim · fiil
+A2	champagne	isim
+A2	championship	isim
+A2	chance	isim
+A2	chapter	isim
+A2	chart	isim · fiil
+A2	chat	isim · fiil
+A2	cheap	sıfat
+A2	cheek	isim
+A2	cheer	fiil
+A2	chef	isim
+A2	chemical	sıfat · isim
+A2	cheque	isim
+A2	chess	isim
+A2	chest	isim
+A2	childhood	isim
+A2	chili	isim
+A2	chimpanzee	isim
+A2	chin	isim
+A2	chirp	isim
+A2	choice	isim
+A2	cigarette	isim
+A2	citizen	isim
+A2	claim	isim · fiil
+A2	classic	sıfat · isim
+A2	classical music	isim
+A2	cleaner	isim
+A2	clear	sıfat · fiil
+A2	clearly	zarf
+A2	clerk	isim
+A2	click	isim · fiil
+A2	climbing	isim
+A2	clone	fiil
+A2	clown	isim
+A2	clue	isim
+A2	coast	isim · fiil
+A2	coin	isim
+A2	cola	isim
+A2	colorful	sıfat
+A2	column	isim
+A2	comb	isim · fiil
+A2	comfortable	sıfat
+A2	comic	sıfat · isim
+A2	commitment	isim
+A2	committee	isim
+A2	common	sıfat
+A2	communicate	fiil
+A2	communication	isim
+A2	company	isim
+A2	comparative	isim
+A2	compare	fiil
+A2	competition	isim
+A2	complain	fiil
+A2	complaint	isim
+A2	complete	sıfat · fiil
+A2	composer	isim
+A2	concentrate	fiil
+A2	concern	isim · fiil
+A2	condition	isim · fiil
+A2	confident	sıfat
+A2	confuse	fiil
+A2	confused	sıfat
+A2	consequence	isim
+A2	consider	fiil
+A2	consist	fiil
+A2	contact	isim · fiil
+A2	container	isim
+A2	context	isim
+A2	continent	isim
+A2	continue	fiil
+A2	contrast	isim
+A2	control	isim · fiil
+A2	convenience	isim
+A2	convenient	sıfat
+A2	cooker	isim
+A2	cooking	isim
+A2	cooler	isim
+A2	correctly	zarf
+A2	cost	isim · fiil
+A2	count	isim · fiil
+A2	country	isim
+A2	countryside	isim
+A2	couple	isim
+A2	court	isim
+A2	crazy	sıfat
+A2	create	fiil
+A2	creative	sıfat
+A2	creativity	isim
+A2	creature	isim
+A2	credit	isim
+A2	cricket	isim
+A2	crime	isim
+A2	crisp	isim
+A2	criticize	fiil
+A2	cross	isim · fiil
+A2	crowd	isim
+A2	crowded	sıfat
+A2	crown	isim
+A2	cruise	isim · fiil
+A2	cupboard	isim
+A2	curry	isim
+A2	curse	isim
+A2	custom	isim
+A2	customer	isim
+A2	cycling	isim
+A2	daily	sıfat · zarf
+A2	dam	isim
+A2	dancer	isim
+A2	danger	isim
+A2	dangerous	sıfat
+A2	daylight	isim
+A2	dead	sıfat
+A2	deal	isim · fiil
+A2	death	isim
+A2	debate	isim
+A2	decide	fiil
+A2	deep	sıfat · zarf
+A2	deeply	zarf
+A2	degree	isim
+A2	delay	isim · fiil
+A2	dentist	isim
+A2	department store	isim
+A2	depend	fiil
+A2	description	isim
+A2	desert	isim · fiil
+A2	dessert	isim
+A2	destroy	fiil
+A2	detail	isim
+A2	develop	fiil
+A2	developed	sıfat
+A2	diamond	isim
+A2	diary	isim
+A2	die	fiil
+A2	diet	isim
+A2	differently	zarf
+A2	difficulty	isim
+A2	digital camera	isim
+A2	dinosaur	isim
+A2	direct	sıfat · fiil
+A2	direction	isim
+A2	director	isim
+A2	disadvantage	isim
+A2	disagree	fiil
+A2	disappear	fiil
+A2	disappointed	sıfat
+A2	disappointing	sıfat
+A2	disco	isim
+A2	discover	fiil
+A2	discussion	isim
+A2	dishonest	sıfat
+A2	dislike	isim · fiil
+A2	display	isim · fiil
+A2	disturb	fiil
+A2	divide	isim · fiil
+A2	dizzy	sıfat
+A2	done	fiil
+A2	double	sıfat · isim · fiil
+A2	doubt	isim · fiil
+A2	download	isim · fiil
+A2	downstairs	sıfat · zarf
+A2	downtown	zarf
+A2	drawer	isim
+A2	drawing	isim
+A2	dressed	sıfat
+A2	drill	isim · fiil
+A2	driver's license	isim
+A2	drug	isim
+A2	drugstore	isim
+A2	duck	isim
+A2	during	edat
+A2	dust	isim
+A2	earn	fiil
+A2	earring	isim
+A2	earth	isim
+A2	earthquake	isim
+A2	easily	zarf
+A2	east	sıfat · zarf · isim
+A2	editor	isim
+A2	education	isim
+A2	educational	sıfat
+A2	effect	isim
+A2	effort	isim
+A2	elderly	sıfat
+A2	electric	sıfat
+A2	elephant	isim
+A2	elevator	isim
+A2	elsewhere	zarf
+A2	embarrassing	sıfat
+A2	emergency	isim
+A2	empty	sıfat
+A2	encourage	fiil
+A2	endangered	sıfat
+A2	ending	isim
+A2	energetic	sıfat
+A2	enormous	sıfat
+A2	enough	zarf · belirleyici · zamir
+A2	enter	fiil
+A2	entertainment	isim
+A2	entrance	isim
+A2	envelope	isim
+A2	envy	isim · fiil
+A2	episode	isim
+A2	error	isim
+A2	escalator	isim
+A2	escape	isim · fiil
+A2	especially	zarf
+A2	essay	isim
+A2	establish	fiil
+A2	euro	isim
+A2	even	sıfat · zarf
+A2	ever	zarf
+A2	evidence	isim
+A2	exactly	zarf
+A2	exam	isim
+A2	except	bağlaç · edat
+A2	exchange	isim · fiil
+A2	exhibition	isim
+A2	exist	fiil
+A2	expect	fiil
+A2	experience	isim · fiil
+A2	expert	sıfat · isim
+A2	explain	fiil
+A2	explanation	isim
+A2	explore	fiil
+A2	express	isim · fiil
+A2	expression	isim
+A2	extra	sıfat · zarf · isim
+A2	extremely	zarf
+A2	fact	isim
+A2	fail	fiil
+A2	fairly	zarf
+A2	fall	isim · fiil
+A2	familiar	sıfat
+A2	fancy	sıfat · isim · fiil
+A2	fantastic	sıfat
+A2	far	sıfat · zarf
+A2	fare	isim
+A2	fascinating	sıfat
+A2	fashion	isim
+A2	fast food	isim
+A2	fault	isim
+A2	favor	isim
+A2	fear	isim · fiil
+A2	feather	isim
+A2	feature	isim · fiil
+A2	fee	isim
+A2	female	sıfat · isim
+A2	fence	isim
+A2	few	belirleyici · zamir
+A2	fiction	isim
+A2	fighter	isim
+A2	figure	isim · fiil
+A2	film	isim · fiil
+A2	final	sıfat · isim
+A2	finally	zarf
+A2	first name	isim
+A2	fisherman	isim
+A2	fit	sıfat · isim · fiil
+A2	fix	isim · fiil
+A2	flea	isim
+A2	flight	isim
+A2	float	isim · fiil
+A2	flood	isim · fiil
+A2	flour	isim
+A2	fog	isim
+A2	folder	isim
+A2	follow	fiil
+A2	fool	isim · fiil
+A2	footballer	isim
+A2	forbid	fiil
+A2	force	isim · fiil
+A2	forest	isim
+A2	forever	zarf
+A2	fork	isim
+A2	fortunately	zarf
+A2	fortune	isim
+A2	forward	zarf
+A2	frame	isim · fiil
+A2	frank	sıfat
+A2	freedom	isim
+A2	freeze	fiil
+A2	fresh	sıfat
+A2	fridge	isim
+A2	fried	sıfat
+A2	friendship	isim
+A2	frighten	fiil
+A2	frightened	sıfat
+A2	frightening	sıfat
+A2	fry	isim · fiil
+A2	fully	zarf
+A2	function	isim · fiil
+A2	furniture	isim
+A2	further	sıfat · zarf
+A2	gallery	isim
+A2	garage	isim
+A2	garlic	isim
+A2	gas	isim
+A2	gate	isim
+A2	gather	fiil
+A2	gender	isim
+A2	generation	isim
+A2	gentle	sıfat
+A2	given	sıfat
+A2	globe	isim
+A2	glove	isim
+A2	golden	sıfat
+A2	golf	isim
+A2	good-looking	sıfat
+A2	government	isim
+A2	grace	isim
+A2	gradually	zarf
+A2	graduate	isim · fiil
+A2	gram	isim
+A2	grandchild	isim
+A2	granddad	isim
+A2	granddaughter	isim
+A2	grandson	isim
+A2	granny	isim
+A2	grateful	sıfat
+A2	greatly	zarf
+A2	greedy	sıfat
+A2	grilled	sıfat
+A2	grocery store	isim
+A2	guard	isim · fiil
+A2	guidebook	isim
+A2	gun	isim
+A2	half-price	sıfat · zarf
+A2	ham	isim
+A2	handbag	isim
+A2	handicapped	sıfat
+A2	handle	isim · fiil
+A2	happily	zarf
+A2	happiness	isim
+A2	hardly	zarf
+A2	harm	isim · fiil
+A2	harmful	sıfat
+A2	harmony	isim
+A2	harvest	isim · fiil
+A2	hate	isim · fiil
+A2	headphone	isim
+A2	headteacher	isim
+A2	heat	isim · fiil
+A2	heating	isim
+A2	heavily	zarf
+A2	helpful	sıfat
+A2	hero	isim
+A2	herself	zamir
+A2	hey	ünlem
+A2	high school	isim
+A2	highway	isim
+A2	hike	isim
+A2	hiking	isim
+A2	himself	zamir
+A2	hip hop	isim
+A2	hit	isim · fiil
+A2	hockey	isim
+A2	honey	isim
+A2	honor	isim · fiil
+A2	horror	isim
+A2	host	isim
+A2	however	zarf
+A2	hug	isim · fiil
+A2	human	sıfat · isim
+A2	hundred	sayı
+A2	hunter	isim
+A2	ID	isim
+A2	ID card	isim
+A2	ill	sıfat
+A2	illegal	sıfat
+A2	image	isim
+A2	imagination	isim
+A2	impact	isim
+A2	impatient	sıfat
+A2	importance	isim
+A2	importantly	zarf
+A2	impossible	sıfat
+A2	impress	fiil
+A2	improve	fiil
+A2	inch	isim · fiil
+A2	include	fiil
+A2	increase	isim · fiil
+A2	indeed	zarf
+A2	independence	isim
+A2	indicate	fiil
+A2	indoor	sıfat
+A2	inexpensive	sıfat
+A2	influence	isim · fiil
+A2	injure	fiil
+A2	inner	sıfat
+A2	insect	isim
+A2	inspiration	isim
+A2	instant	sıfat
+A2	instead	zarf
+A2	instrument	isim
+A2	intelligence	isim
+A2	intelligent	sıfat
+A2	interest	isim · fiil
+A2	international	sıfat
+A2	invade	fiil
+A2	invent	fiil
+A2	invention	isim
+A2	invite	fiil
+A2	issue	isim · fiil
+A2	IT	isim
+A2	itself	zamir
+A2	jam	isim · fiil
+A2	jelly	isim
+A2	joke	isim · fiil
+A2	journey	isim
+A2	joy	isim
+A2	junior	sıfat
+A2	junk	isim
+A2	killer	isim
+A2	kilo	isim
+A2	kilogram	isim
+A2	kilometer	isim
+A2	kindly	sıfat · zarf
+A2	kingdom	isim
+A2	kit	isim
+A2	knock	isim · fiil
+A2	knowledge	isim
+A2	labor	isim
+A2	lack	isim · fiil
+A2	lake	isim
+A2	lamp	isim
+A2	land	isim · fiil
+A2	landscape	isim · fiil
+A2	lane	isim
+A2	last	zarf · belirleyici · zamir · fiil
+A2	latest	sıfat
+A2	latter	sıfat · zarf · zamir
+A2	law	isim
+A2	lawyer	isim
+A2	laziness	isim
+A2	lead	sıfat · isim · fiil
+A2	learner	isim
+A2	least	zarf · belirleyici · zamir
+A2	leather	isim
+A2	left-hand	sıfat
+A2	leisure	isim
+A2	lemon	isim
+A2	lemonade	isim
+A2	lend	fiil
+A2	less	zarf · belirleyici · zamir
+A2	level	sıfat · isim · fiil
+A2	liberty	isim
+A2	license	fiil
+A2	lie	isim · fiil
+A2	lifestyle	isim
+A2	likely	sıfat
+A2	lip	isim
+A2	liter	isim
+A2	lively	sıfat
+A2	load	isim · fiil
+A2	local	sıfat
+A2	lock	isim · fiil
+A2	logical	sıfat
+A2	loose	sıfat
+A2	lose	fiil
+A2	lost	sıfat
+A2	loudly	zarf
+A2	lover	isim
+A2	low	sıfat · zarf
+A2	luckily	zarf
+A2	lunchtime	isim
+A2	lyric	sıfat
+A2	mad	sıfat
+A2	magic	sıfat · isim
+A2	main course	isim
+A2	mainly	zarf
+A2	major	sıfat · isim
+A2	make-up	isim
+A2	maker	isim
+A2	male	sıfat · isim
+A2	mall	isim
+A2	manage	fiil
+A2	manager	isim
+A2	manner	isim
+A2	mark	isim · fiil
+A2	market	isim · fiil
+A2	married	sıfat
+A2	marry	fiil
+A2	marvelous	sıfat
+A2	material	isim
+A2	max	isim
+A2	meaning	isim
+A2	medal	isim
+A2	medical	sıfat
+A2	melon	isim
+A2	member	isim
+A2	mention	isim · fiil
+A2	menu	isim
+A2	metal	isim
+A2	meter	isim
+A2	method	isim
+A2	midday	isim
+A2	midnight	isim
+A2	might	fiil
+A2	military	sıfat
+A2	million	sayı
+A2	mineral water	isim
+A2	mirror	isim
+A2	missing	sıfat
+A2	mistake	isim
+A2	mix	isim · fiil
+A2	model	sıfat · isim · fiil
+A2	modern	sıfat
+A2	mood	isim
+A2	mosque	isim
+A2	mostly	zarf
+A2	motorway	isim
+A2	MP3 player	isim
+A2	Ms.	isim
+A2	mug	isim
+A2	murder	isim · fiil
+A2	museum	isim
+A2	mushroom	isim
+A2	musical	sıfat · isim
+A2	myself	zamir
+A2	mysterious	sıfat
+A2	mystery	isim
+A2	napkin	isim
+A2	nation	isim
+A2	national	sıfat
+A2	native	sıfat
+A2	natural	sıfat
+A2	nature	isim
+A2	nearly	zarf
+A2	necessary	sıfat
+A2	negative	sıfat
+A2	nervous	sıfat
+A2	net	sıfat · isim
+A2	next	zarf · belirleyici · zamir
+A2	next to	edat
+A2	no one	zamir
+A2	nobody	zamir
+A2	noisy	sıfat
+A2	noon	isim
+A2	normal	sıfat
+A2	north	sıfat · zarf · isim
+A2	notice	isim · fiil
+A2	noun	isim
+A2	novel	isim
+A2	nowadays	zarf
+A2	oak	isim
+A2	occupation	isim
+A2	offer	isim · fiil
+A2	official	sıfat · isim
+A2	oil	isim
+A2	olive oil	isim
+A2	Olympic	sıfat
+A2	omelet	isim
+A2	onion	isim
+A2	online	sıfat · zarf
+A2	operate	fiil
+A2	opinion	isim
+A2	opportunity	isim
+A2	oppose	fiil
+A2	opposite	sıfat · zarf · isim · edat
+A2	organize	fiil
+A2	organized	sıfat
+A2	original	sıfat · isim
+A2	orphan	isim · fiil
+A2	ourselves	zamir
+A2	out of	edat
+A2	oven	isim
+A2	overseas	sıfat · zarf
+A2	overweight	sıfat
+A2	pacific	sıfat
+A2	pack	isim · fiil
+A2	painter	isim
+A2	pal	isim
+A2	pan	isim
+A2	panic	isim · fiil
+A2	part	isim · fiil
+A2	partly	zarf
+A2	pass	isim · fiil
+A2	passage	isim
+A2	passenger	isim
+A2	pasta	isim
+A2	path	isim
+A2	patient	sıfat · isim
+A2	PC	isim
+A2	pea	isim
+A2	peaceful	sıfat
+A2	pear	isim
+A2	pence	isim
+A2	penfriend	isim
+A2	pepper	isim
+A2	perfect	sıfat · fiil
+A2	perfectly	zarf
+A2	perform	fiil
+A2	performance	isim
+A2	perfume	isim
+A2	perhaps	zarf
+A2	permission	isim
+A2	personality	isim
+A2	petrol	isim
+A2	petrol station	isim
+A2	photograph	isim · fiil
+A2	photographer	isim
+A2	photography	isim
+A2	physical	sıfat
+A2	physically	zarf
+A2	pile	isim
+A2	pilgrim	isim
+A2	pill	isim
+A2	pilot	isim
+A2	pity	isim
+A2	planet	isim
+A2	plant	isim · fiil
+A2	plastic	sıfat · isim
+A2	plate	isim
+A2	playful	sıfat
+A2	playground	isim
+A2	pleasant	sıfat
+A2	pleased	sıfat
+A2	pleasing	sıfat
+A2	plenty	isim · zamir
+A2	plural	isim
+A2	plus	bağlaç · isim · edat
+A2	police	isim
+A2	police officer	isim
+A2	police station	isim
+A2	policeman	isim
+A2	policewoman	isim
+A2	polite	sıfat
+A2	political	sıfat
+A2	pollute	fiil
+A2	popular	sıfat
+A2	population	isim
+A2	portrait	isim
+A2	position	isim
+A2	possible	sıfat
+A2	possibly	zarf
+A2	post office	isim
+A2	pour	fiil
+A2	power	isim
+A2	powerful	sıfat
+A2	precise	sıfat
+A2	predict	fiil
+A2	prediction	isim
+A2	prefer	fiil
+A2	prepare	fiil
+A2	pressure	isim
+A2	pretend	sıfat · fiil
+A2	prevent	fiil
+A2	pride	isim
+A2	principal	sıfat · isim
+A2	print	isim · fiil
+A2	printer	isim
+A2	private	sıfat
+A2	pro	isim
+A2	probably	zarf
+A2	produce	fiil
+A2	product	isim
+A2	production	isim
+A2	professional	sıfat · isim
+A2	progressive	sıfat
+A2	promise	isim · fiil
+A2	pronounce	fiil
+A2	pronunciation	isim
+A2	proper	sıfat
+A2	provide	fiil
+A2	psychologist	isim
+A2	public	sıfat · isim
+A2	publish	fiil
+A2	pull	fiil
+A2	punctuation	isim
+A2	purpose	isim
+A2	pursue	fiil
+A2	quality	sıfat · isim
+A2	queen	isim
+A2	quick	sıfat
+A2	quietly	zarf
+A2	quit	sıfat · fiil
+A2	quite	zarf
+A2	quiz	isim
+A2	racket	isim
+A2	raincoat	isim
+A2	raise	fiil
+A2	range	isim · fiil
+A2	rap	isim · fiil
+A2	rate	isim · fiil
+A2	rather	zarf
+A2	rating	isim
+A2	raw	sıfat
+A2	ray	isim
+A2	reach	isim · fiil
+A2	realize	fiil
+A2	receipt	isim
+A2	receive	fiil
+A2	recent	sıfat
+A2	recently	zarf
+A2	receptionist	isim
+A2	record	isim · fiil
+A2	recycle	fiil
+A2	refer	fiil
+A2	reflect	fiil
+A2	refrigerator	isim
+A2	regret	isim · fiil
+A2	regular	sıfat
+A2	regularly	zarf
+A2	relax	fiil
+A2	relaxed	sıfat
+A2	release	isim · fiil
+A2	remain	fiil
+A2	remind	fiil
+A2	remote	sıfat
+A2	rent	isim · fiil
+A2	repair	isim · fiil
+A2	replace	fiil
+A2	reply	isim · fiil
+A2	report	isim · fiil
+A2	represent	fiil
+A2	request	isim · fiil
+A2	research	isim · fiil
+A2	response	isim
+A2	retire	fiil
+A2	retired	sıfat
+A2	return	isim · fiil
+A2	reunion	isim
+A2	reveal	fiil
+A2	rhythm	isim
+A2	right-hand	sıfat
+A2	road	isim
+A2	roast	sıfat · fiil
+A2	rob	fiil
+A2	robbery	isim
+A2	robin	isim
+A2	rock	isim · fiil
+A2	roll	isim · fiil
+A2	romance	isim
+A2	romantic	sıfat
+A2	roof	isim
+A2	root	isim
+A2	rope	isim
+A2	roughly	zarf
+A2	round	sıfat · zarf · isim · edat · fiil
+A2	roundabout	isim
+A2	royal	sıfat
+A2	rugby	isim
+A2	ruin	isim · fiil
+A2	rumor	isim
+A2	runner	isim
+A2	running	isim
+A2	rush	isim · fiil
+A2	sadly	zarf
+A2	safe	sıfat
+A2	sailing	isim
+A2	sake	isim
+A2	salt	isim
+A2	sample	isim
+A2	sandy	sıfat
+A2	satisfy	fiil
+A2	sauce	isim
+A2	sausage	isim
+A2	scale	isim
+A2	scarf	isim
+A2	scene	isim
+A2	scenery	isim
+A2	schedule	isim · fiil
+A2	schoolchild	isim
+A2	schoolwork	isim
+A2	scientific	sıfat
+A2	scissors	isim
+A2	scream	isim · fiil
+A2	screen	isim · fiil
+A2	screw	isim · fiil
+A2	script	isim
+A2	seafood	isim
+A2	search	isim · fiil
+A2	seaside	isim
+A2	secret	sıfat · isim
+A2	secretary	isim
+A2	seed	isim
+A2	seek	fiil
+A2	seem	fiil
+A2	semester	isim
+A2	send	fiil
+A2	senior	sıfat · isim
+A2	sense	isim · fiil
+A2	separate	sıfat · fiil
+A2	seriously	zarf
+A2	serve	fiil
+A2	several	belirleyici · zamir
+A2	sew	fiil
+A2	shade	isim
+A2	shadow	isim · fiil
+A2	shall	fiil
+A2	shampoo	isim
+A2	shape	isim · fiil
+A2	shell	isim · fiil
+A2	shine	fiil
+A2	shock	isim · fiil
+A2	shoot	fiil
+A2	shop assistant	isim
+A2	shore	isim
+A2	shot	isim
+A2	shout	isim · fiil
+A2	shut	sıfat · fiil
+A2	sightseeing	isim
+A2	significant	sıfat
+A2	silence	isim
+A2	silently	zarf
+A2	silly	sıfat
+A2	silver	sıfat · isim
+A2	similar	sıfat
+A2	simple	sıfat
+A2	simply	zarf
+A2	since	zarf · bağlaç · edat
+A2	singing	isim
+A2	single	sıfat · isim
+A2	singular	sıfat · isim
+A2	sink	isim · fiil
+A2	sitting room	isim
+A2	situation	isim
+A2	skate	isim · fiil
+A2	skateboarding	isim
+A2	skating	isim
+A2	ski	isim · fiil
+A2	skiing	isim
+A2	slave	isim
+A2	sleepless	sıfat
+A2	sleepy	sıfat
+A2	slice	isim · fiil
+A2	slide	isim · fiil
+A2	slim	sıfat
+A2	slowly	zarf
+A2	smooth	sıfat
+A2	smoothly	zarf
+A2	snack	isim
+A2	snowboarding	isim
+A2	soap	isim
+A2	society	isim
+A2	sock	isim
+A2	soda	isim
+A2	soft	sıfat
+A2	soft drink	isim
+A2	softly	zarf
+A2	software	isim
+A2	soldier	isim
+A2	solution	isim
+A2	somebody	zamir
+A2	someday	zarf
+A2	somewhere	zarf
+A2	sound	sıfat · isim · fiil
+A2	source	isim
+A2	south	sıfat · zarf · isim
+A2	space	isim
+A2	spaceship	isim
+A2	spaghetti	isim
+A2	speaker	isim
+A2	specific	sıfat
+A2	speed	isim · fiil
+A2	spill	fiil
+A2	splash	isim · fiil
+A2	split	sıfat · isim · fiil
+A2	spoon	isim
+A2	sports center	isim
+A2	spread	isim · fiil
+A2	square	sıfat · isim
+A2	stadium	isim
+A2	staff	isim
+A2	stair	isim
+A2	stamp	isim · fiil
+A2	state	sıfat · isim · fiil
+A2	statement	isim
+A2	statue	isim
+A2	steak	isim
+A2	steal	fiil
+A2	stomach	isim
+A2	stomachache	isim
+A2	storm	isim
+A2	stove	isim
+A2	stranger	isim
+A2	strategy	isim
+A2	strength	isim
+A2	strike	isim · fiil
+A2	string	isim
+A2	strongly	zarf
+A2	structure	isim
+A2	stuff	isim · fiil
+A2	style	isim
+A2	succeed	fiil
+A2	success	isim
+A2	successfully	zarf
+A2	such	belirleyici · zamir
+A2	sudden	sıfat
+A2	suggest	fiil
+A2	suit	isim · fiil
+A2	suitable	sıfat
+A2	suitcase	isim
+A2	summary	isim
+A2	sunflower	isim
+A2	sunglasses	isim
+A2	sunlight	isim
+A2	superlative	isim
+A2	superstar	isim
+A2	supper	isim
+A2	support	isim · fiil
+A2	surfing	isim
+A2	surname	isim
+A2	surprised	sıfat
+A2	surprising	sıfat
+A2	survive	fiil
+A2	swallow	fiil
+A2	sweat	isim · fiil
+A2	sweater	isim
+A2	sweetheart	isim
+A2	swimming costume	isim
+A2	swimsuit	isim
+A2	symbol	isim
+A2	symphony	isim
+A2	system	isim
+A2	table tennis	isim
+A2	tablespoon	isim
+A2	talent	isim
+A2	tap	isim · fiil
+A2	tape	isim · fiil
+A2	target	isim
+A2	task	isim
+A2	tear	isim · fiil
+A2	teenage	sıfat
+A2	teenager	isim
+A2	temperature	isim
+A2	terrify	fiil
+A2	terrorist	sıfat · isim
+A2	text	isim · fiil
+A2	text message	isim
+A2	textbook	isim
+A2	theirs	zamir
+A2	themselves	zamir
+A2	therefore	zarf
+A2	thief	isim
+A2	third	sıfat
+A2	thirsty	sıfat
+A2	though	zarf · bağlaç
+A2	thought	isim
+A2	thousand	sayı
+A2	thunderstorm	isim
+A2	tidy	sıfat · fiil
+A2	tie	isim · fiil
+A2	tights	isim
+A2	till	bağlaç · edat · isim
+A2	timetable	isim
+A2	tip	isim · fiil
+A2	title	isim
+A2	toast	isim
+A2	toe	isim
+A2	tone	isim · fiil
+A2	toothache	isim
+A2	toothbrush	isim
+A2	tour	isim · fiil
+A2	tour guide	isim
+A2	tourist	isim
+A2	toward	edat
+A2	track	isim · fiil
+A2	trade	isim · fiil
+A2	tradition	isim
+A2	traditional	sıfat
+A2	traffic	isim
+A2	traffic light	isim
+A2	training	isim
+A2	tram	isim
+A2	trap	isim
+A2	traveler	isim
+A2	treasure	isim
+A2	trick	isim · fiil
+A2	trouble	isim · fiil
+A2	truly	zarf
+A2	trust	isim · fiil
+A2	truth	isim
+A2	tune	isim · fiil
+A2	twice	zarf
+A2	uncertain	sıfat
+A2	uncomfortable	sıfat
+A2	understand	fiil
+A2	underwater	sıfat · zarf
+A2	uneasy	sıfat
+A2	unfair	sıfat
+A2	unforgettable	sıfat
+A2	unfortunately	zarf
+A2	unhappy	sıfat
+A2	unhealthy	sıfat
+A2	uniform	sıfat · isim
+A2	unimportant	sıfat
+A2	unit	isim
+A2	university	isim
+A2	unknown	sıfat
+A2	unlike	sıfat · edat
+A2	unnecessary	sıfat
+A2	unpleasant	sıfat
+A2	unusual	sıfat
+A2	upon	edat
+A2	upset	sıfat · fiil
+A2	upstairs	sıfat · zarf · isim
+A2	used	sıfat
+A2	useful	sıfat
+A2	usual	sıfat
+A2	valley	isim
+A2	value	isim · fiil
+A2	verb	isim
+A2	video game	isim
+A2	view	isim · fiil
+A2	village	isim
+A2	violent	sıfat
+A2	violin	isim
+A2	visitor	isim
+A2	vocabulary	isim
+A2	voice	isim · fiil
+A2	walking	isim
+A2	wallet	isim
+A2	wander	fiil
+A2	washing machine	isim
+A2	washing-up	isim
+A2	wave	isim · fiil
+A2	weak	sıfat
+A2	wealth	isim
+A2	web	isim
+A2	web page	isim
+A2	website	isim
+A2	wedding	isim
+A2	weekday	isim
+A2	weekly	sıfat · zarf
+A2	weep	isim
+A2	weigh	fiil
+A2	weight	isim
+A2	well-known	sıfat
+A2	west	sıfat · zarf · isim
+A2	wet	sıfat
+A2	whatever	belirleyici · zamir
+A2	wheelchair	isim
+A2	while	bağlaç · isim
+A2	whole	sıfat · isim
+A2	whom	zamir
+A2	wide	sıfat · zarf
+A2	widely	zarf
+A2	wild	sıfat
+A2	windy	sıfat
+A2	wine	isim
+A2	winner	isim
+A2	wisdom	isim
+A2	wise	sıfat
+A2	within	edat
+A2	without	edat
+A2	wonder	isim · fiil
+A2	wood	isim
+A2	wooden	sıfat
+A2	wool	isim
+A2	worldwide	sıfat · zarf
+A2	worried	sıfat
+A2	worse	sıfat · zarf · isim
+A2	worst	sıfat · zarf · isim
+A2	writing	isim
+A2	yeah	zarf
+A2	youth	isim
+A2	zone	isim
+B1	abandon	fiil
+B1	able	sıfat
+B1	abnormal	sıfat
+B1	aboard	zarf · edat
+B1	aborigine	isim
+B1	absence	isim
+B1	absent	sıfat
+B1	absolute	sıfat · isim
+B1	absolutely	zarf
+B1	absorb	fiil
+B1	abstract	sıfat
+B1	abundance	isim
+B1	abundant	sıfat
+B1	academic	sıfat
+B1	academy	isim
+B1	accent	isim
+B1	acceptance	isim
+B1	access	isim · fiil
+B1	accessible	sıfat
+B1	accessory	isim
+B1	accidental	sıfat
+B1	accidentally	zarf
+B1	accompany	fiil
+B1	accomplish	fiil
+B1	according to	edat
+B1	accountant	isim
+B1	accuracy	isim
+B1	accurate	sıfat
+B1	accurately	zarf
+B1	accuse	fiil
+B1	accustom	fiil
+B1	ache	isim · fiil
+B1	achievement	isim
+B1	acknowledge	fiil
+B1	acknowledgment	isim
+B1	acquaintance	isim
+B1	acquire	fiil
+B1	active	sıfat
+B1	actress	isim
+B1	ad	isim
+B1	adapt	fiil
+B1	addressee	isim
+B1	administration	isim
+B1	admiration	isim
+B1	admission	isim
+B1	adopt	fiil
+B1	adorable	sıfat
+B1	advance	isim · fiil
+B1	adverb	isim
+B1	adverbial	sıfat
+B1	advert	isim
+B1	advertise	fiil
+B1	adviser	isim
+B1	aerobics	isim
+B1	affect	fiil
+B1	affection	isim
+B1	afford	fiil
+B1	afterward	zarf
+B1	afterwards	zarf
+B1	agenda	isim
+B1	aggressive	sıfat
+B1	agreement	isim
+B1	agricultural	sıfat
+B1	agriculture	isim
+B1	aid	isim · fiil
+B1	aim	isim · fiil
+B1	air conditioning	isim
+B1	air force	isim
+B1	airline	isim
+B1	alcohol	isim
+B1	alcoholic	sıfat · isim
+B1	alike	sıfat · zarf
+B1	allergic	sıfat
+B1	allowance	isim
+B1	aloud	zarf
+B1	alphabet	isim
+B1	alternative	sıfat · isim
+B1	altogether	zarf
+B1	amazed	sıfat
+B1	amazing	sıfat
+B1	ambitious	sıfat
+B1	ambulance	isim
+B1	amount	isim
+B1	amusing	sıfat
+B1	analysis	isim
+B1	analyze	fiil
+B1	anger	isim
+B1	angle	isim · fiil
+B1	animated	sıfat
+B1	animation	isim
+B1	announce	fiil
+B1	announcement	isim
+B1	annoyance	isim
+B1	annoyed	sıfat
+B1	annual	sıfat
+B1	annually	zarf
+B1	ant	isim
+B1	anti	sıfat
+B1	antique	sıfat · isim
+B1	antonym	isim
+B1	anxiety	isim
+B1	anxiously	zarf
+B1	anyhow	zarf
+B1	ape	isim
+B1	apology	isim
+B1	apparent	sıfat
+B1	appeal	isim · fiil
+B1	appetite	isim
+B1	applaud	fiil
+B1	applause	isim
+B1	application	isim
+B1	appoint	fiil
+B1	appreciation	isim
+B1	approach	isim · fiil
+B1	approval	isim
+B1	approve	fiil
+B1	approximately	zarf
+B1	architect	isim
+B1	arise	fiil
+B1	arithmetic	isim
+B1	army	isim
+B1	arrange	fiil
+B1	arrangement	isim
+B1	arrest	isim · fiil
+B1	arrival	isim
+B1	arrow	isim
+B1	artist	isim
+B1	artistic	sıfat
+B1	ashamed	sıfat
+B1	aside	zarf
+B1	aspect	isim
+B1	aspirin	isim
+B1	assign	fiil
+B1	assignment	isim
+B1	assist	fiil
+B1	assistance	isim
+B1	associate	fiil
+B1	assume	fiil
+B1	astronomer	isim
+B1	athletic	sıfat
+B1	Atlantic	sıfat
+B1	atmosphere	isim
+B1	atomic	sıfat
+B1	attach	fiil
+B1	attachment	isim
+B1	attain	fiil
+B1	attend	fiil
+B1	attract	fiil
+B1	attraction	isim
+B1	authority	isim
+B1	auxiliary	sıfat
+B1	available	sıfat
+B1	avenue	isim
+B1	aware	sıfat
+B1	awareness	isim
+B1	awesome	sıfat
+B1	awkward	sıfat
+B1	babysit	fiil
+B1	babysitter	isim
+B1	backache	isim
+B1	backpack	isim
+B1	backpacker	isim
+B1	backpacking	isim
+B1	bacon	isim
+B1	baggage	isim
+B1	baker	isim
+B1	bakery	isim
+B1	balance	isim · fiil
+B1	bald	sıfat · fiil
+B1	bandage	isim
+B1	bang	isim · fiil
+B1	bank account	isim
+B1	bare	sıfat · fiil
+B1	barely	zarf
+B1	bark	isim · fiil
+B1	barman	isim
+B1	barrel	isim
+B1	basement	isim
+B1	basin	isim
+B1	basis	isim
+B1	bathe	fiil
+B1	battle	isim
+B1	beard	isim
+B1	beast	isim
+B1	beat	isim · fiil
+B1	beautifully	zarf
+B1	beaver	isim
+B1	because of	edat
+B1	bedside	isim
+B1	behalf	isim
+B1	behave	fiil
+B1	belief	isim
+B1	beloved	sıfat
+B1	beneath	edat
+B1	benefit	isim · fiil
+B1	bent	sıfat
+B1	bet	fiil
+B1	bilingual	sıfat
+B1	bin	isim
+B1	biochemistry	isim
+B1	biography	isim
+B1	biology	isim
+B1	bishop	isim
+B1	bitter	sıfat
+B1	bleed	fiil
+B1	blend	isim · fiil
+B1	bless	fiil
+B1	blessing	isim
+B1	blind	sıfat
+B1	blog	isim
+B1	blogger	isim
+B1	blush	isim · fiil
+B1	boast	fiil · isim
+B1	bold	sıfat · isim
+B1	boldly	zarf
+B1	bomb	isim · fiil
+B1	bond	isim
+B1	booking	isim
+B1	boom	isim
+B1	boot	isim
+B1	border	isim
+B1	bore	fiil
+B1	boredom	isim
+B1	bounce	isim · fiil
+B1	bound	sıfat
+B1	bow	isim · fiil
+B1	boxing	isim
+B1	bracelet	isim
+B1	brainstorming	isim
+B1	brand-new	sıfat
+B1	brass	isim
+B1	bravely	zarf
+B1	breakthrough	isim
+B1	breast	isim
+B1	breath	isim
+B1	breathless	sıfat
+B1	breed	isim · fiil
+B1	breeding	isim
+B1	brick	isim
+B1	brief	sıfat · fiil · isim
+B1	briefly	zarf
+B1	brightly	zarf
+B1	broad	sıfat
+B1	broadcast	isim · fiil
+B1	broccoli	isim
+B1	bronze	isim
+B1	brotherhood	isim
+B1	bubble	isim
+B1	buddy	isim
+B1	builder	isim
+B1	bull	isim
+B1	bullet	isim
+B1	bulletin	isim
+B1	bump	fiil
+B1	bunch	isim
+B1	burden	isim · fiil
+B1	bureau	isim
+B1	burglar	isim
+B1	burning	sıfat
+B1	burst	fiil · isim
+B1	bust	fiil
+B1	butcher	isim · fiil
+B1	buyer	isim
+B1	cabbage	isim
+B1	cabin	isim
+B1	cage	isim
+B1	calculate	fiil
+B1	calculation	isim
+B1	calculator	isim
+B1	calf	isim
+B1	caller	isim
+B1	calm	sıfat
+B1	calmness	isim
+B1	camel	isim
+B1	campsite	isim
+B1	canal	isim
+B1	cancel	fiil
+B1	cancer	isim
+B1	candle	isim
+B1	canned	sıfat
+B1	canteen	isim
+B1	capable	sıfat
+B1	capacity	isim
+B1	capsule	isim
+B1	capture	isim · fiil
+B1	career	isim
+B1	careless	sıfat
+B1	carelessly	zarf
+B1	carelessness	isim
+B1	carpet	isim
+B1	carriage	isim
+B1	carton	isim
+B1	cashpoint	isim
+B1	casual	sıfat
+B1	categorize	fiil
+B1	category	isim
+B1	cattle	isim
+B1	caution	isim
+B1	cautious	sıfat
+B1	cave	isim
+B1	CD-ROM	isim
+B1	celebrity	isim
+B1	cell	isim
+B1	central	sıfat
+B1	central heating	isim
+B1	ceremony	isim
+B1	certainty	isim
+B1	challenging	sıfat
+B1	champion	isim
+B1	channel	isim
+B1	chaos	isim
+B1	characteristic	sıfat · isim
+B1	characterize	fiil
+B1	charge	isim · fiil
+B1	chariot	isim
+B1	charity	isim
+B1	charm	isim
+B1	chase	isim · fiil
+B1	chat show	isim
+B1	check-in counter	isim
+B1	check-in desk	isim
+B1	checkout	isim
+B1	cheerful	sıfat
+B1	chemist	isim
+B1	chemistry	isim
+B1	cherish	fiil
+B1	chest of drawers	isim
+B1	chewing gum	isim
+B1	chief	sıfat · isim
+B1	choir	isim
+B1	choke	fiil
+B1	Christian	sıfat
+B1	chronological	sıfat
+B1	chuckle	isim
+B1	circular	sıfat
+B1	circus	isim
+B1	citizenship	isim
+B1	civil	sıfat
+B1	civilization	isim
+B1	classical	sıfat
+B1	classify	fiil
+B1	cliff	isim
+B1	climate	isim
+B1	climber	isim
+B1	clinic	isim
+B1	clip	isim
+B1	closely	zarf
+B1	coal	isim
+B1	coastal	sıfat
+B1	cod	isim
+B1	coffin	isim
+B1	collapse	isim · fiil
+B1	collar	isim
+B1	columnist	isim
+B1	combination	isim
+B1	combine	fiil
+B1	comedian	isim
+B1	comedy	isim
+B1	comet	isim
+B1	comfort	isim
+B1	comma	isim
+B1	command	isim
+B1	comment	isim · fiil
+B1	commercial	sıfat · isim
+B1	commit	fiil
+B1	common sense	isim
+B1	commonly	zarf
+B1	companion	isim
+B1	comparison	isim
+B1	compete	fiil
+B1	competitive	sıfat
+B1	competitor	isim
+B1	complement	isim
+B1	completely	zarf
+B1	complex	sıfat
+B1	complicate	fiil
+B1	complicated	sıfat
+B1	compliment	isim
+B1	compose	fiil
+B1	composition	isim
+B1	compound	isim
+B1	compromise	isim · fiil
+B1	concentration	isim
+B1	concept	isim
+B1	concerned	sıfat
+B1	conclude	fiil
+B1	conclusion	isim
+B1	conduct	isim · fiil
+B1	confidence	isim
+B1	confirm	fiil
+B1	confirmation	isim
+B1	conflict	isim
+B1	confusing	sıfat
+B1	confusion	isim
+B1	congratulate	fiil
+B1	connect	fiil
+B1	connection	isim
+B1	conquer	fiil
+B1	conscious	sıfat
+B1	consequently	zarf
+B1	conservation	isim
+B1	conservative	sıfat
+B1	considerable	sıfat
+B1	consideration	isim
+B1	consonant	isim
+B1	constantly	zarf
+B1	constitute	fiil
+B1	constitution	isim
+B1	construct	fiil
+B1	construction	isim
+B1	consume	fiil
+B1	consumer	isim
+B1	consumption	isim
+B1	contain	fiil
+B1	content	sıfat · isim
+B1	continual	sıfat
+B1	continually	zarf
+B1	continuous	sıfat
+B1	continuously	zarf
+B1	contrary	sıfat
+B1	contribute	fiil
+B1	contribution	isim
+B1	controversial	sıfat
+B1	convey	fiil
+B1	convince	fiil
+B1	copyright	isim
+B1	correction	isim
+B1	cotton	isim
+B1	cough	isim · fiil
+B1	council	isim
+B1	counseling	isim
+B1	counter	isim · fiil
+B1	countless	sıfat
+B1	county	isim
+B1	courage	isim
+B1	courageous	sıfat
+B1	courgette	isim
+B1	craft	isim · fiil
+B1	crash	isim · fiil
+B1	creator	isim
+B1	criminal	sıfat · isim
+B1	crisis	isim
+B1	critic	isim
+B1	critical	sıfat
+B1	crop	isim
+B1	crossing	isim
+B1	crossroads	isim
+B1	crow	isim
+B1	cruel	sıfat
+B1	crush	isim
+B1	cucumber	isim
+B1	cultivate	fiil
+B1	cultural	sıfat
+B1	cure	isim · fiil
+B1	curiosity	isim
+B1	curious	sıfat
+B1	curiously	zarf
+B1	curly	sıfat
+B1	currency	isim
+B1	current	sıfat
+B1	currently	zarf
+B1	curriculum	isim
+B1	curtain	isim
+B1	curve	isim
+B1	cushion	isim
+B1	customs	isim
+B1	CV	isim
+B1	cycle	isim · fiil
+B1	daisy	isim
+B1	damage	isim · fiil
+B1	damaged	sıfat
+B1	damp	sıfat
+B1	dangerously	zarf
+B1	dare	fiil
+B1	darkness	isim
+B1	dating	isim
+B1	daze	isim
+B1	dazzle	isim
+B1	deadline	isim
+B1	deadly	sıfat
+B1	deaf	sıfat
+B1	dealer	isim
+B1	debris	isim
+B1	debt	isim
+B1	decision	isim
+B1	declaration	isim
+B1	declare	fiil
+B1	decline	isim · fiil
+B1	decrease	isim · fiil
+B1	dedicate	fiil
+B1	deed	isim
+B1	defeat	isim · fiil
+B1	defend	fiil
+B1	defender	isim
+B1	defense	isim
+B1	deficiency	isim
+B1	define	fiil
+B1	definite	sıfat
+B1	definite article	isim
+B1	definitely	zarf
+B1	definition	isim
+B1	delete	fiil
+B1	delicate	sıfat
+B1	delight	isim · fiil
+B1	delighted	sıfat
+B1	delightful	sıfat
+B1	deliver	fiil
+B1	delivery	isim
+B1	demand	isim · fiil
+B1	democracy	isim
+B1	democratic	sıfat
+B1	demonstrate	fiil
+B1	demonstration	isim
+B1	deny	fiil
+B1	depart	fiil
+B1	department	isim
+B1	departure	isim
+B1	dependent	sıfat · isim
+B1	deposit	isim · fiil
+B1	depressed	sıfat
+B1	depressing	sıfat
+B1	depression	isim
+B1	deprive	fiil
+B1	depth	isim
+B1	derive	fiil
+B1	deserve	fiil
+B1	designer	sıfat · isim
+B1	desire	isim · fiil
+B1	despair	isim
+B1	desperate	sıfat
+B1	despite	edat
+B1	destination	isim
+B1	destruction	isim
+B1	destructive	sıfat
+B1	detective	isim
+B1	determination	isim
+B1	determine	fiil
+B1	devastate	fiil
+B1	devastating	sıfat
+B1	development	isim
+B1	device	isim
+B1	devotion	isim
+B1	diagram	isim
+B1	dial	isim · fiil
+B1	dialog	isim
+B1	diameter	isim
+B1	diaper	isim
+B1	differ	fiil
+B1	digital	sıfat
+B1	diligence	isim
+B1	diligent	sıfat
+B1	dioxide	isim
+B1	directly	zarf
+B1	dirt	isim
+B1	disability	isim
+B1	disable	fiil
+B1	disabled	sıfat
+B1	disagreement	isim
+B1	disappoint	fiil
+B1	disappointment	isim
+B1	disaster	isim
+B1	disastrous	sıfat
+B1	disc jockey	isim
+B1	discomfort	isim
+B1	discount	isim
+B1	discourage	fiil
+B1	discovery	isim
+B1	discrimination	isim
+B1	disease	isim
+B1	disgusting	sıfat
+B1	dishwasher	isim
+B1	disk	isim
+B1	dissolve	fiil
+B1	distance	isim
+B1	distant	sıfat
+B1	distinction	isim
+B1	distinctly	zarf
+B1	distinguish	fiil
+B1	distribute	fiil
+B1	distribution	isim
+B1	district	isim
+B1	disturbance	isim
+B1	dive	isim · fiil
+B1	diver	isim
+B1	diverse	sıfat
+B1	divine	sıfat
+B1	diving	isim
+B1	divorced	sıfat
+B1	DJ	isim
+B1	doc	isim
+B1	document	isim
+B1	documentary	isim
+B1	dolphin	isim
+B1	dot	isim
+B1	downward	sıfat
+B1	doze	isim
+B1	dozen	belirleyici · isim
+B1	drag	fiil
+B1	dramatic	sıfat
+B1	drown	fiil
+B1	drunk	sıfat
+B1	dude	isim
+B1	dull	sıfat
+B1	dump	isim · fiil
+B1	dustbin	isim
+B1	dusty	sıfat
+B1	duty	isim
+B1	duty-free	sıfat
+B1	duvet	isim
+B1	dynasty	isim
+B1	eager	sıfat
+B1	eagerness	isim
+B1	earache	isim
+B1	earnest	sıfat
+B1	eastern	sıfat
+B1	easygoing	sıfat
+B1	eco	isim
+B1	ecological	sıfat
+B1	ecology	isim
+B1	economic	sıfat
+B1	economics	isim
+B1	economy	isim
+B1	ecosystem	isim
+B1	ecstasy	isim
+B1	edge	isim
+B1	edition	isim
+B1	educate	fiil
+B1	effective	sıfat
+B1	efficiency	isim
+B1	efficient	sıfat
+B1	elbow	isim
+B1	election	isim
+B1	electrical	sıfat
+B1	electricity	isim
+B1	electron	isim
+B1	electronic	sıfat
+B1	element	isim
+B1	eliminate	fiil
+B1	embarrass	fiil
+B1	embarrassed	sıfat
+B1	embarrassment	isim
+B1	emerge	fiil
+B1	emotion	isim
+B1	emotional	sıfat
+B1	emotionally	zarf
+B1	emperor	isim
+B1	emphasis	isim
+B1	emphasize	fiil
+B1	empire	isim
+B1	employment	isim
+B1	enable	fiil
+B1	enclose	fiil
+B1	encounter	isim · fiil
+B1	encouragement	isim
+B1	encouraging	sıfat
+B1	encyclopedia	isim
+B1	endanger	fiil
+B1	endless	sıfat
+B1	endure	fiil
+B1	enemy	isim
+B1	engage	fiil
+B1	engaged	sıfat
+B1	engine	isim
+B1	engineering	isim
+B1	Englishman	isim
+B1	enjoyable	sıfat
+B1	enjoyment	isim
+B1	enrich	fiil
+B1	ensure	fiil
+B1	entertain	fiil
+B1	entertainer	isim
+B1	enthusiasm	isim
+B1	enthusiast	isim
+B1	enthusiastic	sıfat
+B1	entire	sıfat
+B1	entirely	zarf
+B1	entry	isim
+B1	environmental	sıfat
+B1	environmentalist	isim
+B1	equal	sıfat · isim · fiil
+B1	equality	isim
+B1	equally	zarf
+B1	equipment	isim
+B1	era	isim
+B1	essence	isim
+B1	essential	sıfat
+B1	establishment	isim
+B1	estimate	isim · fiil
+B1	eternal	sıfat
+B1	eternity	isim
+B1	evenly	zarf
+B1	eventually	zarf
+B1	evident	sıfat
+B1	exact	sıfat · fiil
+B1	examination	isim
+B1	examine	fiil
+B1	examiner	isim
+B1	excellence	isim
+B1	excess	isim
+B1	exchange rate	isim
+B1	excitedly	zarf
+B1	excitement	isim
+B1	exclusive	sıfat
+B1	exhausted	sıfat
+B1	existence	isim
+B1	exit	isim · fiil
+B1	expand	fiil
+B1	expense	isim
+B1	experienced	sıfat
+B1	experiment	isim · fiil
+B1	exploration	isim
+B1	explosion	isim
+B1	expose	fiil
+B1	extend	fiil
+B1	extensively	zarf
+B1	extent	isim
+B1	extinct	sıfat
+B1	extinction	isim
+B1	extraordinary	sıfat
+B1	extreme	sıfat
+B1	extreme sports	isim
+B1	eyesight	isim
+B1	face to face	zarf
+B1	face-to-face	sıfat
+B1	facility	isim
+B1	fade	fiil
+B1	failure	isim
+B1	faint	sıfat · fiil
+B1	faithful	sıfat
+B1	fake	sıfat
+B1	fallen	sıfat
+B1	fantasy	isim
+B1	faraway	sıfat
+B1	farewell	isim
+B1	farming	isim
+B1	farmland	isim
+B1	farther	zarf
+B1	farthest	zarf
+B1	fascinate	fiil
+B1	fashionable	sıfat
+B1	fasten	fiil
+B1	favorable	sıfat
+B1	fax	isim · fiil
+B1	feast	isim
+B1	fellow	sıfat · isim
+B1	ferry	isim
+B1	festive	sıfat
+B1	fetch	fiil
+B1	feverishly	zarf
+B1	fifth	isim
+B1	filling	isim
+B1	film-maker	isim
+B1	filter	isim
+B1	finance	isim · fiil
+B1	financial	sıfat
+B1	finding	isim
+B1	finger	isim
+B1	fire station	isim
+B1	firefighter	isim
+B1	firework	isim
+B1	firm	sıfat · isim · fiil
+B1	firmly	zarf
+B1	first floor	isim
+B1	first lady	isim
+B1	first-floor	sıfat
+B1	fitness	isim
+B1	flash	sıfat · isim · fiil
+B1	flavor	isim
+B1	flock	isim
+B1	flow	isim · fiil
+B1	flu	isim
+B1	fluent	sıfat
+B1	fluently	zarf
+B1	flunk	fiil
+B1	flute	isim
+B1	fold	isim · fiil
+B1	folk	isim
+B1	fond	sıfat
+B1	fondness	isim
+B1	foolish	sıfat
+B1	foot	isim
+B1	forbidden	sıfat
+B1	forecast	isim
+B1	forehead	isim
+B1	forgive	fiil
+B1	formal	sıfat
+B1	formally	zarf
+B1	format	isim · fiil
+B1	former	sıfat
+B1	formula	isim
+B1	forth	zarf
+B1	fortnight	isim
+B1	fortunate	sıfat
+B1	foundation	isim
+B1	fountain	isim
+B1	fragment	isim
+B1	freely	zarf
+B1	freezer	isim
+B1	freezing	sıfat
+B1	frequency	isim
+B1	frequent	sıfat
+B1	frequently	zarf
+B1	freshman	isim
+B1	friendliness	isim
+B1	fright	isim
+B1	frost	isim · fiil
+B1	frozen	sıfat
+B1	frustrated	sıfat
+B1	frustration	isim
+B1	frying pan	isim
+B1	fuel	isim
+B1	full stop	isim
+B1	full-time	sıfat · zarf
+B1	fund	isim · fiil
+B1	funeral	isim
+B1	fur	isim
+B1	furnish	fiil
+B1	furthermore	zarf
+B1	furthest	zarf
+B1	fuss	isim
+B1	gain	isim · fiil
+B1	gall	isim
+B1	gallon	isim
+B1	gap	isim
+B1	gardening	isim
+B1	garment	isim
+B1	gay	sıfat
+B1	gee	ünlem
+B1	gene	isim
+B1	general	sıfat · isim
+B1	generally	zarf
+B1	generate	fiil
+B1	generous	sıfat
+B1	genetic	sıfat
+B1	genetically	zarf
+B1	genetics	isim
+B1	gentleman	isim
+B1	geographical	sıfat
+B1	geography	isim
+B1	geology	isim
+B1	gesture	isim
+B1	giant	sıfat
+B1	gifted	sıfat
+B1	giggle	isim
+B1	ginger	isim
+B1	giraffe	isim
+B1	glance	isim · fiil
+B1	glide	isim
+B1	glimpse	isim
+B1	glint	isim · fiil
+B1	global	sıfat
+B1	glorious	sıfat
+B1	glory	isim
+B1	goalkeeper	isim
+B1	goddess	isim
+B1	golfer	isim
+B1	goodness	ünlem
+B1	goods	isim
+B1	gorgeous	sıfat
+B1	gorilla	isim
+B1	gossip	isim · fiil
+B1	govern	fiil
+B1	governor	isim
+B1	gown	isim
+B1	grab	fiil
+B1	graceful	sıfat
+B1	graduation	isim
+B1	grant	isim · fiil
+B1	graph	isim
+B1	graphic	sıfat
+B1	graphics	isim
+B1	gratitude	isim
+B1	grave	isim
+B1	gravy	isim
+B1	greenhouse	isim
+B1	greeting	isim
+B1	grill	isim · fiil
+B1	groom	isim
+B1	ground floor	isim
+B1	grouping	isim
+B1	growth	isim
+B1	guarantee	isim · fiil
+B1	guidance	isim
+B1	guide	isim · fiil
+B1	guilt	isim
+B1	guilty	sıfat
+B1	guitarist	isim
+B1	gym	isim
+B1	gymnastics	isim
+B1	habitat	isim
+B1	hairdresser	isim
+B1	hairdryer	isim
+B1	hammer	isim · fiil
+B1	hand-held	sıfat
+B1	handball	isim
+B1	handkerchief	isim
+B1	handshake	isim
+B1	handwriting	isim
+B1	handy	sıfat
+B1	hang	isim · fiil
+B1	hanging	sıfat · isim
+B1	harbor	isim · fiil
+B1	hard-working	sıfat
+B1	hardship	isim
+B1	harness	isim
+B1	hasty	sıfat
+B1	hatch	isim
+B1	hatred	isim
+B1	haunt	isim · fiil
+B1	haven	isim
+B1	hazard	isim · fiil
+B1	headline	isim
+B1	heal	fiil
+B1	healing	sıfat
+B1	hearing	isim
+B1	heart attack	isim
+B1	hearted	sıfat
+B1	hearty	sıfat
+B1	heater	isim
+B1	heaven	isim
+B1	heavenly	sıfat
+B1	heel	isim
+B1	height	isim
+B1	helmet	isim
+B1	helpless	sıfat
+B1	herd	isim
+B1	hesitate	fiil
+B1	hidden	sıfat
+B1	highlight	isim · fiil
+B1	highly	zarf
+B1	hip	isim
+B1	hire	fiil
+B1	historian	isim
+B1	historic	sıfat
+B1	historical	sıfat
+B1	HIV	isim
+B1	holy	sıfat
+B1	homeless	sıfat
+B1	honest	sıfat
+B1	honestly	zarf
+B1	honesty	isim
+B1	honeymoon	isim
+B1	hop	isim
+B1	hopeful	sıfat
+B1	hopefully	zarf
+B1	hopeless	sıfat
+B1	horizon	isim
+B1	horn	isim
+B1	horrible	sıfat
+B1	horrify	fiil
+B1	hostel	isim
+B1	household	isim
+B1	housework	isim
+B1	huge	sıfat
+B1	humanity	isim
+B1	humid	sıfat
+B1	humor	isim
+B1	humorous	sıfat
+B1	hunger	isim
+B1	hunt	isim · fiil
+B1	hurriedly	zarf
+B1	hut	isim
+B1	ice hockey	isim
+B1	ice skating	isim
+B1	identity	isim
+B1	identity card	isim
+B1	idiom	isim
+B1	idol	isim
+B1	ignore	fiil
+B1	illegally	zarf
+B1	illness	isim
+B1	illuminate	fiil
+B1	imaginary	sıfat
+B1	imitate	fiil
+B1	immediate	sıfat
+B1	immediately	zarf
+B1	immigrate	fiil
+B1	immigration	isim
+B1	impair	fiil
+B1	impression	isim
+B1	impressive	sıfat
+B1	improper	sıfat
+B1	improvement	isim
+B1	incident	isim
+B1	including	edat
+B1	income	isim
+B1	inconvenient	sıfat
+B1	incorrect	sıfat
+B1	increasingly	zarf
+B1	incredible	sıfat
+B1	incredibly	zarf
+B1	indefinite article	isim
+B1	independent	sıfat
+B1	indirect	sıfat
+B1	indirectly	zarf
+B1	individual	sıfat · isim
+B1	indoors	zarf
+B1	industrial	sıfat
+B1	industry	isim
+B1	inevitable	sıfat
+B1	infection	isim
+B1	infinitive	isim
+B1	inform	fiil
+B1	informative	sıfat
+B1	ingredient	isim
+B1	inhabitant	isim
+B1	inhale	fiil
+B1	initial	sıfat · isim
+B1	initially	zarf
+B1	inject	fiil
+B1	injury	isim
+B1	ink	isim
+B1	innermost	sıfat
+B1	innocent	sıfat
+B1	innovator	isim
+B1	inquiry	isim
+B1	insane	sıfat
+B1	inscribe	fiil
+B1	inscription	isim
+B1	insight	isim
+B1	insist	fiil
+B1	inspection	isim
+B1	inspire	fiil
+B1	install	fiil
+B1	instance	isim
+B1	instead of	edat
+B1	institute	isim · fiil
+B1	instruction	isim
+B1	instructor	isim
+B1	insurance	isim
+B1	intend	fiil
+B1	intense	sıfat
+B1	intensive	sıfat
+B1	intention	isim
+B1	intentionally	zarf
+B1	interact	fiil
+B1	interaction	isim
+B1	intermediate	sıfat
+B1	intermission	isim
+B1	internal	sıfat
+B1	internationally	zarf
+B1	interrupt	fiil
+B1	interval	isim
+B1	interviewee	isim
+B1	introduction	isim
+B1	invasion	isim
+B1	invest	fiil
+B1	investigation	isim
+B1	invitation	isim
+B1	involuntarily	zarf
+B1	involve	fiil
+B1	involved	sıfat
+B1	iron	isim · fiil
+B1	ironing	isim
+B1	irregular	sıfat
+B1	irritate	fiil
+B1	isle	isim
+B1	isolation	isim
+B1	ivory	isim
+B1	jade	isim
+B1	jail	isim
+B1	jar	isim
+B1	jazz	isim
+B1	jealous	sıfat
+B1	jewel	isim
+B1	jog	isim · fiil
+B1	jogging	isim
+B1	joint	sıfat · isim
+B1	journal	isim
+B1	journalist	isim
+B1	judgment	isim
+B1	jug	isim
+B1	juicy	sıfat
+B1	jumper	isim
+B1	jungle	isim
+B1	justice	isim
+B1	kettle	isim
+B1	keyboard	isim
+B1	killing	isim
+B1	kindness	isim
+B1	kitten	isim
+B1	knit	fiil
+B1	lab	isim
+B1	laboratory	isim
+B1	ladder	isim
+B1	lamb	isim
+B1	landlord	isim
+B1	largely	zarf
+B1	lasting	sıfat
+B1	latecomer	isim
+B1	lately	zarf
+B1	laughter	isim
+B1	launch	fiil · isim
+B1	lawful	sıfat
+B1	lay	fiil
+B1	layer	isim
+B1	leadership	isim
+B1	leading	sıfat
+B1	league	isim
+B1	lean	sıfat · fiil
+B1	leap	isim · fiil
+B1	lecture	isim
+B1	legal	sıfat
+B1	legally	zarf
+B1	length	isim
+B1	lessen	fiil
+B1	lettuce	isim
+B1	liar	isim
+B1	liberate	fiil
+B1	liberation	isim
+B1	librarian	isim
+B1	lifeguard	isim
+B1	lifelong	sıfat
+B1	lift	isim · fiil
+B1	lighter	isim
+B1	lightly	zarf
+B1	lightning	isim
+B1	likeness	isim
+B1	limit	isim · fiil
+B1	limitation	isim
+B1	limited	sıfat
+B1	limp	fiil
+B1	link	isim · fiil
+B1	liquid	sıfat · isim
+B1	literary	sıfat
+B1	literature	isim
+B1	liver	isim
+B1	loaf	isim
+B1	locate	fiil
+B1	location	isim
+B1	lodge	isim · fiil
+B1	log	isim
+B1	logic	isim
+B1	logo	isim
+B1	lorry	isim
+B1	loss	isim
+B1	lottery	isim
+B1	loud	sıfat · zarf
+B1	loudspeaker	isim
+B1	lovingly	zarf
+B1	loyal	sıfat
+B1	loyalty	isim
+B1	luggage	isim
+B1	lung	isim
+B1	luxury	sıfat · isim
+B1	magical	sıfat
+B1	magician	isim
+B1	magnificent	sıfat
+B1	mailbox	isim
+B1	main	sıfat
+B1	maintain	fiil
+B1	maintenance	isim
+B1	majority	isim
+B1	management	isim
+B1	mankind	isim
+B1	maple	isim
+B1	marble	isim
+B1	march	isim · fiil
+B1	marine	sıfat
+B1	marked	sıfat
+B1	marriage	isim
+B1	mash	fiil
+B1	mass	sıfat · isim
+B1	massive	sıfat
+B1	mathematician	isim
+B1	mathematics	isim
+B1	maximum	sıfat · isim
+B1	mayor	isim
+B1	meaningful	sıfat
+B1	meanwhile	zarf
+B1	measure	isim · fiil
+B1	measurement	isim
+B1	mechanic	isim
+B1	mechanical	sıfat
+B1	meditate	fiil
+B1	meditation	isim
+B1	Mediterranean	isim
+B1	medium	sıfat · isim
+B1	melt	fiil
+B1	membership	isim
+B1	memorable	sıfat
+B1	memorize	fiil
+B1	mend	fiil
+B1	mental	sıfat
+B1	mentally	zarf
+B1	merchant	isim
+B1	mere	sıfat
+B1	merely	zarf
+B1	mess	isim · fiil
+B1	message board	isim
+B1	messy	sıfat
+B1	middle-aged	sıfat
+B1	mild	sıfat
+B1	mile	isim
+B1	mineral	isim
+B1	minimize	fiil
+B1	minimum	sıfat · isim
+B1	minor	sıfat
+B1	minority	isim
+B1	minus	edat
+B1	miracle	isim
+B1	mischief	isim
+B1	miserable	sıfat
+B1	misery	isim
+B1	mislead	fiil
+B1	mission	isim
+B1	misty	sıfat
+B1	misunderstanding	isim
+B1	mixing bowl	isim
+B1	modal verb	isim
+B1	modem	isim
+B1	moderate	sıfat
+B1	modify	fiil
+B1	moisture	isim
+B1	molecule	isim
+B1	monitor	isim · fiil
+B1	monk	isim
+B1	monster	isim
+B1	monthly	sıfat · zarf
+B1	monument	isim
+B1	moral	sıfat · isim
+B1	moreover	zarf
+B1	mosquito	isim
+B1	moss	isim
+B1	motherland	isim
+B1	motionless	sıfat
+B1	motivate	fiil
+B1	motivation	isim
+B1	motive	isim
+B1	motor	isim
+B1	motorcycle	isim
+B1	motto	isim
+B1	mount	isim · fiil
+B1	mountaintop	isim
+B1	mourn	fiil
+B1	movement	isim
+B1	mud	isim
+B1	mule	isim
+B1	murderer	isim
+B1	muscle	isim
+B1	mustard	isim
+B1	mutual	sıfat
+B1	myth	isim
+B1	nail	isim
+B1	naked	sıfat
+B1	nap	isim
+B1	narrate	fiil
+B1	narrative	sıfat
+B1	narrow	sıfat
+B1	nasty	sıfat
+B1	nationalist	isim
+B1	naturally	zarf
+B1	navy blue	sıfat
+B1	nearby	sıfat · zarf
+B1	necklace	isim
+B1	nectar	isim
+B1	needle	isim
+B1	negotiate	fiil
+B1	negotiation	isim
+B1	neighborhood	isim
+B1	nephew	isim
+B1	nervousness	isim
+B1	ness	isim
+B1	network	isim
+B1	neutral	sıfat
+B1	nevertheless	zarf
+B1	newborn	sıfat
+B1	newcomer	isim
+B1	newly	zarf
+B1	next door	zarf
+B1	next-door	sıfat
+B1	nickname	isim
+B1	niece	isim
+B1	nightlife	isim
+B1	nod	isim · fiil
+B1	noisily	zarf
+B1	none	zamir
+B1	nonetheless	zarf
+B1	nonsense	isim
+B1	nor	bağlaç
+B1	normally	zarf
+B1	northeast	sıfat · isim
+B1	northeastern	sıfat
+B1	northern	sıfat
+B1	northwest	sıfat · isim
+B1	northwestern	sıfat
+B1	noticeable	sıfat
+B1	noticeboard	isim
+B1	notion	isim
+B1	notorious	sıfat
+B1	novelist	isim
+B1	nowhere	zarf
+B1	nuclear	sıfat
+B1	nucleus	isim
+B1	numerous	sıfat
+B1	nutrient	isim
+B1	nutrition	isim
+B1	nutritious	sıfat
+B1	object	isim · fiil
+B1	objection	isim
+B1	objective	sıfat · isim
+B1	observation	isim
+B1	observe	fiil
+B1	obstacle	isim
+B1	obtain	fiil
+B1	obvious	sıfat
+B1	obviously	zarf
+B1	occasion	isim · fiil
+B1	occasional	sıfat
+B1	occasionally	zarf
+B1	occupy	fiil
+B1	occur	fiil
+B1	ocean	isim
+B1	offensive	sıfat
+B1	officially	zarf
+B1	oily	sıfat
+B1	old-fashioned	sıfat
+B1	oneself	zamir
+B1	onstage	sıfat
+B1	onto	edat
+B1	opening	isim
+B1	operation	isim
+B1	opposition	isim
+B1	oppress	fiil
+B1	oppression	isim
+B1	option	isim
+B1	oral	sıfat · isim
+B1	orbit	isim
+B1	orchestra	isim
+B1	orderly	sıfat
+B1	ordinary	sıfat
+B1	organ	isim
+B1	organic	sıfat
+B1	organism	isim
+B1	organization	isim
+B1	origin	isim
+B1	otherwise	zarf
+B1	ought to	fiil
+B1	out-of-date	sıfat
+B1	outdoor	sıfat
+B1	outdoors	zarf
+B1	outer	sıfat
+B1	outlaw	isim
+B1	outline	isim · fiil
+B1	outstanding	sıfat
+B1	outward	sıfat
+B1	outweigh	fiil
+B1	overcome	fiil
+B1	overjoyed	sıfat
+B1	overnight	sıfat · zarf
+B1	overwhelm	fiil
+B1	overwhelming	sıfat
+B1	overwork	isim
+B1	owe	fiil
+B1	owing	sıfat
+B1	oxygen	isim
+B1	pace	isim · fiil
+B1	package	isim
+B1	packing	isim
+B1	paddle	isim · fiil
+B1	paid	sıfat
+B1	pain	isim
+B1	painful	sıfat
+B1	pale	sıfat
+B1	palm	isim
+B1	parachute	isim
+B1	paradise	isim
+B1	paralyze	fiil
+B1	parcel	isim
+B1	parental	sıfat
+B1	parking	isim
+B1	parrot	isim
+B1	part-time	sıfat · zarf
+B1	partial	sıfat
+B1	participant	isim
+B1	participate	fiil
+B1	participle	isim
+B1	particularly	zarf
+B1	passion	isim
+B1	passive	sıfat
+B1	passport	isim
+B1	password	isim
+B1	patience	isim
+B1	patrol	isim
+B1	pattern	isim
+B1	pause	isim · fiil
+B1	peanut	isim
+B1	peculiar	sıfat
+B1	penniless	sıfat
+B1	penny	isim
+B1	per	edat
+B1	percent	isim
+B1	performer	isim
+B1	permanent	sıfat
+B1	permanently	zarf
+B1	permit	fiil
+B1	personally	zarf
+B1	persuade	fiil
+B1	persuasive	sıfat
+B1	phantom	sıfat · isim
+B1	pharmacy	isim
+B1	phenomenon	isim
+B1	philosopher	isim
+B1	philosophy	isim
+B1	phoenix	isim
+B1	photocopy	isim
+B1	phrasal verb	isim
+B1	phrase	isim
+B1	physics	isim
+B1	pie	isim
+B1	piety	isim
+B1	pillow	isim
+B1	pin	isim · fiil
+B1	pineapple	isim
+B1	pipe	isim
+B1	pit	isim
+B1	plain	sıfat
+B1	platform	isim
+B1	pleasantly	zarf
+B1	plug	isim · fiil
+B1	pocket money	isim
+B1	poet	isim
+B1	poetry	isim
+B1	poison	isim · fiil
+B1	poisonous	sıfat
+B1	pole	isim
+B1	policy	isim
+B1	politely	zarf
+B1	politician	isim
+B1	politics	isim
+B1	pollutant	isim
+B1	pond	isim
+B1	popcorn	isim
+B1	pork	isim
+B1	port	isim
+B1	positive	sıfat
+B1	positively	zarf
+B1	possess	fiil
+B1	possession	isim
+B1	possessive	sıfat
+B1	possibility	isim
+B1	postcard	isim
+B1	postman	isim
+B1	pot	isim
+B1	potential	sıfat · isim
+B1	pottery	isim
+B1	pound	isim · fiil
+B1	poverty	isim
+B1	powder	isim · fiil
+B1	practical	sıfat
+B1	praise	isim · fiil
+B1	prayer	isim
+B1	precious	sıfat
+B1	preference	isim
+B1	prefix	isim
+B1	pregnant	sıfat
+B1	prejudice	isim
+B1	preparation	isim
+B1	prepared	sıfat
+B1	preposition	isim
+B1	preschool	sıfat
+B1	prescription	isim
+B1	presence	isim
+B1	presentation	isim
+B1	preservation	isim
+B1	preserve	fiil
+B1	president	isim
+B1	press	isim · fiil
+B1	previous	sıfat
+B1	priest	isim
+B1	primarily	zarf
+B1	primary school	isim
+B1	primitive	sıfat
+B1	principle	isim
+B1	prison	isim
+B1	prisoner	isim
+B1	privacy	isim
+B1	prize	isim
+B1	probability	isim
+B1	proceed	fiil
+B1	process	isim · fiil
+B1	proclaim	fiil
+B1	procrastination	isim
+B1	producer	isim
+B1	productive	sıfat
+B1	profession	isim
+B1	professor	isim
+B1	progress	isim · fiil
+B1	prohibition	isim
+B1	prominent	sıfat
+B1	promote	fiil
+B1	promotion	isim
+B1	pronoun	isim
+B1	proof	isim
+B1	properly	zarf
+B1	property	isim
+B1	proportion	isim
+B1	proposal	isim
+B1	propose	fiil
+B1	prosperity	isim
+B1	prosperous	sıfat
+B1	protect	fiil
+B1	protection	isim
+B1	protective	sıfat
+B1	protest	isim · fiil
+B1	proud	sıfat
+B1	prove	fiil
+B1	proverb	isim
+B1	provided	bağlaç
+B1	psychological	sıfat
+B1	pub	isim
+B1	public transport	isim
+B1	publicly	zarf
+B1	publisher	isim
+B1	pullover	isim
+B1	pump	isim
+B1	punish	fiil
+B1	punishment	isim
+B1	pupil	isim
+B1	puppy	isim
+B1	pure	sıfat
+B1	purify	fiil
+B1	purse	isim
+B1	puzzle	isim · fiil
+B1	quake	isim
+B1	qualified	sıfat
+B1	qualify	fiil
+B1	quantity	isim
+B1	question mark	isim
+B1	questionnaire	isim
+B1	queue	isim · fiil
+B1	race	isim · fiil
+B1	racial	sıfat
+B1	radiation	isim
+B1	rage	isim
+B1	rail	isim
+B1	railroad	isim
+B1	railway	isim
+B1	rainfall	isim
+B1	rainforest	isim
+B1	rank	isim
+B1	rapid	sıfat
+B1	rapidly	zarf
+B1	rare	sıfat
+B1	rarely	zarf
+B1	raspberry	isim
+B1	ration	isim
+B1	rational	sıfat
+B1	razor	isim
+B1	react	fiil
+B1	realistic	sıfat
+B1	reality	isim
+B1	rearrange	fiil
+B1	reasonable	sıfat
+B1	rebuild	fiil
+B1	recall	fiil · isim
+B1	reception	isim
+B1	recite	fiil
+B1	reclaim	fiil
+B1	recognize	fiil
+B1	recommend	fiil
+B1	recording	isim
+B1	recover	fiil
+B1	recovery	isim
+B1	recycled	sıfat
+B1	recycling	isim
+B1	reduce	fiil
+B1	reduction	isim
+B1	reef	isim
+B1	referee	isim
+B1	reflection	isim
+B1	refreshments	isim
+B1	refund	isim
+B1	refusal	isim
+B1	refuse	isim · fiil
+B1	regain	fiil
+B1	regard	isim · fiil
+B1	regarding	edat
+B1	region	isim
+B1	regional	sıfat
+B1	register	isim · fiil
+B1	registration	isim
+B1	regulation	isim
+B1	reject	fiil
+B1	relate	fiil
+B1	relation	isim
+B1	relationship	isim
+B1	relative	sıfat · isim
+B1	relatively	zarf
+B1	relaxing	sıfat
+B1	reliable	sıfat
+B1	religion	isim
+B1	religious	sıfat
+B1	rely	fiil
+B1	remainder	isim
+B1	remark	isim · fiil
+B1	remarkable	sıfat
+B1	remedy	isim
+B1	remembrance	isim
+B1	remote control	isim
+B1	remove	fiil
+B1	renew	fiil
+B1	repay	fiil
+B1	repeatedly	zarf
+B1	representative	isim
+B1	reproduce	fiil
+B1	republic	isim
+B1	reputation	isim
+B1	require	fiil
+B1	requirement	isim
+B1	rescue	isim · fiil
+B1	researcher	isim
+B1	resemble	fiil
+B1	reservation	isim
+B1	reserve	isim · fiil
+B1	resident	sıfat · isim
+B1	residential	sıfat
+B1	resist	fiil
+B1	resolve	fiil
+B1	resort	isim · fiil
+B1	resource	isim
+B1	respect	isim · fiil
+B1	respectable	sıfat
+B1	respond	fiil
+B1	responsibility	isim
+B1	responsible	sıfat
+B1	rest	isim · fiil
+B1	restore	fiil
+B1	restrict	fiil
+B1	retail	isim
+B1	retain	fiil
+B1	retell	fiil
+B1	retrospect	isim
+B1	reunification	isim
+B1	reunify	fiil
+B1	revise	fiil
+B1	revision	isim
+B1	reward	isim · fiil
+B1	rewrite	fiil
+B1	rid	fiil
+B1	riddle	isim · fiil
+B1	ridiculous	sıfat
+B1	ripe	sıfat
+B1	rise	isim · fiil
+B1	risk	isim · fiil
+B1	roadside	isim
+B1	robot	isim
+B1	rolling	sıfat
+B1	rotten	sıfat
+B1	rough	sıfat
+B1	routine	isim
+B1	rubber	isim
+B1	rubbish	isim
+B1	rudely	zarf
+B1	runaway	isim
+B1	runway	isim
+B1	sacred	sıfat
+B1	sadness	isim
+B1	safari	isim
+B1	safeguard	isim · fiil
+B1	safely	zarf
+B1	safety	isim
+B1	salesman	isim
+B1	salmon	isim
+B1	sand	isim
+B1	sandal	isim
+B1	satellite	isim
+B1	satisfaction	isim
+B1	satisfied	sıfat
+B1	saucepan	isim
+B1	saucer	isim
+B1	scan	isim · fiil
+B1	scare	fiil
+B1	scared	sıfat
+B1	scary	sıfat
+B1	scatter	fiil
+B1	scenic	sıfat
+B1	scholar	isim
+B1	scholarship	isim
+B1	schoolmate	isim
+B1	schoolteacher	isim
+B1	science fiction	isim
+B1	scold	fiil
+B1	scope	isim
+B1	score	isim · fiil
+B1	scratch	isim · fiil
+B1	sculpture	isim
+B1	season	isim
+B1	seawater	isim
+B1	seaweed	isim
+B1	second-hand	sıfat · zarf
+B1	secondary school	isim
+B1	secretly	zarf
+B1	secure	sıfat · fiil
+B1	security	isim
+B1	seize	fiil
+B1	select	sıfat · fiil
+B1	selection	isim
+B1	self-service	sıfat
+B1	selfish	sıfat
+B1	sensation	isim
+B1	separation	isim
+B1	sequence	isim
+B1	series	isim
+B1	serious	sıfat
+B1	server	isim
+B1	service	isim · fiil
+B1	session	isim
+B1	setting	isim
+B1	settle	fiil
+B1	settlement	isim
+B1	settler	isim
+B1	severe	sıfat
+B1	severely	zarf
+B1	sex	isim
+B1	shadowy	sıfat
+B1	shallow	sıfat
+B1	shame	isim
+B1	shameful	sıfat
+B1	sharp	sıfat · zarf
+B1	shave	fiil
+B1	sheer	sıfat
+B1	sheet	isim
+B1	shelter	isim
+B1	sheriff	isim
+B1	shift	isim · fiil
+B1	shiny	sıfat
+B1	shiver	fiil
+B1	shocked	sıfat
+B1	shocking	sıfat
+B1	shopper	isim
+B1	shortage	isim
+B1	shortly	zarf
+B1	shrimp	isim
+B1	sickness	isim
+B1	sidewalk	isim
+B1	sigh	isim · fiil
+B1	signal	isim · fiil
+B1	signature	isim
+B1	significance	isim
+B1	signpost	isim
+B1	silent	sıfat
+B1	silk	isim
+B1	similarity	isim
+B1	similarly	zarf
+B1	simplify	fiil
+B1	simultaneously	zarf
+B1	skeleton	isim
+B1	skin	isim
+B1	skyscraper	isim
+B1	slavery	isim
+B1	sleeve	isim
+B1	slight	sıfat · isim
+B1	slightly	zarf
+B1	slip	isim · fiil
+B1	slogan	isim
+B1	slope	isim
+B1	slot	isim
+B1	smoker	isim
+B1	sneeze	isim · fiil
+B1	snowboard	isim
+B1	snowstorm	isim
+B1	soap opera	isim
+B1	social networking	isim
+B1	socially	zarf
+B1	soil	isim · fiil
+B1	solid	sıfat
+B1	somehow	zarf
+B1	someplace	zarf
+B1	sometime	zarf
+B1	sometimes	zarf
+B1	soothe	fiil
+B1	sophomore	isim
+B1	sore	sıfat
+B1	sorrow	isim
+B1	sort	isim · fiil
+B1	soul	isim
+B1	sour	sıfat
+B1	southeast	sıfat · isim
+B1	southern	sıfat
+B1	southwest	sıfat · isim
+B1	souvenir	isim
+B1	sparkle	isim
+B1	specialist	isim
+B1	specialize	fiil
+B1	specially	zarf
+B1	spectacular	sıfat
+B1	spectator	isim
+B1	spelling	isim
+B1	sphere	isim
+B1	spice	isim
+B1	spicy	sıfat
+B1	spider	isim
+B1	spinach	isim
+B1	spiral	sıfat
+B1	spirit	isim
+B1	spiritual	sıfat
+B1	spoil	fiil
+B1	sponge	isim
+B1	sponsor	isim · fiil
+B1	sports	sıfat
+B1	sportsmanship	isim
+B1	stable	sıfat
+B1	stall	isim
+B1	standard	sıfat · isim
+B1	stare	fiil
+B1	status	isim
+B1	steadily	zarf
+B1	steady	sıfat
+B1	steam	isim
+B1	steel	isim
+B1	steep	sıfat
+B1	stem	fiil
+B1	stick	isim · fiil
+B1	sticker	isim
+B1	sticky	sıfat
+B1	stir	fiil
+B1	storage	isim
+B1	stormy	sıfat
+B1	storyteller	isim
+B1	strain	isim · fiil
+B1	strangely	zarf
+B1	strategic	sıfat
+B1	straw	isim
+B1	strawberry	isim
+B1	stream	isim · fiil
+B1	strengthen	fiil
+B1	stress	isim · fiil
+B1	stressed	sıfat
+B1	stressful	sıfat
+B1	stretch	fiil
+B1	stricken	sıfat
+B1	strip	isim · fiil
+B1	stripe	isim
+B1	struggle	isim · fiil
+B1	stubborn	sıfat
+B1	stuck	sıfat
+B1	studio	isim
+B1	stuffed	sıfat
+B1	stumble	fiil
+B1	stun	fiil
+B1	stunning	sıfat
+B1	stupid	sıfat
+B1	stylish	sıfat
+B1	subconscious	sıfat
+B1	submarine	isim
+B1	substantial	sıfat
+B1	substitute	isim · fiil
+B1	suddenly	zarf
+B1	suffer	fiil
+B1	sufficient	sıfat
+B1	suffix	isim
+B1	suicide	isim
+B1	summarize	fiil
+B1	summit	isim
+B1	sunbathe	fiil
+B1	sundial	isim
+B1	sunrise	isim
+B1	sunset	isim
+B1	superior	sıfat
+B1	superstition	isim
+B1	supply	isim · fiil
+B1	supporter	isim
+B1	supportive	sıfat
+B1	suppose	fiil
+B1	supposedly	zarf
+B1	surely	zarf
+B1	surface	isim
+B1	surgeon	isim
+B1	surgery	isim
+B1	surprisingly	zarf
+B1	surround	fiil
+B1	surrounding	sıfat
+B1	survival	isim
+B1	survivor	isim
+B1	suspect	isim · fiil
+B1	suspicion	isim
+B1	swarm	isim
+B1	swear	fiil
+B1	sweatshirt	isim
+B1	swell	fiil
+B1	swimmer	isim
+B1	switch	isim · fiil
+B1	swollen	sıfat
+B1	sword	isim
+B1	sympathy	isim
+B1	symptom	isim
+B1	syndrome	isim
+B1	systematic	sıfat
+B1	tablet	isim
+B1	takeaway	isim
+B1	takeoff	isim
+B1	tale	isim
+B1	talented	sıfat
+B1	talkative	sıfat
+B1	tank	isim
+B1	taste	isim · fiil
+B1	tasteless	sıfat
+B1	tasty	sıfat
+B1	tax	isim
+B1	teaching	isim
+B1	teammate	isim
+B1	teamwork	isim
+B1	tease	isim · fiil
+B1	technique	isim
+B1	technological	sıfat
+B1	teen	isim
+B1	telecommunications	isim
+B1	telegram	isim
+B1	teller	isim
+B1	temper	isim · fiil
+B1	temporary	sıfat
+B1	tempt	fiil
+B1	tend	fiil
+B1	tendency	isim
+B1	tense	sıfat · isim
+B1	tension	isim
+B1	tent	isim
+B1	term	isim
+B1	terminal	isim
+B1	terribly	zarf
+B1	terrific	sıfat
+B1	terrified	sıfat
+B1	terror	isim
+B1	terrorism	isim
+B1	thankful	sıfat
+B1	theft	isim
+B1	theory	isim
+B1	thirst	isim · fiil
+B1	thorough	sıfat
+B1	threat	isim
+B1	threatening	sıfat
+B1	thriller	isim
+B1	throughout	edat
+B1	thumb	isim
+B1	thump	fiil
+B1	thunder	isim
+B1	thunderous	sıfat
+B1	thus	zarf
+B1	tick	isim · fiil
+B1	tide	isim
+B1	tighten	fiil
+B1	tightly	zarf
+B1	tile	isim
+B1	timely	sıfat
+B1	tin	isim
+B1	tiny	sıfat
+B1	tire	fiil
+B1	tiring	sıfat
+B1	tissue	isim
+B1	tobacco	isim
+B1	tongue	isim
+B1	toothpaste	isim
+B1	tornado	isim
+B1	toss	fiil
+B1	total	sıfat · isim
+B1	totally	zarf
+B1	tourism	isim
+B1	tournament	isim
+B1	trace	isim · fiil
+B1	tracksuit	isim
+B1	traditionally	zarf
+B1	traffic jam	isim
+B1	tragedy	isim
+B1	tragic	sıfat
+B1	trail	isim · fiil
+B1	transfer	isim · fiil
+B1	transform	fiil
+B1	transformation	isim
+B1	transitional	sıfat
+B1	translate	fiil
+B1	transport	isim · fiil
+B1	transportation	isim
+B1	trash	isim
+B1	travel agent	isim
+B1	treat	isim · fiil
+B1	treatment	isim
+B1	tremble	fiil
+B1	tremendous	sıfat
+B1	trend	isim
+B1	trigger	isim
+B1	trim	isim
+B1	triumph	isim
+B1	tropical	sıfat
+B1	trumpet	isim
+B1	trustworthy	sıfat
+B1	tumble	fiil
+B1	tuna	isim
+B1	turbulence	isim
+B1	turning	isim
+B1	turtle	isim
+B1	twin	isim
+B1	twist	isim · fiil
+B1	typical	sıfat
+B1	typically	zarf
+B1	unable	sıfat
+B1	unafraid	sıfat
+B1	unbelievable	sıfat
+B1	uncertainty	isim
+B1	unclear	sıfat
+B1	uncontrollable	sıfat
+B1	uncover	fiil
+B1	underage	sıfat
+B1	undergo	fiil
+B1	underneath	zarf · edat
+B1	underpants	isim
+B1	undo	fiil
+B1	undress	fiil
+B1	unemployed	sıfat
+B1	unemployment	isim
+B1	unexpected	sıfat
+B1	unexpectedly	zarf
+B1	unfairly	zarf
+B1	unfit	sıfat
+B1	unfold	fiil
+B1	unfortunate	sıfat
+B1	unfriendly	sıfat
+B1	unheard	sıfat
+B1	unify	fiil
+B1	uninterested	sıfat
+B1	uninteresting	sıfat
+B1	union	isim
+B1	unique	sıfat
+B1	unite	fiil
+B1	universe	isim
+B1	unless	bağlaç
+B1	unlikely	sıfat
+B1	unlucky	sıfat
+B1	unpack	fiil
+B1	unpredictable	sıfat
+B1	unrelated	sıfat
+B1	untidy	sıfat
+B1	unusually	zarf
+B1	unwanted	sıfat
+B1	unwell	sıfat
+B1	up-to-date	sıfat
+B1	update	isim · fiil
+B1	uplifted	sıfat
+B1	upload	fiil
+B1	upper	sıfat
+B1	upward	sıfat
+B1	urge	isim · fiil
+B1	urgent	sıfat
+B1	usage	isim
+B1	used to	fiil
+B1	useless	sıfat
+B1	vacancy	isim
+B1	vague	sıfat
+B1	vain	sıfat
+B1	valuable	sıfat
+B1	van	isim
+B1	variety	isim
+B1	various	sıfat
+B1	vary	fiil
+B1	vast	sıfat
+B1	vegetarian	sıfat · isim
+B1	vehicle	isim
+B1	vein	isim
+B1	vessel	isim
+B1	vet	isim
+B1	via	edat
+B1	vice	sıfat
+B1	vice president	isim
+B1	victim	isim
+B1	victory	isim
+B1	video clip	isim
+B1	viewpoint	isim
+B1	violence	isim
+B1	violently	zarf
+B1	virtual	sıfat
+B1	virus	isim
+B1	visa	isim
+B1	visible	sıfat
+B1	vision	isim
+B1	visual	sıfat
+B1	visually	zarf
+B1	vivid	sıfat
+B1	vividly	zarf
+B1	volcano	isim
+B1	volume	isim
+B1	volunteer	isim · fiil
+B1	vowel	isim
+B1	voyage	isim
+B1	wagon	isim
+B1	ward	isim
+B1	wardrobe	isim
+B1	warmly	zarf
+B1	warmth	isim
+B1	warn	fiil
+B1	warning	isim
+B1	warranty	isim
+B1	warrior	isim
+B1	washbowl	isim
+B1	waste	sıfat · isim · fiil
+B1	wasteful	sıfat
+B1	waterfall	isim
+B1	wax	isim · fiil
+B1	weakness	isim
+B1	weapon	isim
+B1	weather forecast	isim
+B1	webcam	isim
+B1	weird	sıfat
+B1	well-dressed	sıfat
+B1	westward	zarf
+B1	wetland	isim
+B1	whale	isim
+B1	whenever	zarf · bağlaç
+B1	wherever	bağlaç
+B1	whether	bağlaç
+B1	whichever	belirleyici · zamir
+B1	whisper	isim · fiil
+B1	whistle	isim · fiil
+B1	whoever	zamir
+B1	widespread	sıfat
+B1	wildlife	isim
+B1	wildly	zarf
+B1	willingness	isim
+B1	windscreen	isim
+B1	windsurfing	isim
+B1	wing	isim
+B1	wire	isim · fiil
+B1	wither	fiil
+B1	witness	isim · fiil
+B1	wizard	sıfat
+B1	working	sıfat
+B1	workout	isim
+B1	workplace	isim
+B1	workshop	isim
+B1	worn	sıfat
+B1	worth	sıfat
+B1	worthwhile	sıfat
+B1	worthy	sıfat
+B1	wound	isim · fiil
+B1	wrap	isim · fiil
+B1	wrapping	isim
+B1	wrist	isim
+B1	wristwatch	isim
+B1	written	sıfat
+B1	yell	isim · fiil
+B1	yoga	isim
+B2	abandoned	sıfat
+B2	abnormally	zarf
+B2	abolish	fiil
+B2	aboriginal	sıfat
+B2	abruptly	zarf
+B2	absentee	isim
+B2	absurd	sıfat
+B2	abuse	isim
+B2	accessibility	isim
+B2	accommodation	isim
+B2	accordingly	zarf
+B2	accumulate	fiil
+B2	accusation	isim
+B2	achievable	sıfat
+B2	acid	isim
+B2	acquisition	isim
+B2	actively	zarf
+B2	actual	sıfat
+B2	acute	sıfat
+B2	adaptable	sıfat
+B2	addict	isim
+B2	addicted	sıfat
+B2	addiction	isim
+B2	additionally	zarf
+B2	adequate	sıfat
+B2	adequately	zarf
+B2	adjustment	isim
+B2	administrative	sıfat
+B2	admirable	sıfat
+B2	admiringly	zarf
+B2	admittedly	zarf
+B2	adopted	sıfat
+B2	adoption	isim
+B2	adore	fiil
+B2	adorn	fiil
+B2	advancement	isim
+B2	advent	isim
+B2	adventurous	sıfat
+B2	adverse	sıfat
+B2	adversely	zarf
+B2	adversity	isim
+B2	affectionate	sıfat
+B2	affectionately	zarf
+B2	affordable	sıfat
+B2	ageless	sıfat
+B2	aggressively	zarf
+B2	agonize	fiil
+B2	agony	isim
+B2	aircraft	isim
+B2	aircrew	isim
+B2	alcoholism	isim
+B2	alert	fiil
+B2	allegation	isim
+B2	alliance	isim
+B2	ally	isim · fiil
+B2	alongside	edat
+B2	alphabetical	sıfat
+B2	altar	isim
+B2	alter	fiil
+B2	alternate	fiil
+B2	alternatively	zarf
+B2	altitude	isim
+B2	aluminum	isim
+B2	amaze	fiil
+B2	amazement	isim
+B2	amazingly	zarf
+B2	ambassador	isim
+B2	ambiguity	isim
+B2	ambiguous	sıfat
+B2	ammonia	isim
+B2	amongst	edat
+B2	ample	sıfat
+B2	amplifier	isim
+B2	amplify	fiil
+B2	amuse	fiil
+B2	analogy	isim
+B2	analyst	isim
+B2	anchor	isim · fiil
+B2	anchorage	isim
+B2	anchorman	isim
+B2	anchorperson	isim
+B2	anguish	isim
+B2	animate	fiil
+B2	anonymous	sıfat
+B2	antiaircraft	sıfat
+B2	antibacterial	sıfat
+B2	anticancer	isim
+B2	anticipate	fiil
+B2	anticipation	isim
+B2	antipollution	isim
+B2	antistatic	sıfat
+B2	antivirus	isim
+B2	apostrophe	isim
+B2	applicant	isim
+B2	appreciative	sıfat
+B2	appropriately	zarf
+B2	approximate	sıfat
+B2	arch	isim
+B2	archaeologist	isim
+B2	arctic	sıfat
+B2	arena	isim
+B2	aristocracy	isim
+B2	armful	isim
+B2	arouse	fiil
+B2	arrogant	sıfat
+B2	artery	isim
+B2	articulate	fiil · sıfat
+B2	artificially	zarf
+B2	artistry	isim
+B2	ash	isim
+B2	aspiration	isim
+B2	aspire	fiil
+B2	assault	isim
+B2	assemble	fiil
+B2	assembly	isim
+B2	assert	fiil
+B2	assess	fiil
+B2	assessment	isim
+B2	assumption	isim
+B2	assurance	isim
+B2	assure	fiil
+B2	astonish	fiil
+B2	astonished	sıfat
+B2	astonishing	sıfat
+B2	astonishment	isim
+B2	astronomy	isim
+B2	athletics	isim
+B2	attached	sıfat
+B2	attainable	sıfat
+B2	attainment	isim
+B2	attendance	isim
+B2	attentive	sıfat
+B2	attentively	zarf
+B2	attractiveness	isim
+B2	attribute	isim · fiil
+B2	atypical	sıfat
+B2	aubergine	isim
+B2	audit	isim · fiil
+B2	audition	isim
+B2	authoritative	sıfat
+B2	authorize	fiil
+B2	availability	isim
+B2	await	fiil
+B2	awe	isim · fiil
+B2	ax	isim
+B2	axis	isim
+B2	backup	isim
+B2	backward	zarf
+B2	backyard	isim
+B2	bad-tempered	sıfat
+B2	badge	isim
+B2	balanced	sıfat
+B2	balky	sıfat
+B2	ballad	isim
+B2	ballet	isim
+B2	ballot	isim
+B2	ban	isim · fiil
+B2	banker	isim
+B2	bankrupt	fiil
+B2	bankruptcy	isim
+B2	barbershop	isim
+B2	barley	isim
+B2	barn	isim
+B2	barometer	isim
+B2	barren	sıfat
+B2	barrier	isim
+B2	bartender	isim
+B2	bathhouse	isim
+B2	battlefield	isim
+B2	beagle	isim
+B2	beak	isim
+B2	beam	isim
+B2	bearing	isim
+B2	beautify	fiil
+B2	bellow	fiil
+B2	belongings	isim
+B2	beneficial	sıfat
+B2	benevolence	isim
+B2	benevolent	sıfat
+B2	berry	isim
+B2	bestow	fiil
+B2	bestseller	isim
+B2	betray	fiil
+B2	bewilder	fiil
+B2	bewilderment	isim
+B2	bid	fiil
+B2	bidding	isim
+B2	bikini	isim
+B2	billion	isim
+B2	bind	fiil
+B2	bio	isim
+B2	biological	sıfat
+B2	biotechnology	isim
+B2	birdcage	isim
+B2	birthplace	isim
+B2	bitterly	zarf
+B2	bizarre	sıfat
+B2	blade	isim
+B2	blast	isim · fiil
+B2	blaze	isim · fiil
+B2	blindly	zarf
+B2	blindness	isim
+B2	blink	fiil
+B2	bloodstream	isim
+B2	bloody	sıfat · zarf
+B2	blooming	sıfat
+B2	blossom	isim
+B2	blur	fiil
+B2	blurt	isim
+B2	boiling	sıfat
+B2	bolt	isim · fiil
+B2	bombard	isim
+B2	bomber	isim
+B2	bombing	isim
+B2	bony	sıfat
+B2	bookish	sıfat
+B2	booklet	isim
+B2	bookmark	isim · fiil
+B2	boost	isim · fiil
+B2	booth	isim
+B2	bossy	sıfat
+B2	botany	isim
+B2	bothered	sıfat
+B2	bothersome	sıfat
+B2	bourbon	isim
+B2	boxer	isim
+B2	bracket	isim
+B2	brag	isim
+B2	bravery	isim
+B2	breakable	sıfat
+B2	breakdown	isim
+B2	breakup	isim
+B2	breathtaking	sıfat
+B2	breezy	sıfat
+B2	brewery	isim
+B2	brilliantly	zarf
+B2	broadband	isim
+B2	broadcaster	isim
+B2	broaden	fiil
+B2	broadly	zarf
+B2	brochure	isim
+B2	brother-in-law	isim
+B2	browse	fiil
+B2	browser	isim
+B2	bruise	isim
+B2	bud	isim
+B2	bulimia	isim
+B2	bully	fiil
+B2	bum	isim
+B2	bumper	isim
+B2	bun	isim
+B2	burdensome	sıfat
+B2	bureaucracy	isim
+B2	burglary	isim
+B2	burgle	fiil
+B2	burial	isim
+B2	bustle	fiil
+B2	bustling	sıfat
+B2	buzz	isim · fiil
+B2	cabinet	isim
+B2	cable	isim
+B2	calmly	zarf
+B2	campaign	isim · fiil
+B2	candidate	isim
+B2	cane	isim
+B2	cannonball	isim
+B2	canon	isim
+B2	capability	isim
+B2	caption	isim
+B2	captive	isim
+B2	caravan	isim
+B2	carbon	isim
+B2	carbon dioxide	isim
+B2	carbon footprint	isim
+B2	carbon monoxide	isim
+B2	cardboard	isim
+B2	cardigan	isim
+B2	carefree	sıfat
+B2	caring	sıfat
+B2	carnival	isim
+B2	carpool	isim
+B2	carve	fiil
+B2	cascade	isim · fiil
+B2	cast	isim · fiil
+B2	casually	zarf
+B2	catalog	isim
+B2	catalyst	isim
+B2	catastrophe	isim
+B2	catastrophic	sıfat
+B2	catchy	sıfat
+B2	categorization	isim
+B2	catering	isim
+B2	cathedral	isim
+B2	cease	fiil
+B2	ceiling	isim
+B2	cellar	isim
+B2	cellist	isim
+B2	cello	isim
+B2	cemetery	isim
+B2	centigrade	isim
+B2	certificate	isim
+B2	certification	isim
+B2	certify	fiil
+B2	chancellor	isim
+B2	chaotic	sıfat
+B2	charming	sıfat
+B2	cheat	fiil
+B2	checkpoint	isim
+B2	cheeky	sıfat
+B2	cheerfully	zarf
+B2	cheerfulness	isim
+B2	chemotherapy	isim
+B2	cherished	sıfat
+B2	cherry	isim
+B2	chew	fiil
+B2	childish	sıfat
+B2	chimney	isim
+B2	chip	isim
+B2	chop	fiil
+B2	chunk	isim
+B2	circuit	isim
+B2	circuitry	isim
+B2	circumstance	isim
+B2	citywide	sıfat
+B2	clam	isim
+B2	clap	fiil
+B2	clarify	fiil
+B2	classification	isim
+B2	clause	isim
+B2	clearness	isim
+B2	clerical	sıfat
+B2	client	isim
+B2	climate change	isim
+B2	clog	fiil
+B2	closure	isim
+B2	clothing	isim
+B2	clumsy	sıfat
+B2	coaching	isim
+B2	coalition	isim
+B2	coarse	sıfat
+B2	coastline	isim
+B2	cocktail	isim
+B2	cocoa	isim
+B2	coconut	isim
+B2	coherence	isim
+B2	coherent	sıfat
+B2	coincide	fiil
+B2	coincidence	isim
+B2	colleague	isim
+B2	collector	isim
+B2	collocation	isim
+B2	colon	isim
+B2	colonial	sıfat
+B2	coma	isim
+B2	comfortably	zarf
+B2	commander	isim
+B2	commemorate	fiil
+B2	commerce	isim
+B2	commission	isim · fiil
+B2	commonwealth	isim
+B2	communicative	sıfat
+B2	community	isim
+B2	commute	fiil
+B2	compassion	isim
+B2	compassionate	sıfat
+B2	compatible	sıfat
+B2	compensate	fiil
+B2	compensation	isim
+B2	competence	isim
+B2	competent	sıfat
+B2	compile	fiil
+B2	completion	isim
+B2	complexion	isim
+B2	complexity	isim
+B2	component	isim
+B2	comprehension	isim
+B2	comprehensive	sıfat
+B2	compress	isim
+B2	compression	isim
+B2	compulsory	sıfat
+B2	compute	fiil
+B2	conceal	fiil
+B2	concede	fiil
+B2	conceit	isim
+B2	conceivable	sıfat
+B2	conceive	fiil
+B2	conception	isim
+B2	concerning	edat
+B2	concession	isim
+B2	concrete	sıfat · isim
+B2	condemn	fiil
+B2	conductor	isim
+B2	cone	isim
+B2	conference	isim
+B2	conferencing	isim
+B2	confess	fiil
+B2	confession	isim
+B2	confidently	zarf
+B2	confine	fiil
+B2	confront	fiil
+B2	conjunction	isim
+B2	conquest	isim
+B2	conscience	isim
+B2	consciousness	isim
+B2	consensus	isim
+B2	consent	isim
+B2	considerably	zarf
+B2	considering	bağlaç · edat
+B2	consistent	sıfat
+B2	consolation	isim
+B2	console	fiil
+B2	constant	sıfat
+B2	consult	fiil
+B2	consultant	isim
+B2	contaminate	fiil
+B2	contemporary	sıfat
+B2	contempt	isim
+B2	contract	isim · fiil
+B2	contradict	fiil
+B2	contradiction	isim
+B2	contradictory	sıfat
+B2	controversy	isim
+B2	conveniently	zarf
+B2	convention	isim
+B2	conventional	sıfat
+B2	converse	isim · sıfat
+B2	conversely	zarf
+B2	conversion	isim
+B2	convert	fiil
+B2	convinced	sıfat
+B2	cooperate	fiil
+B2	cooperation	isim
+B2	cooperative	sıfat
+B2	cope	fiil
+B2	copper	isim
+B2	coral	isim
+B2	core	isim
+B2	cornerstone	isim
+B2	cornet	isim
+B2	corona	isim
+B2	corporal	sıfat
+B2	corporate	sıfat
+B2	corporation	isim
+B2	correctness	isim
+B2	correspond	fiil
+B2	correspondence	isim
+B2	correspondent	isim
+B2	corresponding	sıfat
+B2	corridor	isim
+B2	corrupt	sıfat
+B2	corruption	isim
+B2	costly	sıfat
+B2	costume	isim
+B2	cottage	isim
+B2	countryman	isim
+B2	countrywide	sıfat
+B2	courtesy	isim
+B2	coward	isim
+B2	cowardly	sıfat
+B2	coziness	isim
+B2	cozy	sıfat
+B2	crab	isim
+B2	crack	isim · fiil
+B2	craftsman	isim
+B2	crater	isim
+B2	crawl	fiil
+B2	crease	isim
+B2	creation	isim
+B2	creatively	zarf
+B2	creek	isim
+B2	creepy	sıfat
+B2	crew	isim
+B2	cripple	isim
+B2	critically	zarf
+B2	criticism	isim
+B2	crocodile	isim
+B2	crossly	zarf
+B2	crucial	sıfat
+B2	cruelly	zarf
+B2	cruelty	isim
+B2	crystallize	fiil
+B2	cube	isim
+B2	cubism	isim
+B2	cuff	isim
+B2	culmination	isim
+B2	culturally	zarf
+B2	curl	isim
+B2	cursor	isim
+B2	cyberaddict	isim
+B2	cybercafe	isim
+B2	cybercrime	isim
+B2	cyberpet	isim
+B2	cyberschool	isim
+B2	cyberspace	isim
+B2	cyclist	isim
+B2	daft	sıfat
+B2	damn	sıfat · zarf · ünlem
+B2	dandelion	isim
+B2	darling	sıfat · isim
+B2	dash	isim · fiil
+B2	data	isim
+B2	database	isim
+B2	dated	sıfat
+B2	daughter-in-law	isim
+B2	dawn	isim
+B2	daytime	isim
+B2	de facto	sıfat
+B2	dearly	zarf
+B2	debit	isim · fiil
+B2	debit card	isim
+B2	decade	isim
+B2	decay	fiil
+B2	deceive	fiil
+B2	decent	sıfat
+B2	deceptive	sıfat
+B2	decisive	sıfat
+B2	deck	isim
+B2	decomposition	isim
+B2	decorate	fiil
+B2	decoration	isim
+B2	decorative	sıfat
+B2	dedication	isim
+B2	deduce	fiil
+B2	deduction	isim
+B2	deem	fiil
+B2	deer	isim
+B2	deficit	isim
+B2	deforestation	isim
+B2	defy	fiil
+B2	dehumanize	fiil
+B2	delegate	isim
+B2	deliberate	sıfat · fiil
+B2	deliberately	zarf
+B2	delicacy	isim
+B2	delicately	zarf
+B2	demanding	sıfat
+B2	demolish	fiil
+B2	denim	isim
+B2	dense	sıfat
+B2	densely	zarf
+B2	dental	sıfat
+B2	dependable	sıfat
+B2	deputy	isim
+B2	descend	fiil
+B2	descriptive	sıfat
+B2	desirable	sıfat
+B2	desktop	isim
+B2	desolation	isim
+B2	desperately	zarf
+B2	desperation	isim
+B2	despise	fiil
+B2	destiny	isim
+B2	detach	fiil
+B2	detachment	isim
+B2	detailed	sıfat
+B2	detect	fiil
+B2	determined	sıfat
+B2	determiner	isim
+B2	developing	sıfat
+B2	devil	isim
+B2	devote	fiil
+B2	devoted	sıfat
+B2	diarrhea	isim
+B2	dictator	isim
+B2	digest	isim
+B2	dignify	fiil
+B2	dignity	isim
+B2	dilemma	isim
+B2	dim	sıfat
+B2	dime	isim
+B2	dimension	isim
+B2	dip	fiil
+B2	diphtheria	isim
+B2	diploma	isim
+B2	diplomat	isim
+B2	disappearance	isim
+B2	disapproval	isim
+B2	disapprove	fiil
+B2	discharge	isim
+B2	disciple	isim
+B2	discipline	isim
+B2	disconnect	fiil
+B2	discredit	fiil
+B2	discriminate	fiil
+B2	disgrace	isim
+B2	disguise	isim · fiil
+B2	dishonesty	isim
+B2	disillusion	fiil
+B2	dismiss	fiil
+B2	disorder	isim
+B2	disorderly	sıfat
+B2	disorganized	sıfat
+B2	dispensable	sıfat
+B2	displace	fiil
+B2	displeasure	isim
+B2	disposal	isim
+B2	disposition	isim
+B2	dispute	isim
+B2	disqualify	fiil
+B2	disregard	isim
+B2	disrupt	fiil
+B2	dissatisfaction	isim
+B2	dissatisfied	sıfat
+B2	dissident	isim
+B2	distinguished	sıfat
+B2	distortion	isim
+B2	distract	fiil
+B2	distraction	isim
+B2	distressing	sıfat
+B2	distributor	isim
+B2	diversion	isim
+B2	divert	fiil
+B2	divided	sıfat
+B2	division	isim
+B2	divorce	isim · fiil
+B2	DNA	isim
+B2	dock	isim
+B2	domestic	sıfat
+B2	dominate	fiil
+B2	donate	fiil
+B2	donation	isim
+B2	donkey	isim
+B2	doom	isim
+B2	doorkeeper	isim
+B2	doorway	isim
+B2	dorm	isim
+B2	dormitory	isim
+B2	dose	isim
+B2	doubly	zarf
+B2	doubtful	sıfat
+B2	dove	isim
+B2	downfall	isim
+B2	downsize	fiil
+B2	dowry	isim
+B2	draft	isim
+B2	drain	isim · fiil
+B2	dramatically	zarf
+B2	drapery	isim
+B2	dread	fiil
+B2	dreadful	sıfat
+B2	dreamy	sıfat
+B2	drinkable	sıfat
+B2	droop	isim
+B2	dropout	isim
+B2	drought	isim
+B2	duel	isim
+B2	dumb	sıfat
+B2	duplicate	isim
+B2	duplication	isim
+B2	dwarf	isim · fiil
+B2	dye	isim
+B2	dynamic	sıfat
+B2	eagerly	zarf
+B2	eagle	isim
+B2	earnings	isim
+B2	ease	isim · fiil
+B2	eastward	zarf
+B2	ecologically	zarf
+B2	ecologist	isim
+B2	economical	sıfat
+B2	economist	isim
+B2	ecstatic	sıfat
+B2	edit	isim · fiil
+B2	editorial	isim
+B2	educated	sıfat
+B2	educator	isim
+B2	effectively	zarf
+B2	effectiveness	isim
+B2	elect	fiil
+B2	elective	sıfat
+B2	electrician	isim
+B2	electronically	zarf
+B2	electronics	isim
+B2	elegance	isim
+B2	elegant	sıfat
+B2	elegantly	zarf
+B2	elemental	sıfat
+B2	eligible	sıfat
+B2	elite	isim
+B2	eloquence	isim
+B2	eloquent	sıfat
+B2	embassy	isim
+B2	embrace	isim
+B2	emergence	isim
+B2	emphatically	zarf
+B2	employ	fiil
+B2	employee	isim
+B2	employer	isim
+B2	endeavor	isim
+B2	endlessly	zarf
+B2	endorse	fiil
+B2	endurance	isim
+B2	enduring	sıfat
+B2	energy	isim
+B2	enforce	fiil
+B2	engagement	isim
+B2	engulf	fiil
+B2	enhance	fiil
+B2	enroll	fiil
+B2	enterprise	isim
+B2	entertaining	sıfat
+B2	enthusiastically	zarf
+B2	entitle	fiil
+B2	entrepreneur	isim
+B2	environment	isim
+B2	environmentally	zarf
+B2	environmentally friendly	sıfat
+B2	equation	isim
+B2	equip	fiil
+B2	equity	isim
+B2	erect	sıfat
+B2	erupt	fiil
+B2	eruption	isim
+B2	essayist	isim
+B2	essentially	zarf
+B2	estate	isim
+B2	estimated	sıfat
+B2	eternally	zarf
+B2	ethic	isim
+B2	ethnic	sıfat
+B2	evacuate	fiil
+B2	evacuation	isim
+B2	evaluate	fiil
+B2	evaluation	isim
+B2	everlasting	sıfat
+B2	evidently	zarf
+B2	evil	sıfat · isim
+B2	evolution	isim
+B2	evolve	fiil
+B2	exactness	isim
+B2	exaggerate	isim
+B2	exaggeration	isim
+B2	exalt	fiil
+B2	examinee	isim
+B2	exceed	fiil
+B2	excel	fiil
+B2	exception	isim
+B2	exceptional	sıfat
+B2	exceptionally	zarf
+B2	excessive	sıfat
+B2	exclaim	fiil
+B2	exclamation mark	isim
+B2	exclude	fiil
+B2	exclusion	isim
+B2	exclusively	zarf
+B2	excursion	isim
+B2	execute	fiil
+B2	execution	isim
+B2	executive	sıfat · isim
+B2	exhaust	isim · fiil
+B2	exhausting	sıfat
+B2	exhaustion	isim
+B2	exhibit	fiil
+B2	exile	isim
+B2	existing	sıfat
+B2	exotic	sıfat
+B2	expansion	isim
+B2	expectation	isim
+B2	expected	sıfat
+B2	expedition	isim
+B2	explode	fiil
+B2	exploit	fiil
+B2	explorer	isim
+B2	explosive	sıfat · isim
+B2	export	isim · fiil
+B2	expressive	sıfat
+B2	exquisite	sıfat
+B2	extension	isim
+B2	extensive	sıfat
+B2	external	sıfat
+B2	extract	isim · fiil
+B2	extraordinarily	zarf
+B2	exultant	sıfat
+B2	eyebrow	isim
+B2	eyelash	isim
+B2	eyelid	isim
+B2	fabric	isim
+B2	fabulous	sıfat
+B2	facilitate	fiil
+B2	facilities	isim
+B2	factor	isim
+B2	faculty	isim
+B2	faith	isim
+B2	falter	fiil
+B2	fame	isim
+B2	familiarize	fiil
+B2	fantastically	zarf
+B2	fascinated	sıfat
+B2	fascination	isim
+B2	fatal	sıfat
+B2	fate	isim
+B2	father-in-law	isim
+B2	faulty	sıfat
+B2	fearsome	sıfat
+B2	feat	isim
+B2	fed up	sıfat
+B2	federal	sıfat
+B2	feedback	isim
+B2	ferryboat	isim
+B2	fiber	isim
+B2	fictional	sıfat
+B2	fierce	sıfat
+B2	fighting	isim
+B2	figurative	sıfat
+B2	filial	sıfat
+B2	financially	zarf
+B2	finely	zarf
+B2	fingernail	isim
+B2	fire brigade	isim
+B2	firearm	isim
+B2	fireplace	isim
+B2	firmness	isim
+B2	first language	isim
+B2	first person	isim
+B2	firstly	zarf
+B2	fiscal	sıfat
+B2	fixed	sıfat
+B2	flame	isim
+B2	flap	fiil
+B2	flaw	isim
+B2	flawless	sıfat
+B2	flax	isim
+B2	flee	fiil
+B2	fleet	isim
+B2	flesh	isim
+B2	flexibility	isim
+B2	flexible	sıfat
+B2	flexibly	zarf
+B2	flip	fiil
+B2	fluency	isim
+B2	fluid	sıfat
+B2	flutter	isim
+B2	follower	isim
+B2	folly	isim
+B2	fondly	zarf
+B2	foolishly	zarf
+B2	footnote	isim
+B2	forcefully	zarf
+B2	foreman	isim
+B2	foresee	fiil
+B2	forestry	isim
+B2	formation	isim
+B2	formerly	zarf
+B2	formidable	sıfat
+B2	forthcoming	sıfat
+B2	foul	sıfat
+B2	found	fiil
+B2	fox	isim
+B2	fragrance	isim
+B2	frankly	zarf
+B2	frantically	zarf
+B2	fraud	isim
+B2	freak	fiil
+B2	friendly	sıfat
+B2	frigate	isim
+B2	frontier	isim
+B2	frugal	sıfat
+B2	fulfill	fiil
+B2	fume	isim
+B2	functional	sıfat
+B2	functionality	isim
+B2	fundamental	sıfat
+B2	funk	isim
+B2	funky	sıfat
+B2	furious	sıfat
+B2	furiously	zarf
+B2	furor	isim
+B2	gaiety	isim
+B2	gambling	isim
+B2	gang	isim
+B2	gangster	isim
+B2	gardener	isim
+B2	gasp	isim
+B2	gateway	isim
+B2	gaudy	sıfat
+B2	gaze	isim
+B2	gear	isim
+B2	generalization	isim
+B2	generalize	fiil
+B2	generosity	isim
+B2	generously	zarf
+B2	genius	isim
+B2	genre	isim
+B2	gently	zarf
+B2	genuine	sıfat
+B2	genuinely	zarf
+B2	geographic	sıfat
+B2	germ	isim
+B2	getaway	isim
+B2	ghetto	isim
+B2	giveaway	isim
+B2	glacis	isim
+B2	glamorous	sıfat
+B2	glare	isim
+B2	gleam	isim
+B2	glee	isim
+B2	global warming	isim
+B2	globally	zarf
+B2	glocal	sıfat
+B2	gloomy	sıfat
+B2	glorify	fiil
+B2	glow	isim
+B2	goat	isim
+B2	god	isim
+B2	godly	sıfat
+B2	goodwill	isim
+B2	gook	isim
+B2	gorge	isim
+B2	governmental	sıfat
+B2	gracefulness	isim
+B2	gradual	sıfat
+B2	grain	isim
+B2	grand	sıfat
+B2	graphically	zarf
+B2	grasp	isim
+B2	gravestone	isim
+B2	gravitation	isim
+B2	greatness	isim
+B2	grief	isim
+B2	grieve	fiil
+B2	grim	sıfat
+B2	grin	isim
+B2	grip	isim · fiil
+B2	gross	sıfat
+B2	growing	sıfat
+B2	grown-up	sıfat · isim
+B2	guerrilla	isim
+B2	guideline	isim
+B2	gulp	isim
+B2	gum	isim
+B2	gunshot	isim
+B2	guts	isim
+B2	gymnastic	sıfat
+B2	habitant	isim
+B2	hail	fiil
+B2	hairy	sıfat
+B2	handicap	isim
+B2	handicraft	isim
+B2	handout	isim
+B2	handrail	isim
+B2	hard drive	isim
+B2	hardware	isim
+B2	harmless	sıfat
+B2	harrow	isim
+B2	haste	isim
+B2	hastily	zarf
+B2	hatching	isim
+B2	haunting	sıfat
+B2	hay	isim
+B2	hazardous	sıfat
+B2	headquarters	isim
+B2	health care	isim
+B2	heap	isim · fiil
+B2	heartbreaking	sıfat
+B2	heartwarming	sıfat
+B2	hedge	isim
+B2	helicopter	isim
+B2	hell	isim
+B2	helper	isim
+B2	hemp	isim
+B2	herb	isim
+B2	heritage	isim
+B2	hesitation	isim
+B2	high-tech	sıfat
+B2	hijack	isim · fiil
+B2	hilarious	sıfat
+B2	hint	isim
+B2	holder	isim
+B2	hollow	sıfat
+B2	holocaust	isim
+B2	homeward	sıfat
+B2	hone	isim
+B2	honorable	sıfat
+B2	hood	isim
+B2	hook	isim · fiil
+B2	hospice	isim
+B2	hospitable	sıfat
+B2	hospitality	isim
+B2	hospitalize	fiil
+B2	hourly	sıfat
+B2	housekeeper	isim
+B2	housemaster	isim
+B2	housewife	isim
+B2	hover	fiil
+B2	hugely	zarf
+B2	human rights	isim
+B2	humane	sıfat
+B2	humanist	isim
+B2	humanize	fiil
+B2	humble	sıfat · fiil
+B2	humbug	isim
+B2	humiliate	fiil
+B2	humiliating	sıfat
+B2	humiliation	isim
+B2	hunting	isim
+B2	hush	fiil
+B2	hybrid	sıfat
+B2	hygiene	isim
+B2	hyperbole	isim
+B2	hyphen	isim
+B2	iceman	isim
+B2	icon	isim
+B2	icy	sıfat
+B2	ideally	zarf
+B2	identical	sıfat
+B2	identification	isim
+B2	identify	fiil
+B2	ideology	isim
+B2	idiot	isim
+B2	idle	sıfat · fiil
+B2	idolize	fiil
+B2	ignorance	isim
+B2	ignorant	sıfat
+B2	illustrate	fiil
+B2	illustration	isim
+B2	imagery	isim
+B2	imitation	isim
+B2	immerse	fiil
+B2	immigrant	isim
+B2	immoral	sıfat
+B2	immortal	sıfat
+B2	immortality	isim
+B2	impartial	sıfat
+B2	impatiently	zarf
+B2	imperative	isim · sıfat
+B2	impermanent	sıfat
+B2	implement	isim · fiil
+B2	implication	isim
+B2	imply	fiil
+B2	impolite	sıfat
+B2	impolitely	zarf
+B2	import	fiil
+B2	impose	fiil
+B2	impossibility	isim
+B2	impractical	sıfat
+B2	impressed	sıfat
+B2	impressionism	isim
+B2	impressionist	isim
+B2	imprison	fiil
+B2	imprisonment	isim
+B2	improbable	sıfat
+B2	improperly	zarf
+B2	improved	sıfat
+B2	impulse	isim
+B2	impulsive	sıfat
+B2	inaccurate	sıfat
+B2	inadequate	sıfat
+B2	inanimate	sıfat
+B2	inborn	sıfat
+B2	incense	isim
+B2	incentive	isim
+B2	incur	fiil
+B2	incurable	sıfat
+B2	indebted	sıfat
+B2	indent	fiil
+B2	independently	zarf
+B2	indescribable	sıfat
+B2	index	isim
+B2	indifferent	sıfat
+B2	indignity	isim
+B2	indispensable	sıfat
+B2	indulge	fiil
+B2	indulgent	sıfat
+B2	industrialize	fiil
+B2	ineffective	sıfat
+B2	inert	sıfat
+B2	inexperienced	sıfat
+B2	infant	isim
+B2	infect	fiil
+B2	infected	sıfat
+B2	infectious	sıfat
+B2	infer	fiil
+B2	inference	isim
+B2	inflammation	isim
+B2	inflammatory	sıfat
+B2	inflate	fiil
+B2	inflation	isim
+B2	influential	sıfat
+B2	influenza	isim
+B2	informal	sıfat
+B2	infringe	fiil
+B2	infringement	isim
+B2	inhabit	fiil
+B2	inherit	fiil
+B2	initiative	isim
+B2	injection	isim
+B2	injured	sıfat
+B2	innate	sıfat
+B2	innocently	zarf
+B2	innovation	isim
+B2	innovative	sıfat
+B2	input	isim
+B2	inquire	fiil
+B2	inseparable	sıfat
+B2	inspect	fiil
+B2	inspector	isim
+B2	inspirational	sıfat
+B2	instantly	zarf
+B2	instill	fiil
+B2	instinct	isim
+B2	institution	isim
+B2	instruct	fiil
+B2	insufficient	sıfat
+B2	insult	isim · fiil
+B2	integrate	fiil
+B2	intellectual	sıfat · isim
+B2	intent	sıfat
+B2	interactive	sıfat
+B2	interfere	fiil
+B2	interior	isim
+B2	interpersonal	sıfat
+B2	interpret	fiil
+B2	interpretation	isim
+B2	interpreter	isim
+B2	interruption	isim
+B2	intersection	isim
+B2	intimate	sıfat
+B2	intransitive	sıfat
+B2	intravenous	sıfat
+B2	intrude	fiil
+B2	intruder	isim
+B2	intrusion	isim
+B2	invariable	sıfat
+B2	invariably	zarf
+B2	inventor	isim
+B2	inverted commas	isim
+B2	investigate	fiil
+B2	investigator	isim
+B2	investment	isim
+B2	investor	isim
+B2	invisible	sıfat
+B2	invitingly	zarf
+B2	invoke	fiil
+B2	involvement	isim
+B2	ironically	zarf
+B2	irrational	sıfat
+B2	irresistible	sıfat
+B2	irresistibly	zarf
+B2	irresponsible	sıfat
+B2	irritated	sıfat
+B2	irritating	sıfat
+B2	irritation	isim
+B2	islander	isim
+B2	italicize	fiil
+B2	itch	fiil
+B2	jaw	isim
+B2	jealously	zarf
+B2	jeopardize	fiil
+B2	jeweler	isim
+B2	journalism	isim
+B2	judo	isim
+B2	junk food	isim
+B2	juror	isim
+B2	jury	isim
+B2	justify	fiil
+B2	kangaroo	isim
+B2	karaoke	isim
+B2	keen	sıfat
+B2	keeper	isim
+B2	kerosene	isim
+B2	keystroke	isim
+B2	kneel	fiil
+B2	knot	isim
+B2	knowingly	zarf
+B2	known	sıfat
+B2	label	isim
+B2	laborer	isim
+B2	lame	sıfat
+B2	lance	isim
+B2	landing	isim
+B2	landlady	isim
+B2	landslide	isim
+B2	lap	isim
+B2	laptop	isim
+B2	lark	isim
+B2	laser	isim
+B2	last minute	isim
+B2	last-minute	sıfat
+B2	lastly	zarf
+B2	laundry	isim
+B2	lava	isim
+B2	lawmaker	isim
+B2	lawn	isim
+B2	lawsuit	isim
+B2	layabout	isim
+B2	leaflet	isim
+B2	leak	isim · fiil
+B2	learning	isim
+B2	lease	isim
+B2	leash	isim
+B2	lecturer	isim
+B2	leek	isim
+B2	legend	isim
+B2	legendary	sıfat
+B2	legislate	fiil
+B2	legislation	isim
+B2	legislative	sıfat
+B2	legislator	isim
+B2	legislature	isim
+B2	legitimate	sıfat
+B2	leisurely	zarf
+B2	lengthen	fiil
+B2	lengthy	sıfat
+B2	leopard	isim
+B2	lest	bağlaç
+B2	liberal	sıfat
+B2	lick	fiil
+B2	lid	isim
+B2	lifeless	sıfat
+B2	lifetime	isim
+B2	lighten	fiil
+B2	lighting	isim
+B2	likewise	zarf
+B2	limb	isim
+B2	linen	isim
+B2	liner	isim
+B2	ling	isim
+B2	linger	fiil
+B2	listener	isim
+B2	literal	sıfat
+B2	literally	zarf
+B2	litter	isim
+B2	loan	isim
+B2	lobby	isim
+B2	loneliness	isim
+B2	long-distance	sıfat
+B2	long-term	sıfat
+B2	loosely	zarf
+B2	lousy	sıfat
+B2	lower	fiil
+B2	lowland	isim
+B2	lucrative	sıfat
+B2	lush	sıfat
+B2	luxurious	sıfat
+B2	lyrics	isim
+B2	madam	isim
+B2	madame	isim
+B2	madness	isim
+B2	maestro	isim
+B2	magnify	fiil
+B2	malady	isim
+B2	malaria	isim
+B2	mama	isim
+B2	mango	isim
+B2	manipulate	fiil
+B2	mansion	isim
+B2	manual	sıfat · isim
+B2	manufacture	isim · fiil
+B2	manufacturer	isim
+B2	manufacturing	isim
+B2	marathon	isim
+B2	margin	isim
+B2	marketing	isim
+B2	martial art	isim
+B2	mask	isim
+B2	massacre	isim
+B2	massage	isim
+B2	masseur	isim
+B2	master	isim
+B2	masterpiece	isim
+B2	mastery	isim
+B2	mate	isim
+B2	mathematical	sıfat
+B2	mature	sıfat
+B2	mausoleum	isim
+B2	means	isim
+B2	mechanize	fiil
+B2	media	isim
+B2	medication	isim
+B2	medieval	sıfat
+B2	mediocre	sıfat
+B2	melody	isim
+B2	memorial	isim
+B2	mentor	isim
+B2	merchandise	isim
+B2	mercy	isim
+B2	merge	fiil
+B2	merger	isim
+B2	messenger	isim
+B2	metaphor	isim
+B2	metric	sıfat
+B2	micro	isim
+B2	microbe	isim
+B2	microcomputer	isim
+B2	micrometer	isim
+B2	microorganism	isim
+B2	microphone	isim
+B2	microscope	isim
+B2	microscopic	sıfat
+B2	microscopy	isim
+B2	microwave	isim
+B2	midst	isim
+B2	mighty	sıfat
+B2	migration	isim
+B2	mill	isim
+B2	millimeter	isim
+B2	millionaire	isim
+B2	mimic	isim
+B2	miniature	sıfat
+B2	minister	isim
+B2	mint	isim
+B2	misconception	isim
+B2	misfortune	isim
+B2	misleading	sıfat
+B2	missile	isim
+B2	mist	isim
+B2	mistreat	fiil
+B2	mistrustful	sıfat
+B2	misunderstand	fiil
+B2	mixture	isim
+B2	mobility	isim
+B2	mock	sıfat
+B2	modernization	isim
+B2	modernize	fiil
+B2	modest	sıfat
+B2	modification	isim
+B2	mogul	isim
+B2	mold	isim · fiil
+B2	momentarily	zarf
+B2	momentary	sıfat
+B2	monastery	isim
+B2	moody	sıfat
+B2	moonlight	isim
+B2	moonscape	isim
+B2	morality	isim
+B2	morally	zarf
+B2	mortal	sıfat
+B2	mortar	isim
+B2	mortgage	isim
+B2	mortify	fiil
+B2	mother-in-law	isim
+B2	motion	isim
+B2	motivated	sıfat
+B2	motorbike	isim
+B2	motorist	isim
+B2	mournful	sıfat
+B2	mover	isim
+B2	moving	sıfat
+B2	muddy	sıfat
+B2	multiple	sıfat
+B2	multiply	fiil
+B2	mumble	isim · fiil
+B2	murmur	isim
+B2	muse	fiil
+B2	mustache	isim
+B2	mutability	isim
+B2	mutable	sıfat
+B2	mutter	isim · fiil
+B2	mutton	isim
+B2	mystify	fiil
+B2	nano	isim
+B2	narcissistic	sıfat
+B2	narrator	isim
+B2	narrowly	zarf
+B2	nationwide	sıfat · zarf
+B2	native speaker	isim
+B2	naughty	sıfat
+B2	naval	sıfat
+B2	navigate	fiil
+B2	navigation	isim
+B2	navy	isim
+B2	neat	sıfat
+B2	necessarily	zarf
+B2	necessity	isim
+B2	needless	sıfat
+B2	needy	sıfat
+B2	negatively	zarf
+B2	neglect	isim
+B2	neighboring	sıfat
+B2	neither	zarf · bağlaç · belirleyici · zamir
+B2	nerve	isim
+B2	nerves	isim
+B2	nervously	zarf
+B2	netsurfer	isim
+B2	neurosis	isim
+B2	newscaster	isim
+B2	newsworthy	sıfat
+B2	nicely	zarf
+B2	nightclub	isim
+B2	nightmare	isim
+B2	nobility	isim
+B2	noble	sıfat
+B2	nobleman	isim
+B2	nomad	isim
+B2	nomination	isim
+B2	nominee	isim
+B2	non-smoking	sıfat
+B2	nonprofessional	sıfat
+B2	northward	zarf
+B2	nostril	isim
+B2	nought	isim
+B2	nourish	fiil
+B2	nourishment	isim
+B2	novelty	isim
+B2	nuisance	isim
+B2	numerical	sıfat
+B2	nursery	isim
+B2	nut	isim
+B2	nutshell	isim
+B2	oath	isim
+B2	obedience	isim
+B2	obedient	sıfat
+B2	obey	fiil
+B2	obituary	isim
+B2	obligation	isim
+B2	observer	isim
+B2	obsess	fiil
+B2	obsession	isim
+B2	obsessive	sıfat
+B2	odd	sıfat
+B2	offend	fiil
+B2	offender	isim
+B2	offense	isim
+B2	offhand	zarf
+B2	offshore	sıfat
+B2	ointment	isim
+B2	olive	isim
+B2	Olympia	isim
+B2	Olympiad	isim
+B2	openly	zarf
+B2	operator	isim
+B2	opponent	isim
+B2	optimism	isim
+B2	optimist	isim
+B2	optimistic	sıfat
+B2	optional	sıfat
+B2	orator	isim
+B2	orchestral	sıfat
+B2	orchid	isim
+B2	organizer	isim
+B2	originality	isim
+B2	originally	zarf
+B2	originate	fiil
+B2	ornament	isim
+B2	ounce	isim
+B2	outback	isim
+B2	outbreak	isim
+B2	outcome	isim
+B2	outdistance	fiil
+B2	outdo	fiil
+B2	outfit	isim
+B2	outgrow	fiil
+B2	outing	isim
+B2	outlet	isim
+B2	outlive	fiil
+B2	outlook	isim
+B2	outpatient	isim
+B2	output	isim
+B2	outrage	isim
+B2	outrageous	sıfat
+B2	outshine	fiil
+B2	outsider	isim
+B2	outskirts	isim
+B2	outwardly	zarf
+B2	oval	sıfat
+B2	overall	sıfat · zarf
+B2	overboard	zarf
+B2	overbook	fiil
+B2	overcoat	isim
+B2	overemphasize	fiil
+B2	overestimate	fiil
+B2	overhear	fiil
+B2	overlap	isim
+B2	overlook	fiil
+B2	overly	zarf
+B2	overshadow	fiil
+B2	oversize	sıfat
+B2	overstep	fiil
+B2	overtake	fiil
+B2	overthrow	fiil
+B2	overtime	zarf · isim
+B2	overturn	fiil
+B2	ow	isim
+B2	owing to	edat
+B2	owl	isim
+B2	ox	isim
+B2	ozone	isim
+B2	pa	isim
+B2	packed	sıfat
+B2	packet	isim
+B2	pad	isim
+B2	paintbrush	isim
+B2	pajamas	isim
+B2	pallet	isim
+B2	pancake	isim
+B2	pandemic	sıfat
+B2	panel	isim
+B2	papaya	isim
+B2	paperless	sıfat
+B2	paperwork	isim
+B2	parade	isim
+B2	paradox	isim
+B2	paralysis	isim
+B2	paramedic	sıfat
+B2	paratrooper	isim
+B2	parliament	isim
+B2	participation	isim
+B2	particle	isim
+B2	particular	sıfat
+B2	partisan	isim
+B2	partnership	isim
+B2	passionate	sıfat
+B2	passionately	zarf
+B2	pastor	isim
+B2	pastoral	sıfat
+B2	patch	isim
+B2	patiently	zarf
+B2	patriot	isim
+B2	patriotic	sıfat
+B2	patriotism	isim
+B2	patron	isim
+B2	pave	fiil
+B2	pavement	isim
+B2	paw	isim
+B2	pawnbroker	isim
+B2	pawnshop	isim
+B2	payment	isim
+B2	peacefully	zarf
+B2	peach	isim
+B2	peak	isim
+B2	pearl	isim
+B2	pebble	isim
+B2	pedal	isim
+B2	pedantic	sıfat
+B2	pedestrian	isim · sıfat
+B2	pee	fiil
+B2	peel	isim · fiil
+B2	peep	isim
+B2	peer	isim
+B2	peg	isim
+B2	penalize	fiil
+B2	penalty	isim
+B2	penetrate	fiil
+B2	penguin	isim
+B2	penicillin	isim
+B2	pension	isim
+B2	pentagon	isim
+B2	perceive	fiil
+B2	percentage	isim
+B2	perception	isim
+B2	permanence	isim
+B2	permeate	fiil
+B2	perseverance	isim
+B2	persist	fiil
+B2	persistence	isim
+B2	persistent	sıfat
+B2	personification	isim
+B2	personify	fiil
+B2	personnel	isim
+B2	perspective	isim
+B2	perspiration	isim
+B2	persuasion	isim
+B2	pessimist	isim
+B2	pessimistic	sıfat
+B2	petrified	sıfat
+B2	petty	sıfat
+B2	pH	isim
+B2	pharmacist	isim
+B2	phase	isim
+B2	philosophical	sıfat
+B2	physician	isim
+B2	pi	isim
+B2	pickle	isim
+B2	picky	sıfat
+B2	picturesque	sıfat
+B2	pillowcase	isim
+B2	pine	isim
+B2	pint	isim
+B2	piracy	isim
+B2	pirate	isim
+B2	pitch	isim · fiil
+B2	plague	isim · fiil
+B2	planning	isim
+B2	playmate	isim
+B2	playwright	isim
+B2	plead	fiil
+B2	plot	isim
+B2	pluck	fiil · isim
+B2	plum	isim · sıfat
+B2	plumber	isim
+B2	pneumonia	isim
+B2	point of view	isim
+B2	pointless	sıfat
+B2	polar bear	isim
+B2	polio	isim
+B2	polish	isim
+B2	politeness	isim
+B2	politically	zarf
+B2	polity	isim
+B2	polo	isim
+B2	ponder	fiil
+B2	popularity	isim
+B2	popularize	fiil
+B2	porch	isim
+B2	portion	isim
+B2	pose	isim · fiil
+B2	posh	sıfat
+B2	possessed	sıfat
+B2	postal	sıfat
+B2	postpone	fiil
+B2	potent	sıfat
+B2	potentially	zarf
+B2	powerfully	zarf
+B2	practicality	isim
+B2	practically	zarf
+B2	prance	isim
+B2	prawn	isim
+B2	precede	fiil
+B2	precisely	zarf
+B2	predicament	isim
+B2	predicate	fiil
+B2	predicative	sıfat
+B2	predictable	sıfat
+B2	predictive	sıfat
+B2	predictor	isim
+B2	prefect	isim
+B2	preferable	sıfat
+B2	preferably	zarf
+B2	prehistoric	sıfat
+B2	prehuman	isim
+B2	preindustrial	sıfat
+B2	prejudge	fiil
+B2	preliminary	sıfat
+B2	preoccupy	fiil
+B2	prescribe	fiil
+B2	presenter	isim
+B2	presidency	isim
+B2	presidential	sıfat
+B2	prestige	isim
+B2	prestigious	sıfat
+B2	presumably	zarf
+B2	prevail	fiil
+B2	prevention	isim
+B2	preventive	sıfat
+B2	previously	zarf
+B2	priceless	sıfat
+B2	prick	isim
+B2	primary	sıfat
+B2	prime	sıfat
+B2	prime minister	isim
+B2	prior	sıfat
+B2	priority	isim
+B2	privately	zarf
+B2	privilege	isim
+B2	probable	sıfat
+B2	probe	isim
+B2	procedure	isim
+B2	profile	isim
+B2	profit	isim
+B2	profitable	sıfat
+B2	programmer	isim
+B2	programming	isim
+B2	prohibit	fiil
+B2	project	isim · fiil
+B2	projection	isim
+B2	prom	isim
+B2	prominence	isim
+B2	prompt	sıfat · isim · fiil
+B2	promptly	zarf
+B2	proponent	isim
+B2	proposed	sıfat
+B2	prose	isim
+B2	prosecute	fiil
+B2	prospect	isim
+B2	prosper	fiil
+B2	proudly	zarf
+B2	proven	sıfat
+B2	province	isim
+B2	provision	isim
+B2	proximity	isim
+B2	psychologically	zarf
+B2	psychology	isim
+B2	publication	isim
+B2	publicity	isim
+B2	publicize	fiil
+B2	pudding	isim
+B2	pulse	isim
+B2	pumpkin	isim
+B2	punch	isim · fiil
+B2	punctual	sıfat
+B2	punctuality	isim
+B2	purchase	isim · fiil
+B2	purposeful	sıfat
+B2	pursuit	isim
+B2	puzzled	sıfat
+B2	qualification	isim
+B2	quantify	fiil
+B2	quarantine	isim
+B2	quarrel	isim · fiil
+B2	quarrelsome	sıfat
+B2	queer	sıfat
+B2	query	isim · fiil
+B2	quotable	sıfat
+B2	quotation	isim
+B2	quote	isim · fiil
+B2	racism	isim
+B2	racist	isim
+B2	rack	isim
+B2	radar	isim
+B2	radiate	fiil
+B2	radical	isim
+B2	radically	zarf
+B2	radium	isim
+B2	rafter	isim
+B2	rag	isim
+B2	rainbow	isim
+B2	rainstorm	isim
+B2	rally	isim · fiil
+B2	ram	isim
+B2	ramp	isim
+B2	ranger	isim
+B2	rape	isim · fiil
+B2	rash	sıfat
+B2	rattle	isim
+B2	ravage	isim
+B2	reaction	isim
+B2	readily	zarf
+B2	real estate	isim
+B2	realization	isim
+B2	rear	sıfat
+B2	reasonably	zarf
+B2	rebel	isim · fiil
+B2	rebellious	sıfat
+B2	recession	isim
+B2	recipe	isim
+B2	reckon	fiil
+B2	recognition	isim
+B2	recollect	fiil
+B2	recollection	isim
+B2	recommendable	sıfat
+B2	recommendation	isim
+B2	reconsider	fiil
+B2	recreation	isim
+B2	recruit	fiil
+B2	rectangular	sıfat
+B2	redo	fiil
+B2	redundant	sıfat
+B2	reed	isim
+B2	reference	isim
+B2	referent	sıfat
+B2	refinery	isim
+B2	reflective	sıfat
+B2	reform	isim
+B2	refrain	isim
+B2	refresh	isim · fiil
+B2	refuge	isim
+B2	refugee	isim
+B2	refute	fiil
+B2	regardless	zarf
+B2	reggae	isim
+B2	regime	isim
+B2	regrettably	zarf
+B2	regulate	fiil
+B2	rehearsal	isim
+B2	reinforce	fiil
+B2	reinforcement	isim
+B2	rejection	isim
+B2	rejoin	fiil
+B2	related	sıfat
+B2	relativity	isim
+B2	relaxation	isim
+B2	relay	isim
+B2	relevant	sıfat
+B2	relic	isim
+B2	relief	isim
+B2	relieve	fiil
+B2	relieved	sıfat
+B2	reluctant	sıfat
+B2	remaining	sıfat
+B2	remains	isim
+B2	remarkably	zarf
+B2	reminder	isim
+B2	rental	isim
+B2	reorganize	fiil
+B2	repaint	isim
+B2	repertoire	isim
+B2	repetition	isim
+B2	replacement	isim
+B2	replica	isim
+B2	repress	fiil
+B2	repression	isim
+B2	reprint	isim
+B2	reprove	fiil
+B2	residence	isim
+B2	resign	fiil
+B2	resignation	isim
+B2	resistance	isim
+B2	resolution	isim
+B2	resonant	sıfat
+B2	respectably	zarf
+B2	respected	sıfat
+B2	respiration	isim
+B2	respiratory	sıfat
+B2	restriction	isim
+B2	resume	fiil
+B2	retailer	isim
+B2	retard	fiil
+B2	retina	isim
+B2	retirement	isim
+B2	retreat	isim · fiil
+B2	retrieve	fiil
+B2	revelation	isim
+B2	revenge	isim
+B2	revenue	isim
+B2	reverence	isim
+B2	reverse	fiil
+B2	revival	isim
+B2	revive	fiil
+B2	revolution	isim
+B2	revolutionary	sıfat
+B2	revolutionize	fiil
+B2	revolve	fiil
+B2	rhinoceros	isim
+B2	rhyme	fiil
+B2	rhythmic	sıfat
+B2	rib	isim
+B2	rider	isim
+B2	ridge	isim
+B2	righteousness	isim
+B2	rightly	zarf
+B2	rim	isim
+B2	rip	fiil
+B2	risky	sıfat
+B2	rite	isim
+B2	ritual	isim
+B2	rival	isim
+B2	roam	isim
+B2	roar	fiil
+B2	rocket	isim
+B2	rocky	sıfat
+B2	roommate	isim
+B2	rosy	sıfat
+B2	route	isim
+B2	royalty	isim
+B2	rub	fiil
+B2	rubble	isim
+B2	rug	isim
+B2	ruinous	sıfat
+B2	rural	sıfat
+B2	rush hour	isim
+B2	rusty	sıfat
+B2	sack	fiil
+B2	sag	isim
+B2	sage	isim
+B2	sail	fiil
+B2	salary	isim
+B2	salesmanship	isim
+B2	salesperson	isim
+B2	saleswoman	isim
+B2	salon	isim
+B2	salsa	isim
+B2	salty	sıfat
+B2	sandstone	isim
+B2	sanitary	sıfat
+B2	sanitation	isim
+B2	satisfactory	sıfat
+B2	saving	isim
+B2	scandal	isim
+B2	scar	isim
+B2	scarcely	zarf
+B2	scarlet	isim
+B2	scent	isim
+B2	scheduled	sıfat
+B2	scheme	isim
+B2	scholasticism	isim
+B2	schoolgirl	isim
+B2	scientifically	zarf
+B2	scooter	isim
+B2	scramble	fiil · isim
+B2	scribble	isim
+B2	scrooge	isim
+B2	scuba	isim
+B2	scythe	isim
+B2	seal	isim
+B2	seasonal	sıfat
+B2	second person	isim
+B2	secondary	sıfat
+B2	secondly	zarf
+B2	sector	isim
+B2	seesaw	isim
+B2	segment	isim
+B2	seldom	zarf
+B2	self-confidence	isim
+B2	self-confident	sıfat
+B2	selfless	sıfat
+B2	seller	isim
+B2	semi-final	isim
+B2	semicolon	isim
+B2	seminar	isim
+B2	senator	isim
+B2	sensible	sıfat
+B2	sensitive	sıfat
+B2	separately	zarf
+B2	serene	sıfat
+B2	serial	sıfat
+B2	servant	isim
+B2	setback	isim
+B2	sexism	isim
+B2	sexual	sıfat
+B2	sexy	sıfat
+B2	shabby	sıfat
+B2	shaken	sıfat
+B2	Shakespearean	sıfat
+B2	shaky	sıfat
+B2	sharply	zarf
+B2	shatter	fiil
+B2	shed	isim · fiil
+B2	shield	isim
+B2	shipping	isim
+B2	shipwreck	isim
+B2	shooting	isim
+B2	shopkeeper	isim
+B2	shoplift	fiil
+B2	shoplifter	isim
+B2	shoplifting	isim
+B2	short-term	sıfat
+B2	shortness	isim
+B2	showbiz	isim
+B2	showcase	isim
+B2	shrink	isim · fiil
+B2	shrug	fiil
+B2	significantly	zarf
+B2	signify	fiil
+B2	silverware	isim
+B2	simplification	isim
+B2	simultaneous	sıfat
+B2	sincere	sıfat
+B2	sincerity	isim
+B2	sister-in-law	isim
+B2	skateboard	isim
+B2	skateboarder	isim
+B2	sketch	fiil · isim
+B2	skilled	sıfat
+B2	skillful	sıfat
+B2	skillfully	zarf
+B2	skim	fiil
+B2	skip	fiil
+B2	skylark	isim
+B2	skyward	zarf
+B2	slam	fiil
+B2	slang	isim
+B2	slap	isim · fiil
+B2	slash	isim
+B2	slaughter	isim
+B2	sliver	isim
+B2	sloppy	sıfat
+B2	smash	fiil
+B2	smokestack	isim
+B2	snap	fiil
+B2	sneak	fiil
+B2	sneer	isim
+B2	sniff	fiil
+B2	snore	isim · fiil
+B2	snowball	isim
+B2	so-called	sıfat
+B2	soak	isim · fiil
+B2	soaked	sıfat
+B2	soaking	sıfat
+B2	soar	fiil
+B2	sob	fiil
+B2	sociable	sıfat
+B2	socialize	fiil
+B2	softness	isim
+B2	solar	sıfat
+B2	solidity	isim
+B2	soliloquy	isim
+B2	solo	sıfat · zarf · isim
+B2	solvent	isim
+B2	somewhat	zarf
+B2	son-in-law	isim
+B2	sonnet	isim
+B2	sophisticated	sıfat
+B2	soundtrack	isim
+B2	southward	zarf
+B2	Soviet	isim
+B2	soybean	isim
+B2	spa	isim
+B2	span	fiil
+B2	spare	sıfat · fiil
+B2	sparerib	isim
+B2	spark	isim
+B2	sparkling	sıfat
+B2	sparrow	isim
+B2	specialty	isim
+B2	species	isim
+B2	specifically	zarf
+B2	specify	fiil
+B2	spectacle	isim
+B2	speeder	isim
+B2	spellbound	sıfat
+B2	spin	fiil
+B2	spite	isim
+B2	splatter	isim · fiil
+B2	spokesman	isim
+B2	spokeswoman	isim
+B2	spray	isim · fiil
+B2	spreadsheet	isim
+B2	sprint	isim
+B2	spur	isim
+B2	squad	isim
+B2	squash	isim · fiil
+B2	squeeze	fiil
+B2	stab	fiil
+B2	stability	isim
+B2	stack	isim
+B2	stagger	isim · fiil
+B2	stain	isim · fiil
+B2	stake	isim
+B2	stammer	fiil
+B2	standby	sıfat
+B2	standstill	isim
+B2	stanza	isim
+B2	startle	fiil
+B2	starvation	isim
+B2	starve	fiil
+B2	starving	sıfat
+B2	statesman	isim
+B2	statewide	zarf
+B2	statistics	isim
+B2	steely	sıfat
+B2	steer	fiil
+B2	steering wheel	isim
+B2	stepfather	isim
+B2	stepmother	isim
+B2	stereotype	isim
+B2	stern	sıfat
+B2	stew	isim
+B2	stiff	sıfat
+B2	stimulant	isim
+B2	stimulate	fiil
+B2	stimulation	isim
+B2	stingy	sıfat
+B2	stink	fiil
+B2	stitch	isim
+B2	stock	isim · fiil
+B2	stock market	isim
+B2	stockpile	isim
+B2	stonework	isim
+B2	stool	isim
+B2	stopover	isim
+B2	stopwatch	isim
+B2	straighten	fiil
+B2	straightforward	sıfat
+B2	strait	isim
+B2	strand	isim
+B2	strangle	fiil
+B2	strictly	zarf
+B2	stride	fiil
+B2	striking	sıfat
+B2	strive	fiil
+B2	stroke	isim · fiil
+B2	stubbornly	zarf
+B2	stylist	isim
+B2	subcontinent	isim
+B2	subculture	isim
+B2	subdivision	isim
+B2	subjunctive	isim
+B2	submit	fiil
+B2	subplot	isim
+B2	subside	fiil
+B2	substance	isim
+B2	subtitle	isim
+B2	subtle	sıfat
+B2	subtract	fiil
+B2	suburb	isim
+B2	successive	sıfat
+B2	suck	fiil
+B2	sue	fiil
+B2	suffering	isim
+B2	sufficiently	zarf
+B2	suitably	zarf
+B2	sulfur	isim
+B2	sunbeam	isim
+B2	superb	sıfat
+B2	superintendent	isim
+B2	supernatural	sıfat
+B2	supervise	fiil
+B2	supervision	isim
+B2	supervisor	isim
+B2	supplement	isim
+B2	supplier	isim
+B2	suppress	fiil
+B2	surge	isim · fiil
+B2	surrender	fiil
+B2	surroundings	isim
+B2	surveillance	isim
+B2	suspend	fiil
+B2	suspicious	sıfat
+B2	suspiciously	zarf
+B2	sustain	fiil
+B2	swan	isim
+B2	sweep	fiil
+B2	swift	sıfat
+B2	swing	isim · fiil
+B2	syllable	isim
+B2	symbolic	sıfat
+B2	sympathetic	sıfat
+B2	sympathize	fiil
+B2	synonym	isim
+B2	tablecloth	isim
+B2	tabloid	sıfat · isim
+B2	tack	fiil
+B2	tackle	fiil
+B2	tactile	sıfat
+B2	tag	isim
+B2	tail	isim
+B2	tame	sıfat
+B2	tan	isim
+B2	tanned	sıfat
+B2	tatter	isim
+B2	tattoo	isim
+B2	taunt	isim
+B2	teaspoon	isim
+B2	technical	sıfat
+B2	technically	zarf
+B2	telescope	isim
+B2	temperate	sıfat
+B2	temporarily	zarf
+B2	temptation	isim
+B2	tender	sıfat
+B2	tenderly	zarf
+B2	tenderness	isim
+B2	terrace	isim
+B2	terrifying	sıfat
+B2	territory	isim
+B2	testify	fiil
+B2	testimony	isim
+B2	theme	isim
+B2	theorist	isim
+B2	therapist	isim
+B2	therapy	isim
+B2	thereafter	zarf
+B2	thermometer	isim
+B2	thesis	isim
+B2	thickly	zarf
+B2	thickness	isim
+B2	thigh	isim
+B2	thinker	isim
+B2	third person	isim
+B2	thirdly	zarf
+B2	thoroughly	zarf
+B2	thoughtful	sıfat
+B2	thoughtless	sıfat
+B2	thread	isim
+B2	threaten	fiil
+B2	thrill	isim
+B2	thrilled	sıfat
+B2	thrilling	sıfat
+B2	throat	isim
+B2	tickle	fiil
+B2	tightrope	isim
+B2	timeless	sıfat
+B2	timeliness	isim
+B2	times	edat
+B2	timing	isim
+B2	tiptoe	fiil
+B2	tiredness	isim
+B2	tiresome	sıfat
+B2	toenail	isim
+B2	toil	fiil
+B2	tolerant	sıfat
+B2	tolerate	fiil
+B2	toll	isim
+B2	tomb	isim
+B2	ton	isim
+B2	torch	isim
+B2	tortoiseshell	isim
+B2	torture	fiil
+B2	tough	sıfat
+B2	toxic	sıfat
+B2	trader	isim
+B2	trailer	isim
+B2	trainee	isim
+B2	trainer	isim
+B2	trait	isim
+B2	traitor	isim
+B2	tramp	isim
+B2	trample	isim
+B2	transcript	isim
+B2	transfusion	isim
+B2	transient	sıfat
+B2	transistor	isim
+B2	transition	isim
+B2	transitive	sıfat
+B2	translation	isim
+B2	translator	isim
+B2	transmission	isim
+B2	transmit	fiil
+B2	transparent	sıfat
+B2	traverse	isim
+B2	tray	isim
+B2	tread	fiil · isim
+B2	treaty	isim
+B2	trek	isim
+B2	tremendously	zarf
+B2	tremor	isim
+B2	trial	isim
+B2	triangle	isim
+B2	tribe	isim
+B2	tricky	sıfat
+B2	trio	isim
+B2	trivial	sıfat
+B2	trolley	isim
+B2	troop	isim
+B2	trophy	isim
+B2	tropic	sıfat
+B2	troublesome	sıfat
+B2	trunk	isim
+B2	trusty	sıfat
+B2	truthful	sıfat
+B2	truthfulness	isim
+B2	tub	isim
+B2	tuberculosis	isim
+B2	tug	isim
+B2	tuition	isim
+B2	tulip	isim
+B2	tumor	isim
+B2	tunnel	isim
+B2	turbulent	sıfat
+B2	tutor	isim
+B2	twinkle	isim
+B2	twisted	sıfat
+B2	typhoid	isim
+B2	tyranny	isim
+B2	tyrant	isim
+B2	ultimate	sıfat
+B2	ultimately	zarf
+B2	unacceptable	sıfat
+B2	unashamedly	zarf
+B2	unattractive	sıfat
+B2	unauthorized	sıfat
+B2	unavailable	sıfat
+B2	unaware	sıfat
+B2	unbearable	sıfat
+B2	unbeatable	sıfat
+B2	unchanged	sıfat
+B2	uncharacteristic	sıfat
+B2	unclearly	zarf
+B2	uncomfortably	zarf
+B2	uncommon	sıfat
+B2	unconcerned	sıfat
+B2	unconscious	sıfat
+B2	underestimate	fiil
+B2	undergraduate	isim
+B2	underground	sıfat · zarf
+B2	undersea	sıfat
+B2	understandable	sıfat
+B2	understanding	sıfat · isim
+B2	undertake	fiil
+B2	underwear	isim
+B2	undoubtedly	zarf
+B2	undreamed	sıfat
+B2	undressed	sıfat
+B2	unease	isim
+B2	uneasily	zarf
+B2	unenthusiastic	sıfat
+B2	uneven	sıfat
+B2	unfamiliar	sıfat
+B2	unfashionable	sıfat
+B2	unforeseen	sıfat
+B2	ungodly	sıfat
+B2	unhappiness	isim
+B2	unhelpful	sıfat
+B2	unimaginable	sıfat
+B2	unimaginably	zarf
+B2	united	sıfat
+B2	universal	sıfat
+B2	unjustly	zarf
+B2	unkind	sıfat
+B2	unlimited	sıfat
+B2	unload	fiil
+B2	unlock	fiil
+B2	unmistakable	sıfat
+B2	unmistakably	zarf
+B2	unnatural	sıfat
+B2	unofficial	sıfat
+B2	unpopular	sıfat
+B2	unrealistic	sıfat
+B2	unreasonable	sıfat
+B2	unreliable	sıfat
+B2	unrest	isim
+B2	unsafe	sıfat
+B2	unsatisfactory	sıfat
+B2	unselfish	sıfat
+B2	unstoppable	sıfat
+B2	unsuccessful	sıfat
+B2	unsuitable	sıfat
+B2	unsure	sıfat
+B2	untalented	sıfat
+B2	unthinkably	zarf
+B2	untie	fiil
+B2	unto	edat
+B2	untreated	sıfat
+B2	untrimmed	sıfat
+B2	unusualness	isim
+B2	unwilling	sıfat
+B2	unwise	sıfat
+B2	unworldly	sıfat
+B2	upbringing	isim
+B2	upgrade	isim · fiil
+B2	upright	sıfat · zarf
+B2	upside down	sıfat · zarf
+B2	urban	sıfat
+B2	urgently	zarf
+B2	user	isim
+B2	usher	fiil · isim
+B2	utility	isim
+B2	utilize	fiil
+B2	utter	fiil · sıfat
+B2	utterly	zarf
+B2	vacant	sıfat
+B2	vaccine	isim
+B2	valentine	isim
+B2	valid	sıfat
+B2	vanish	fiil
+B2	vanity	isim
+B2	variation	isim
+B2	varied	sıfat
+B2	venture	isim
+B2	venue	isim
+B2	verbal	sıfat
+B2	verbally	zarf
+B2	verse	isim · fiil
+B2	version	isim
+B2	versus	edat
+B2	veteran	isim
+B2	vibrate	fiil
+B2	vibration	isim
+B2	viewer	isim
+B2	vigor	isim
+B2	vigorous	sıfat
+B2	vigorously	zarf
+B2	villa	isim
+B2	villager	isim
+B2	vinegar	isim
+B2	violate	fiil
+B2	virtual reality	isim
+B2	virtually	zarf
+B2	virtue	isim
+B2	visibly	zarf
+B2	vital	sıfat
+B2	vitamin	isim
+B2	vocalist	isim
+B2	vomit	isim
+B2	voter	isim
+B2	vow	isim
+B2	wage	isim
+B2	waist	isim
+B2	waistcoat	isim
+B2	walkabout	isim
+B2	walker	isim
+B2	wallboard	isim
+B2	walnut	isim
+B2	warship	isim
+B2	wartime	isim
+B2	wasp	isim
+B2	waterproof	sıfat
+B2	weaken	fiil
+B2	weakly	zarf
+B2	wealthy	sıfat
+B2	wearisome	sıfat
+B2	weary	sıfat
+B2	weave	isim
+B2	wed	fiil
+B2	weed	isim
+B2	welfare	isim
+B2	well-balanced	sıfat
+B2	well-built	sıfat
+B2	well-organized	sıfat
+B2	well-paid	sıfat
+B2	western	sıfat
+B2	wheat	isim
+B2	whereas	bağlaç
+B2	whip	fiil
+B2	whiskey	isim
+B2	widen	fiil
+B2	widow	isim
+B2	width	isim
+B2	wilderness	isim
+B2	willing	sıfat
+B2	willingly	zarf
+B2	winding	sıfat
+B2	windshield	isim
+B2	wink	isim
+B2	wipe	fiil
+B2	wit	isim
+B2	withdraw	fiil
+B2	withdrawal	isim
+B2	witty	sıfat
+B2	wolf	isim
+B2	wondrous	sıfat
+B2	woodcarving	isim
+B2	wordlessly	zarf
+B2	workaholic	sıfat
+B2	workbench	isim
+B2	workman	isim
+B2	worktable	isim
+B2	worldly	sıfat
+B2	worldview	isim
+B2	worm	isim
+B2	wornout	sıfat
+B2	worrying	sıfat
+B2	worsen	fiil
+B2	worship	isim
+B2	worthless	sıfat
+B2	wreck	isim
+B2	wrongly	zarf
+B2	X-ray	isim
+B2	yacht	isim
+B2	yawn	isim · fiil
+B2	yearn	fiil
+B2	yield	fiil
+B2	youthful	sıfat
+B2	yummy	sıfat
+B2	zebra	isim
+B2	zip	isim
+B2	zoom	isim
+C1	abound	fiil
+C1	abstraction	isim
+C1	accustomed	sıfat
+C1	acidic	sıfat
+C1	acoustic	sıfat
+C1	acoustically	zarf
+C1	acoustics	isim
+C1	acre	isim
+C1	acutely	zarf
+C1	adjoin	fiil
+C1	adjoining	sıfat
+C1	adjustable	sıfat
+C1	adrenaline	isim
+C1	advantageous	sıfat
+C1	adversary	isim
+C1	advisory	sıfat
+C1	aesthetic	sıfat
+C1	aesthetically	zarf
+C1	agreeable	sıfat
+C1	aimless	sıfat
+C1	aimlessly	zarf
+C1	alienate	fiil
+C1	align	fiil
+C1	alignment	isim
+C1	allege	fiil
+C1	alleviate	fiil
+C1	altruism	isim
+C1	altruistic	sıfat
+C1	amateur	isim · sıfat
+C1	amid	edat
+C1	amplification	isim
+C1	amply	zarf
+C1	anchored	sıfat
+C1	animatedly	zarf
+C1	anthropologist	isim
+C1	anthropology	isim
+C1	anticlimactic	sıfat
+C1	antics	isim
+C1	antiquated	sıfat
+C1	antiquity	isim
+C1	appall	fiil
+C1	appalling	sıfat
+C1	appallingly	zarf
+C1	appliance	isim
+C1	apprehensive	sıfat
+C1	apprentice	isim · fiil
+C1	apprenticeship	isim
+C1	apt	sıfat
+C1	apt to	fiil
+C1	aqua	sıfat
+C1	aquarium	isim
+C1	artistically	zarf
+C1	assertion	isim
+C1	astray	zarf
+C1	atmospheric	sıfat
+C1	avid	sıfat
+C1	baldly	zarf
+C1	batter	fiil · isim
+C1	battered	sıfat
+C1	bearded	sıfat
+C1	beforehand	zarf
+C1	beguiling	sıfat
+C1	beguilingly	zarf
+C1	believably	zarf
+C1	benign	sıfat
+C1	benignly	zarf
+C1	bequeath	fiil
+C1	billiards	isim
+C1	blankness	isim
+C1	bliss	isim
+C1	blister	isim · fiil
+C1	blithely	zarf
+C1	blockbuster	isim
+C1	bouquet	isim
+C1	brainwash	fiil
+C1	brainwashing	isim
+C1	bribe	fiil · isim
+C1	bribery	isim
+C1	bubbly	sıfat
+C1	buffer	fiil · isim
+C1	buffoon	isim
+C1	bulk	isim
+C1	bulk up	fiil
+C1	bulky	sıfat
+C1	bureaucratic	sıfat
+C1	bureaucratically	zarf
+C1	buzzer	isim
+C1	bypass	fiil
+C1	calorie	isim
+C1	candid	sıfat
+C1	candidly	zarf
+C1	canoe	isim
+C1	carpenter	isim
+C1	carpentry	isim
+C1	carrier	isim
+C1	cavity	isim
+C1	ceaseless	sıfat
+C1	ceaselessly	zarf
+C1	cessation	isim
+C1	chaotically	zarf
+C1	characterization	isim
+C1	charter	fiil · isim
+C1	chauffer	isim · fiil
+C1	chill	fiil · isim
+C1	chilly	sıfat
+C1	chisel	fiil
+C1	chiselled	sıfat
+C1	churn	fiil
+C1	circulate	fiil
+C1	circulation	isim
+C1	citation	isim
+C1	cite	fiil
+C1	clammy	sıfat
+C1	clan	isim
+C1	classy	sıfat
+C1	claustrophobia	isim
+C1	claustrophobic	sıfat
+C1	cleanly	zarf
+C1	clench	fiil
+C1	cleverness	isim
+C1	climactic	sıfat
+C1	climax	isim
+C1	clinical	sıfat
+C1	cloak	isim
+C1	closeness	isim
+C1	clutch	fiil · isim
+C1	clutter	isim · fiil
+C1	collaborate	fiil
+C1	collaboration	isim
+C1	collaborative	sıfat
+C1	collaborator	isim
+C1	commend	fiil
+C1	commendation	isim
+C1	commercially	zarf
+C1	compel	fiil
+C1	complementary	sıfat
+C1	compliance	isim
+C1	compliant	sıfat
+C1	compliantly	zarf
+C1	complimentary	sıfat
+C1	comply	fiil
+C1	comprise	fiil
+C1	compromised	sıfat
+C1	compulsion	isim
+C1	con	fiil · isim
+C1	concerto	isim
+C1	concur	fiil
+C1	conditional	sıfat
+C1	conditionally	zarf
+C1	confide	fiil
+C1	confinement	isim
+C1	conform	fiil
+C1	conformity	isim
+C1	congregate	fiil
+C1	conjure	fiil
+C1	connoisseur	isim
+C1	conscientious	sıfat
+C1	conscientiously	zarf
+C1	conservatory	isim
+C1	conserve	fiil
+C1	constraint	isim
+C1	consultancy	isim
+C1	consultation	isim
+C1	contested	sıfat
+C1	contextual	sıfat
+C1	contextually	zarf
+C1	continuity	isim
+C1	contractor	isim
+C1	convict	fiil · isim
+C1	conviction	isim
+C1	convoluted	sıfat
+C1	corps	isim
+C1	cost-effective	sıfat
+C1	coupled	sıfat
+C1	coverage	isim
+C1	crave	fiil
+C1	craving	isim
+C1	creamy	sıfat
+C1	credential	isim
+C1	credibility	isim
+C1	credible	sıfat
+C1	credibly	zarf
+C1	criteria	isim
+C1	crude	sıfat
+C1	crudely	zarf
+C1	crumb	isim
+C1	crumble	fiil
+C1	customary	sıfat
+C1	cynic	isim
+C1	cynical	sıfat
+C1	cynically	zarf
+C1	cynicism	isim
+C1	damply	zarf
+C1	darkroom	isim
+C1	daunt	fiil
+C1	daunting	sıfat
+C1	daydream	isim · fiil
+C1	debut	isim · fiil
+C1	deceit	isim
+C1	degradation	isim
+C1	degrade	fiil
+C1	degrading	sıfat
+C1	demise	isim
+C1	demo	isim
+C1	demographic	sıfat · isim
+C1	demographically	zarf
+C1	demography	isim
+C1	demolition	isim
+C1	depict	fiil
+C1	depiction	isim
+C1	deprivation	isim
+C1	descent	isim
+C1	desertion	isim
+C1	detest	fiil
+C1	detestable	sıfat
+C1	detriment	isim
+C1	detrimental	sıfat
+C1	detrimentally	zarf
+C1	detritus	isim
+C1	devotee	isim
+C1	digitalization	isim
+C1	digitalize	fiil
+C1	discard	fiil
+C1	discourse	isim
+C1	disdain	isim
+C1	disillusionment	isim
+C1	dislodge	fiil
+C1	dismal	sıfat
+C1	dismally	zarf
+C1	dismay	fiil · isim
+C1	dispensary	isim
+C1	dispense	fiil
+C1	disquieting	sıfat
+C1	dissect	fiil
+C1	dissection	isim
+C1	dither	fiil
+C1	diverge	fiil
+C1	divergence	isim
+C1	divergent	sıfat
+C1	diversity	isim
+C1	docile	sıfat
+C1	docilely	zarf
+C1	domestically	zarf
+C1	domesticate	fiil
+C1	domestication	isim
+C1	dominant	sıfat
+C1	dominantly	zarf
+C1	domination	isim
+C1	dramatist	isim
+C1	drawback	isim
+C1	durable	sıfat · isim
+C1	duration	isim
+C1	dutiful	sıfat
+C1	dutifully	zarf
+C1	dynamically	zarf
+C1	eccentric	sıfat · isim
+C1	eccentrically	zarf
+C1	eclectic	sıfat · isim
+C1	eclectically	zarf
+C1	ecstatically	zarf
+C1	effortless	sıfat
+C1	ego	isim
+C1	elaborate	sıfat · fiil
+C1	elaboration	isim
+C1	elastic	isim · sıfat
+C1	elevate	fiil
+C1	elevation	isim
+C1	elitist	isim
+C1	elongate	fiil
+C1	elude	fiil
+C1	elusive	sıfat
+C1	embark	fiil
+C1	endorsement	isim
+C1	engross	fiil
+C1	engrossing	sıfat
+C1	enormously	zarf
+C1	enterprising	sıfat
+C1	enviable	zarf
+C1	envisage	fiil
+C1	estimation	isim
+C1	ethical	sıfat
+C1	ethically	zarf
+C1	evoke	fiil
+C1	ewe	isim
+C1	exert	fiil
+C1	exhibitionist	isim
+C1	exhilarate	fiil
+C1	exhilarating	sıfat
+C1	exhilaration	isim
+C1	exodus	isim
+C1	exotically	zarf
+C1	expedite	fiil
+C1	expire	fiil
+C1	explanatory	sıfat
+C1	exploitation	isim
+C1	explosively	zarf
+C1	exterior	isim
+C1	extortion	isim
+C1	extravagance	isim
+C1	exuberance	isim
+C1	exuberant	sıfat
+C1	exuberantly	zarf
+C1	fabulously	zarf
+C1	facial	sıfat · isim
+C1	facilitation	isim
+C1	faction	isim
+C1	fanatic	isim · sıfat
+C1	fanatically	zarf
+C1	fanciful	sıfat
+C1	farce	isim
+C1	fatality	isim
+C1	fatigue	isim
+C1	favorably	zarf
+C1	ferocious	sıfat
+C1	ferociously	zarf
+C1	fiddle	fiil · isim
+C1	fiddler	isim
+C1	fiddly	sıfat
+C1	fiend	isim
+C1	fiendish	sıfat
+C1	fiendishly	zarf
+C1	fiercely	zarf
+C1	firewall	isim
+C1	fissure	isim
+C1	fixture	isim
+C1	flashback	isim
+C1	flask	isim
+C1	flatter	fiil
+C1	flattery	isim
+C1	flick	fiil
+C1	flicker	isim
+C1	flourish	isim · fiil
+C1	folktale	isim
+C1	forensic	sıfat
+C1	forfeit	fiil
+C1	formality	isim
+C1	formulate	fiil
+C1	fossil	isim
+C1	fraction	isim
+C1	fragmentation	isim
+C1	frostily	zarf
+C1	frosty	sıfat
+C1	fuse	fiil
+C1	fusion	isim
+C1	gadget	isim
+C1	gamely	zarf
+C1	gape	fiil
+C1	gem	isim
+C1	genome	isim
+C1	geological	sıfat
+C1	geologically	zarf
+C1	ghostly	sıfat
+C1	gig	isim
+C1	glean	fiil
+C1	glum	sıfat
+C1	glumly	zarf
+C1	gnaw	fiil
+C1	goose	isim
+C1	gourmet	sıfat · isim
+C1	graft	fiil · isim
+C1	grapefruit	isim
+C1	grounds	isim
+C1	gruelling	sıfat
+C1	gruesome	sıfat
+C1	gruesomely	zarf
+C1	grumble	fiil
+C1	gush	fiil · isim
+C1	gushing	sıfat
+C1	gushingly	zarf
+C1	gusto	isim
+C1	gutsy	sıfat
+C1	gypsy	isim
+C1	hack	fiil · isim
+C1	haggle	fiil
+C1	harass	fiil
+C1	harassment	isim
+C1	headstrong	sıfat
+C1	hedgehog	isim
+C1	heifer	isim
+C1	heighten	fiil
+C1	hence	zarf
+C1	heroine	isim
+C1	hibernate	fiil
+C1	hibernation	isim
+C1	homely	sıfat
+C1	honk	fiil · isim
+C1	hostess	isim
+C1	hostile	sıfat
+C1	hostility	isim
+C1	hypocrisy	isim
+C1	hypocrite	isim
+C1	hypocritical	sıfat
+C1	hypocritically	zarf
+C1	immense	sıfat
+C1	immensely	zarf
+C1	immortalize	fiil
+C1	imp	isim
+C1	impede	fiil
+C1	impediment	isim
+C1	impersonal	sıfat
+C1	impersonally	zarf
+C1	impersonate	fiil
+C1	impersonation	isim
+C1	impersonator	isim
+C1	impervious	sıfat
+C1	impish	sıfat
+C1	impishly	zarf
+C1	implicate	fiil
+C1	impoverished	sıfat
+C1	incision	isim
+C1	incisor	isim
+C1	inclusion	isim
+C1	inclusive	sıfat
+C1	inclusively	zarf
+C1	indefinite	sıfat
+C1	indefinitely	zarf
+C1	individuality	isim
+C1	induct	fiil
+C1	induction	isim
+C1	inexcusable	sıfat
+C1	inexcusably	zarf
+C1	inexhaustible	sıfat
+C1	inexplicable	sıfat
+C1	inexplicably	zarf
+C1	ingenious	sıfat
+C1	ingenuity	isim
+C1	inherent	sıfat
+C1	inherently	zarf
+C1	inheritance	isim
+C1	injustice	isim
+C1	innovate	fiil
+C1	insecure	sıfat
+C1	insecurely	zarf
+C1	insensitive	sıfat
+C1	insensitively	zarf
+C1	insightful	sıfat
+C1	insightfully	zarf
+C1	instinctive	sıfat
+C1	instinctively	zarf
+C1	insubordinate	sıfat
+C1	insubordinately	zarf
+C1	insubordination	isim
+C1	integral	sıfat
+C1	intellect	isim
+C1	interject	fiil
+C1	interjection	isim
+C1	intuit	fiil
+C1	intuition	isim
+C1	intuitive	sıfat
+C1	intuitively	zarf
+C1	invoice	isim
+C1	irate	sıfat
+C1	irately	zarf
+C1	irony	isim
+C1	isolate	fiil
+C1	isolated	sıfat
+C1	itinerary	isim
+C1	jersey	isim · sıfat
+C1	jurisdiction	isim
+C1	justly	zarf
+C1	juvenile	isim · sıfat
+C1	knowledgeable	sıfat
+C1	lackluster	sıfat
+C1	lapse	isim · fiil
+C1	latent	sıfat
+C1	lavatory	isim
+C1	legacy	isim
+C1	lethargic	sıfat
+C1	lethargically	zarf
+C1	lethargy	isim
+C1	liaison	isim
+C1	likelihood	isim
+C1	limitless	sıfat
+C1	linear	sıfat
+C1	linearly	zarf
+C1	loom	fiil
+C1	ludicrous	sıfat
+C1	ludicrously	zarf
+C1	lust	isim
+C1	macabre	sıfat
+C1	magnetic	sıfat
+C1	magnetically	zarf
+C1	magnetism	isim
+C1	malfunction	fiil
+C1	maneuver	fiil · isim
+C1	manicure	isim · fiil
+C1	manipulation	isim
+C1	marginal	sıfat
+C1	marginally	zarf
+C1	mark-up	isim
+C1	marvel	fiil · isim
+C1	maternal	sıfat
+C1	maternalistic	sıfat
+C1	meaningless	sıfat
+C1	meaninglessly	zarf
+C1	mechanism	isim
+C1	methodical	sıfat
+C1	midwife	isim
+C1	mingle	fiil
+C1	minutiae	isim
+C1	misplace	fiil
+C1	monotonous	sıfat
+C1	monotonously	zarf
+C1	monotony	isim
+C1	motley	sıfat
+C1	mountaineer	isim
+C1	munch	fiil
+C1	muscular	sıfat
+C1	mutually	zarf
+C1	mythological	sıfat
+C1	mythology	isim
+C1	naive	sıfat
+C1	naively	zarf
+C1	naivety	isim
+C1	naturalness	isim
+C1	neglectful	sıfat
+C1	negligent	sıfat
+C1	negligently	zarf
+C1	negligible	sıfat
+C1	neutralization	isim
+C1	neutralize	fiil
+C1	niche	isim
+C1	nocturnal	sıfat
+C1	nondescript	sıfat
+C1	norms	isim
+C1	notable	sıfat
+C1	notwithstanding	edat
+C1	numb	sıfat · fiil
+C1	oblige	fiil
+C1	obscure	fiil · sıfat
+C1	obscurely	zarf
+C1	occupant	isim
+C1	occupational	sıfat
+C1	oddity	isim
+C1	offspring	isim
+C1	orchard	isim
+C1	ordinarily	zarf
+C1	organizational	sıfat
+C1	ornamental	sıfat
+C1	otter	isim
+C1	outset	isim
+C1	overalls	isim
+C1	overdraft	fiil · isim
+C1	oversee	fiil
+C1	overseer	isim
+C1	panorama	isim
+C1	panoramic	sıfat
+C1	parasite	isim
+C1	paternal	sıfat
+C1	paternalistic	sıfat
+C1	pathos	isim
+C1	paywall	isim
+C1	peacock	isim
+C1	peasant	isim
+C1	pedicure	isim
+C1	pendulous	sıfat
+C1	pendulum	isim
+C1	peninsula	isim
+C1	perceptive	sıfat
+C1	perceptively	zarf
+C1	perpetuate	fiil
+C1	persecute	fiil
+C1	persecution	isim
+C1	personalization	isim
+C1	personalize	fiil
+C1	persuasively	zarf
+C1	pertain to	fiil
+C1	pertinent	sıfat
+C1	phenomenal	sıfat
+C1	phenomenally	zarf
+C1	physicality	isim
+C1	physique	isim
+C1	pigeon	isim
+C1	pinnacle	isim
+C1	pioneer	fiil · isim
+C1	placid	sıfat
+C1	placidly	zarf
+C1	plaque	isim
+C1	plaster	isim · fiil
+C1	plausibility	isim
+C1	plausible	sıfat
+C1	plausibly	zarf
+C1	pleasurable	sıfat
+C1	ploy	isim
+C1	plumbing	isim
+C1	plummet	fiil
+C1	plunge	fiil · isim
+C1	poetess	isim
+C1	poise	isim · fiil
+C1	popularization	isim
+C1	portable	sıfat · isim
+C1	portray	fiil
+C1	portrayal	isim
+C1	possessor	isim
+C1	posture	isim · fiil
+C1	pounce	fiil
+C1	preach	fiil
+C1	preacher	isim
+C1	precision	isim
+C1	predecessor	isim
+C1	premier	sıfat · isim
+C1	premise	isim
+C1	premises	isim
+C1	primitively	zarf
+C1	principally	zarf
+C1	privileged	sıfat
+C1	profess	fiil
+C1	professionalism	isim
+C1	profound	sıfat
+C1	profoundly	zarf
+C1	prohibitive	sıfat
+C1	prohibitively	zarf
+C1	proliferate	fiil
+C1	prolific	sıfat
+C1	prolifically	zarf
+C1	prop	fiil · isim
+C1	prophet	isim
+C1	prophetic	sıfat
+C1	prospective	sıfat
+C1	protagonist	isim
+C1	provisions	isim
+C1	provocative	sıfat
+C1	provocatively	zarf
+C1	provoke	fiil
+C1	prowl	fiil
+C1	psyche	isim
+C1	psychiatric	sıfat
+C1	psychiatrist	isim
+C1	purity	isim
+C1	quarry	isim
+C1	quest	isim
+C1	quip	isim · fiil
+C1	quirk	isim · fiil
+C1	quirky	sıfat · isim
+C1	radiator	isim
+C1	rapport	isim
+C1	rarity	isim
+C1	raunchily	zarf
+C1	raunchy	sıfat
+C1	readable	sıfat
+C1	realism	isim
+C1	realist	isim
+C1	reap	fiil
+C1	reassurance	isim
+C1	reassure	fiil
+C1	recess	isim
+C1	recessive	sıfat
+C1	recharge	fiil
+C1	recognizable	sıfat
+C1	recognizably	zarf
+C1	rediscover	fiil
+C1	reenact	fiil
+C1	refreshing	sıfat
+C1	refreshingly	zarf
+C1	refurbish	fiil
+C1	refurbishment	isim
+C1	relapse	fiil · isim
+C1	relinquish	fiil
+C1	reluctantly	zarf
+C1	remedial	sıfat
+C1	reminisce	fiil
+C1	reminiscent	sıfat
+C1	remorse	isim
+C1	remorsefully	zarf
+C1	remorseless	sıfat
+C1	remorselessly	zarf
+C1	remotely	zarf
+C1	removed	sıfat
+C1	render	fiil
+C1	rendering	isim
+C1	renown	isim
+C1	repel	fiil
+C1	repellant	isim · sıfat
+C1	repertory	isim
+C1	repute	fiil · isim
+C1	resent	fiil
+C1	resilience	isim
+C1	resilient	sıfat
+C1	resin	isim
+C1	resonate	fiil
+C1	respite	isim
+C1	restoration	isim
+C1	restorative	sıfat
+C1	retention	isim
+C1	retrace	fiil
+C1	revealing	sıfat
+C1	revere	fiil
+C1	riveting	sıfat
+C1	robust	sıfat
+C1	robustly	zarf
+C1	rotate	fiil
+C1	roundup	isim
+C1	rudimentary	sıfat
+C1	rudiments	isim
+C1	rumble	fiil · isim
+C1	rustle	fiil · isim
+C1	ruthless	sıfat
+C1	ruthlessness	isim
+C1	sacrifice	isim · fiil
+C1	salivate	fiil
+C1	saloon	isim
+C1	salvage	fiil
+C1	salvation	isim
+C1	salve	isim
+C1	sanctity	isim
+C1	sap	isim
+C1	sarcasm	isim
+C1	sarcastic	sıfat
+C1	sarcastically	zarf
+C1	sauna	isim
+C1	scathing	sıfat
+C1	scenario	isim
+C1	scoff	fiil
+C1	scorn	isim
+C1	scornful	sıfat
+C1	scornfully	zarf
+C1	screenplay	isim
+C1	screenwriter	isim
+C1	scrutinize	fiil
+C1	scrutiny	isim
+C1	sedate	fiil · sıfat
+C1	sedately	zarf
+C1	sedentary	sıfat
+C1	seedling	isim
+C1	self-conscious	sıfat
+C1	self-worth	isim
+C1	sentient	sıfat
+C1	sentiment	isim
+C1	sentimental	sıfat
+C1	sentimentally	zarf
+C1	sequel	isim
+C1	settee	isim
+C1	shambles	isim
+C1	shortlist	fiil · isim
+C1	showy	sıfat
+C1	silhouette	isim
+C1	simplicity	isim
+C1	sketchbook	isim
+C1	slack	fiil · isim · sıfat
+C1	slackly	zarf
+C1	slob	isim
+C1	smug	sıfat
+C1	smugly	zarf
+C1	snail	isim
+C1	snooze	fiil
+C1	socialization	isim
+C1	somber	sıfat
+C1	somberly	zarf
+C1	somersault	isim · fiil
+C1	spacious	sıfat
+C1	spartan	sıfat
+C1	specification	isim
+C1	specimen	isim
+C1	speculate	fiil
+C1	speculation	isim
+C1	speculative	sıfat
+C1	sponsorship	isim
+C1	spontaneous	sıfat
+C1	spontaneously	zarf
+C1	sprawl	isim · fiil
+C1	sprout	fiil · isim
+C1	squander	fiil
+C1	staccato	sıfat · zarf
+C1	staggering	sıfat
+C1	stamina	isim
+C1	staple	isim
+C1	startling	sıfat
+C1	startlingly	zarf
+C1	stately	sıfat
+C1	stiffen	fiil
+C1	stimuli	isim
+C1	stoke	fiil
+C1	strap	isim · fiil
+C1	strapping	sıfat
+C1	stray	fiil · sıfat · isim
+C1	stressfully	zarf
+C1	stretching	isim
+C1	structural	sıfat
+C1	structurally	zarf
+C1	stuffily	zarf
+C1	stuffiness	isim
+C1	stuffy	sıfat
+C1	stylistic	sıfat
+C1	stylistically	zarf
+C1	subordinate	isim
+C1	substantially	zarf
+C1	subtly	zarf
+C1	suburban	sıfat
+C1	suburbia	isim
+C1	succession	isim
+C1	succulent	isim · sıfat
+C1	succulently	zarf
+C1	suds	isim
+C1	suffice	fiil
+C1	suitor	isim
+C1	superficial	sıfat
+C1	superficially	zarf
+C1	supple	sıfat
+C1	suspension	isim
+C1	sustainable	sıfat
+C1	sustainably	zarf
+C1	swap	fiil · isim
+C1	symptomatic	sıfat
+C1	synopsis	isim
+C1	synthetic	sıfat
+C1	synthetically	zarf
+C1	tact	isim
+C1	tactful	sıfat
+C1	tactfully	zarf
+C1	tailor	isim · fiil
+C1	tangle	fiil · isim
+C1	tangled	sıfat
+C1	tantamount	sıfat
+C1	tantrum	isim
+C1	tastebud	isim
+C1	taut	sıfat
+C1	tautly	zarf
+C1	tedious	sıfat
+C1	tediously	zarf
+C1	tedium	isim
+C1	telltale	sıfat
+C1	temperament	isim
+C1	temperamental	sıfat
+C1	temperamentally	zarf
+C1	terrain	isim
+C1	testament	isim
+C1	thereby	zarf
+C1	timid	sıfat
+C1	tinker	fiil · isim
+C1	torment	fiil · isim
+C1	torturous	sıfat
+C1	toughness	isim
+C1	tract	isim
+C1	trampoline	isim
+C1	tranquil	sıfat
+C1	tranquility	isim
+C1	transatlantic	sıfat
+C1	transfix	fiil
+C1	transit	isim
+C1	trauma	isim
+C1	traumatic	sıfat
+C1	trying	sıfat
+C1	turmoil	isim
+C1	turn to	fiil
+C1	twitch	fiil · isim
+C1	tycoon	isim
+C1	unassisted	sıfat
+C1	unconventional	sıfat
+C1	unconvincing	sıfat
+C1	unconvincingly	zarf
+C1	undaunted	sıfat
+C1	unenviable	sıfat
+C1	unenviably	zarf
+C1	uneventful	sıfat
+C1	uniformity	isim
+C1	uninspiring	sıfat
+C1	unison	isim
+C1	unmanageable	sıfat
+C1	unmanned	sıfat
+C1	unmusical	sıfat
+C1	unmusically	zarf
+C1	unoccupied	sıfat
+C1	unplug	fiil
+C1	unreliably	zarf
+C1	unscathing	sıfat
+C1	unsettle	fiil
+C1	unsettling	sıfat
+C1	unsustainable	sıfat
+C1	unsustainably	zarf
+C1	untangle	fiil
+C1	untangled	sıfat
+C1	unwavering	sıfat
+C1	unwaveringly	zarf
+C1	upheaval	isim
+C1	utensil	isim
+C1	vegetation	isim
+C1	venerate	fiil
+C1	veneration	isim
+C1	ventilate	fiil
+C1	ventilation	isim
+C1	verandah	isim
+C1	verdict	isim
+C1	versatile	sıfat
+C1	versatility	isim
+C1	vertical	sıfat
+C1	verve	isim
+C1	vicious	sıfat
+C1	viciously	zarf
+C1	victorious	sıfat
+C1	victoriously	zarf
+C1	violet	sıfat
+C1	vitality	isim
+C1	voluntarily	zarf
+C1	voluntary	sıfat
+C1	voracious	sıfat
+C1	voraciously	zarf
+C1	wares	isim
+C1	wary	sıfat
+C1	washtub	isim
+C1	waterfront	isim
+C1	wayside	isim
+C1	whilst	bağlaç
+C1	wicked	sıfat
+C1	wickedly	zarf
+C1	withdrawn	sıfat
+C1	wizened	sıfat
+C1	woo	fiil
+C1	wooded	sıfat
+C1	wrangle	fiil
+C1	wrench	fiil
+C1	wry	sıfat
+C1	wryly	zarf
+C1	zany	sıfat
+C2	aberration	isim
+C2	abhor	fiil
+C2	abhorrent	sıfat
+C2	abhorrently	zarf
+C2	abject	sıfat
+C2	abundantly	zarf
+C2	accountability	isim
+C2	accrue	fiil
+C2	acreage	isim
+C2	acrobatic	sıfat
+C2	acrobatically	zarf
+C2	acrobatics	isim
+C2	ad lib	sıfat
+C2	ad-lib	fiil
+C2	additive	isim · sıfat
+C2	adept	sıfat · isim
+C2	adhere	fiil
+C2	adhesion	isim
+C2	adornment	isim
+C2	adulterate	fiil
+C2	affectation	isim
+C2	aghast	sıfat
+C2	agile	sıfat
+C2	agility	isim
+C2	all-encompassing	sıfat
+C2	allegorical	sıfat
+C2	allegory	isim
+C2	allot	fiil
+C2	allotment	isim
+C2	allude	fiil
+C2	allusion	isim
+C2	amorphous	sıfat
+C2	amorphously	zarf
+C2	anarchic	sıfat
+C2	angst	isim
+C2	angsty	sıfat
+C2	angular	sıfat
+C2	angularity	isim
+C2	annex	isim · fiil
+C2	anonymity	isim
+C2	antediluvian	sıfat
+C2	anthology	isim
+C2	anthropological	sıfat
+C2	anthropologically	zarf
+C2	anticlimactically	zarf
+C2	antidote	isim
+C2	antithesis	isim
+C2	antithetical	sıfat
+C2	apostle	isim
+C2	apprehend	fiil
+C2	aptitude	isim
+C2	arcane	sıfat
+C2	arcanely	zarf
+C2	archetypal	sıfat
+C2	archetype	isim
+C2	archival	sıfat
+C2	ardor	isim
+C2	arduous	sıfat
+C2	arduously	zarf
+C2	armory	isim
+C2	articulation	isim
+C2	artifact	isim
+C2	artifice	isim
+C2	assimilate	fiil
+C2	assimilation	isim
+C2	astringent	isim
+C2	athleticism	isim
+C2	attributive	sıfat
+C2	attrition	isim
+C2	attuned	sıfat
+C2	austere	sıfat
+C2	austerely	zarf
+C2	austerity	isim
+C2	authenticity	isim
+C2	automate	fiil
+C2	autonomous	sıfat
+C2	autonomously	zarf
+C2	autopilot	isim
+C2	averse	sıfat
+C2	avian	sıfat
+C2	axiom	isim
+C2	axiomatic	sıfat
+C2	babble	fiil
+C2	banish	fiil
+C2	banishment	isim
+C2	baroque	sıfat
+C2	bauble	isim
+C2	behest	isim
+C2	belligerence	isim
+C2	belligerent	sıfat
+C2	beneficiary	isim
+C2	bereft	sıfat
+C2	bereftly	zarf
+C2	besiege	fiil
+C2	blandishment	isim
+C2	blight	isim · fiil
+C2	blitz	fiil · isim
+C2	blubber	isim
+C2	blubbery	sıfat
+C2	blurb	isim
+C2	bogus	sıfat
+C2	bona fide	sıfat
+C2	bout	isim
+C2	brandish	fiil
+C2	breadwinner	isim
+C2	brevity	isim
+C2	brim	fiil
+C2	brimstone	isim
+C2	brink	isim
+C2	brood	fiil · isim
+C2	brouhaha	isim
+C2	buccaneer	fiil · isim
+C2	buffoonery	isim
+C2	burgeoning	sıfat
+C2	buzzard	isim
+C2	caffeinate	fiil
+C2	calamitous	sıfat
+C2	calamitously	zarf
+C2	calamity	isim
+C2	callous	sıfat
+C2	callously	zarf
+C2	calorific	sıfat
+C2	capacious	sıfat
+C2	carbonize	fiil
+C2	catastrophically	zarf
+C2	cay	isim
+C2	centralized	sıfat
+C2	choreographical	sıfat
+C2	choreography	isim
+C2	chronologically	zarf
+C2	chronology	isim
+C2	chrysalis	isim
+C2	cinematographer	isim
+C2	cinematography	isim
+C2	circumnavigate	fiil
+C2	circumnavigation	isim
+C2	clinch	fiil
+C2	cloister	isim
+C2	cloistered	sıfat
+C2	coax	fiil
+C2	cocoon	fiil
+C2	cogent	sıfat
+C2	cogently	zarf
+C2	cognitive	sıfat
+C2	collide	fiil
+C2	collider	isim
+C2	colloquial	sıfat
+C2	colloquially	zarf
+C2	colloquium	isim
+C2	combustion	isim
+C2	commensurate	sıfat
+C2	commensurately	zarf
+C2	commode	isim
+C2	commodity	isim
+C2	compellingly	zarf
+C2	computerize	fiil
+C2	conciliation	isim
+C2	conciliatory	sıfat
+C2	concurrence	isim
+C2	condensation	isim
+C2	condone	fiil
+C2	conduit	isim
+C2	confabulate	fiil
+C2	confabulation	isim
+C2	confection	isim
+C2	confrontational	sıfat
+C2	confrontationally	zarf
+C2	conglomerate	isim
+C2	conjecture	fiil · isim
+C2	connotation	isim
+C2	connote	fiil
+C2	consign	fiil
+C2	consignment	isim
+C2	consternation	isim
+C2	constrained	sıfat
+C2	contagion	isim
+C2	contemptuous	sıfat
+C2	contemptuously	zarf
+C2	contractual	sıfat
+C2	contractually	zarf
+C2	contraption	isim
+C2	contrive	fiil
+C2	cordon	fiil
+C2	corpse	isim
+C2	corpus	isim
+C2	correlate	isim · fiil
+C2	correlation	isim
+C2	cosmic	sıfat
+C2	cosset	fiil
+C2	counsel	isim
+C2	counterproductive	sıfat
+C2	counterproductively	zarf
+C2	crippling	sıfat
+C2	crony	isim
+C2	crystallization	isim
+C2	cull	fiil
+C2	cultish	sıfat
+C2	curate	fiil
+C2	curator	isim
+C2	dampen	fiil
+C2	deaden	fiil
+C2	decentralize	fiil
+C2	declination	isim
+C2	deficient	sıfat
+C2	deficiently	zarf
+C2	delicatessen	isim
+C2	demystification	isim
+C2	demystify	fiil
+C2	denotation	isim
+C2	denote	fiil
+C2	denounce	fiil
+C2	denunciation	isim
+C2	depraved	sıfat
+C2	depravity	isim
+C2	deprecate	fiil
+C2	deprecatingly	zarf
+C2	depressive	sıfat
+C2	derelict	sıfat · isim
+C2	derision	isim
+C2	derisive	sıfat
+C2	derisively	zarf
+C2	deterrent	isim
+C2	detract	fiil
+C2	deviant	isim · sıfat
+C2	deviantly	zarf
+C2	diffuse	sıfat · fiil
+C2	diligently	zarf
+C2	diminish	fiil
+C2	disdainful	sıfat
+C2	disparage	fiil
+C2	disparagement	isim
+C2	disparaging	sıfat
+C2	disparagingly	zarf
+C2	dispersal	isim
+C2	disperse	fiil
+C2	dissemble	fiil
+C2	disseminate	fiil
+C2	dissemination	isim
+C2	dissension	isim
+C2	distill	fiil
+C2	distillation	isim
+C2	divination	isim
+C2	dole out	fiil
+C2	domesticity	isim
+C2	drabness	isim
+C2	dribble	fiil · isim
+C2	drudgery	isim
+C2	dubiously	zarf
+C2	dwarfism	isim
+C2	ebb	fiil
+C2	eccentricity	isim
+C2	echo	isim · fiil
+C2	echolocate	fiil
+C2	echolocation	isim
+C2	economize	fiil
+C2	ecotourism	isim
+C2	edification	isim
+C2	edifice	isim
+C2	edify	fiil
+C2	egalitarian	sıfat · isim
+C2	eke out	fiil
+C2	elasticity	isim
+C2	elated	sıfat
+C2	elation	isim
+C2	electrode	isim
+C2	elephantine	sıfat
+C2	embed	fiil
+C2	embodiment	isim
+C2	embody	fiil
+C2	eminence	isim
+C2	eminent	sıfat
+C2	emolument	isim
+C2	emulate	fiil
+C2	emulation	isim
+C2	emulsification	isim
+C2	emulsifier	isim
+C2	emulsify	fiil
+C2	enabler	isim
+C2	encompass	fiil
+C2	encumber	fiil
+C2	encumbrance	isim
+C2	enduringly	zarf
+C2	engender	fiil
+C2	enthuse	fiil
+C2	ephemera	isim
+C2	ephemeral	sıfat
+C2	ephemerality	isim
+C2	epoxy	isim
+C2	equable	sıfat
+C2	equilibrium	isim
+C2	etch	fiil
+C2	etching	isim
+C2	ethos	isim
+C2	euphemism	isim
+C2	euphemistic	sıfat
+C2	euphemistically	zarf
+C2	euphoria	isim
+C2	euphoric	sıfat
+C2	euphorically	zarf
+C2	evokingly	zarf
+C2	exalted	sıfat
+C2	exaltedly	zarf
+C2	exorcism	isim
+C2	exorcist	isim
+C2	extant	sıfat
+C2	extracurricular	sıfat · isim
+C2	exude	fiil
+C2	fabled	sıfat
+C2	fabricate	fiil
+C2	fabrication	isim
+C2	fabulate	fiil
+C2	fabulation	isim
+C2	facsimile	isim
+C2	fallacy	isim
+C2	farcical	sıfat
+C2	feign	fiil
+C2	ferocity	isim
+C2	fete	isim
+C2	figuratively	zarf
+C2	flagging	sıfat
+C2	flatout	zarf
+C2	flightiness	isim
+C2	flighty	sıfat
+C2	flit	fiil
+C2	floe	isim
+C2	floodgates	isim
+C2	fluctuate	fiil
+C2	fluctuation	isim
+C2	forfeiture	isim
+C2	forlorn	sıfat
+C2	forlornly	zarf
+C2	formidably	zarf
+C2	fractious	sıfat
+C2	frolic	fiil
+C2	fruition	isim
+C2	gale	isim
+C2	gambit	isim
+C2	gauche	sıfat
+C2	genomic	sıfat
+C2	genomically	zarf
+C2	glitz	isim
+C2	glitzy	sıfat
+C2	glory in	fiil
+C2	gout	isim
+C2	gravitate	fiil
+C2	gravitational	sıfat
+C2	gravitationally	zarf
+C2	grievance	isim
+C2	habitation	isim
+C2	hamper	fiil
+C2	haphazard	sıfat
+C2	haphazardly	zarf
+C2	hapless	sıfat
+C2	happenstance	isim
+C2	haughtily	zarf
+C2	haughty	sıfat
+C2	hauntingly	zarf
+C2	headmistress	isim
+C2	helm	isim
+C2	herald	fiil · isim
+C2	hermetic	sıfat
+C2	hermit	isim
+C2	hinder	fiil
+C2	hindrance	isim
+C2	hindsight	isim
+C2	histrionic	sıfat
+C2	histrionically	zarf
+C2	hitch	fiil
+C2	hitherto	zarf
+C2	hoist	fiil
+C2	homestead	isim
+C2	hotelier	isim
+C2	huddle	fiil · isim
+C2	hull	isim
+C2	hypnotherapy	isim
+C2	hypothesis	isim
+C2	hypothesize	fiil
+C2	hypothetical	sıfat
+C2	hysteria	isim
+C2	hysterical	sıfat
+C2	hysterically	zarf
+C2	idiomatic	sıfat
+C2	idiomatically	zarf
+C2	idiosyncrasy	isim
+C2	idiosyncratic	sıfat
+C2	ignominious	sıfat
+C2	ignominiously	zarf
+C2	impeccable	sıfat
+C2	impeccably	zarf
+C2	imperceptible	sıfat
+C2	imperceptibly	zarf
+C2	imposition	isim
+C2	impresario	isim
+C2	impressionistic	sıfat
+C2	impressionistically	zarf
+C2	improvisational	sıfat
+C2	inartistic	sıfat
+C2	inchoate	sıfat
+C2	inchoately	zarf
+C2	incipient	sıfat
+C2	incise	fiil
+C2	incongruity	isim
+C2	incongruous	sıfat
+C2	incongruously	zarf
+C2	incumbent	isim · sıfat
+C2	indignant	sıfat
+C2	indignantly	zarf
+C2	indiscrete	sıfat
+C2	indiscretion	isim
+C2	individualism	isim
+C2	indolence	isim
+C2	indolent	sıfat
+C2	indolently	zarf
+C2	induce	fiil
+C2	inducement	isim
+C2	indulgence	isim
+C2	indulgently	zarf
+C2	inexorability	isim
+C2	inexorable	sıfat
+C2	inexorably	zarf
+C2	infallibility	isim
+C2	infallible	sıfat
+C2	infallibly	zarf
+C2	infernal	sıfat
+C2	infernally	zarf
+C2	informant	isim
+C2	ingenuous	sıfat
+C2	ingenuously	zarf
+C2	ingrate	isim
+C2	ingratiate	fiil
+C2	ingratiating	sıfat
+C2	ingratiatingly	zarf
+C2	innuendo	isim
+C2	inscrutable	sıfat
+C2	instantaneous	sıfat
+C2	instantaneously	zarf
+C2	insular	sıfat
+C2	integration	isim
+C2	interlocking	sıfat
+C2	interlude	isim
+C2	intermediary	isim
+C2	interrogate	fiil
+C2	interrogation	isim
+C2	interrogative	sıfat
+C2	interrogatively	zarf
+C2	intersperse	fiil
+C2	interweave	fiil
+C2	intrinsic	sıfat
+C2	intrinsically	zarf
+C2	ironic	sıfat
+C2	irrelevancy	isim
+C2	irrevocable	sıfat
+C2	irrevocably	zarf
+C2	jargon	isim
+C2	jarring	sıfat
+C2	kinetic	sıfat
+C2	kinetically	zarf
+C2	knack	isim
+C2	lament	fiil
+C2	lamentation	isim
+C2	laryngitis	isim
+C2	lassitude	isim
+C2	laud	fiil
+C2	laudatory	sıfat
+C2	leaven	fiil
+C2	leavening	isim
+C2	legion	isim
+C2	liaise	fiil
+C2	locomotion	isim
+C2	locomotive	isim
+C2	loiter	fiil
+C2	lurid	sıfat
+C2	luridly	zarf
+C2	lyrical	sıfat
+C2	lyrically	zarf
+C2	lyricist	isim
+C2	maelstrom	isim
+C2	maggot	isim
+C2	magnanimity	isim
+C2	magnanimous	sıfat
+C2	magnanimously	zarf
+C2	magnate	isim
+C2	magpie	isim
+C2	malice	isim
+C2	malicious	sıfat
+C2	maliciously	zarf
+C2	malleability	isim
+C2	malleable	sıfat
+C2	mangle	fiil
+C2	mariner	isim
+C2	marketability	isim
+C2	materialism	isim
+C2	materialistic	sıfat
+C2	materialization	isim
+C2	materialize	fiil
+C2	maverick	isim
+C2	meager	sıfat
+C2	mediate	fiil
+C2	mediation	isim
+C2	mediocrity	isim
+C2	melancholy	isim · sıfat
+C2	melodious	sıfat
+C2	melodiously	zarf
+C2	menace	isim
+C2	menacing	sıfat
+C2	menacingly	zarf
+C2	menial	sıfat
+C2	mercantile	sıfat
+C2	mercenary	isim
+C2	merit	isim · fiil
+C2	mesh	fiil
+C2	mesmeric	sıfat
+C2	metalled	sıfat
+C2	meteorological	sıfat
+C2	meteorology	isim
+C2	methodological	sıfat
+C2	methodologically	zarf
+C2	methodology	isim
+C2	meticulous	sıfat
+C2	meticulously	zarf
+C2	midwifery	isim
+C2	mien	isim
+C2	milieu	isim
+C2	minefield	isim
+C2	minster	fiil
+C2	misdemeanor	isim
+C2	modernism	isim
+C2	monastic	sıfat
+C2	moor	isim
+C2	moribund	sıfat
+C2	mottled	sıfat
+C2	mull over	fiil
+C2	mundanity	isim
+C2	munificence	isim
+C2	muscle-bound	sıfat
+C2	mutinous	sıfat
+C2	mutinously	zarf
+C2	myriad	sıfat
+C2	mystique	isim
+C2	nascent	sıfat
+C2	neophyte	isim
+C2	nigh	zarf
+C2	nonchalant	sıfat
+C2	nonchalantly	zarf
+C2	nostalgia	isim
+C2	nostalgic	sıfat
+C2	nostalgically	zarf
+C2	notoriety	isim
+C2	notoriously	zarf
+C2	oblique	sıfat
+C2	octogenarian	isim
+C2	opacity	isim
+C2	opaque	sıfat
+C2	opulence	isim
+C2	opulent	sıfat
+C2	opulently	zarf
+C2	ordain	fiil
+C2	ore	isim
+C2	ornate	sıfat
+C2	ostensible	sıfat
+C2	ostensibly	zarf
+C2	outmoded	sıfat
+C2	overlay	fiil
+C2	painstaking	sıfat
+C2	painstakingly	zarf
+C2	palatable	sıfat
+C2	palate	isim
+C2	parable	isim
+C2	paradoxical	sıfat
+C2	paradoxically	zarf
+C2	paralyzingly	zarf
+C2	parameter	isim
+C2	paramount	sıfat
+C2	parasitic	sıfat
+C2	parochial	sıfat
+C2	patchily	zarf
+C2	patchy	sıfat
+C2	patronize	fiil
+C2	patronizing	sıfat
+C2	patronizingly	zarf
+C2	pedestal	isim
+C2	perch	fiil · isim
+C2	pervasive	sıfat
+C2	pervasiveness	isim
+C2	perverse	sıfat
+C2	perversity	isim
+C2	philanthropic	sıfat
+C2	philanthropically	zarf
+C2	philanthropist	isim
+C2	philanthropy	isim
+C2	philistine	isim
+C2	physiological	sıfat
+C2	physiologically	zarf
+C2	plumage	isim
+C2	plume	isim
+C2	plutocrat	isim
+C2	polysyllabic	sıfat
+C2	ponderous	sıfat
+C2	ponderously	zarf
+C2	porten	isim
+C2	portraiture	isim
+C2	posit	fiil
+C2	posterity	isim
+C2	postural	sıfat
+C2	posturing	isim
+C2	practitioner	isim
+C2	precocious	sıfat
+C2	precociously	zarf
+C2	preconception	isim
+C2	predilection	isim
+C2	preeminent	sıfat
+C2	preoccupation	isim
+C2	prescriptive	sıfat
+C2	presentational	sıfat
+C2	preservationist	isim
+C2	pressurization	isim
+C2	pressurize	fiil
+C2	presuppose	fiil
+C2	presupposition	isim
+C2	primeval	sıfat
+C2	prise	fiil
+C2	prissy	sıfat
+C2	procedural	sıfat · isim
+C2	profitability	isim
+C2	proliferation	isim
+C2	prolong	fiil
+C2	promenade	isim
+C2	promotable	sıfat
+C2	prone	sıfat
+C2	proportional	sıfat
+C2	proportionally	zarf
+C2	proposition	isim
+C2	proprietary	sıfat
+C2	proprietorial	sıfat
+C2	proscribe	fiil
+C2	proscription	isim
+C2	prostrate	fiil · sıfat
+C2	protrude	fiil
+C2	protrusion	isim
+C2	proverbial	sıfat
+C2	provincial	sıfat
+C2	provocation	isim
+C2	proximal	sıfat
+C2	prurience	isim
+C2	prurient	sıfat
+C2	punitive	sıfat
+C2	punitively	zarf
+C2	puritanical	sıfat
+C2	pyre	isim
+C2	qualitative	sıfat
+C2	qualm	isim
+C2	quiver	fiil · isim
+C2	rapture	isim
+C2	rapturous	sıfat
+C2	rapturously	zarf
+C2	ravish	fiil
+C2	rebound	fiil · isim
+C2	rebuke	fiil · isim
+C2	recitation	isim
+C2	recluse	isim
+C2	reclusive	sıfat
+C2	reconcile	fiil
+C2	reconciliation	isim
+C2	recourse	isim
+C2	recumbent	sıfat
+C2	recuperate	fiil
+C2	recuperation	isim
+C2	recuperative	sıfat
+C2	redundancy	isim
+C2	redundantly	zarf
+C2	regulatory	sıfat
+C2	reissue	fiil
+C2	relegate	fiil
+C2	remit	fiil
+C2	remittance	isim
+C2	remonstrance	isim
+C2	remonstrate	fiil
+C2	remorseful	sıfat
+C2	repose	fiil · isim
+C2	reproach	fiil
+C2	reptilian	sıfat
+C2	requisition	isim
+C2	residual	sıfat
+C2	residue	isim
+C2	resound	fiil
+C2	resounding	sıfat
+C2	resoundingly	zarf
+C2	resuscitate	fiil
+C2	resuscitation	isim
+C2	retrospection	isim
+C2	retrospective	sıfat
+C2	revelatory	sıfat
+C2	reverb	isim
+C2	reverberate	fiil
+C2	reverberation	isim
+C2	revile	fiil
+C2	revulsion	isim
+C2	rhetoric	isim
+C2	rhetorical	sıfat
+C2	rhetorically	zarf
+C2	rickety	sıfat
+C2	rife	sıfat
+C2	rift	isim
+C2	romp	fiil
+C2	romper	isim
+C2	ruminant	sıfat
+C2	ruminate	fiil
+C2	rumination	isim
+C2	ruminative	sıfat
+C2	salivary	sıfat
+C2	sandwiched	sıfat
+C2	scavenger	isim
+C2	scholarly	sıfat
+C2	scroll	isim
+C2	secular	sıfat
+C2	secularly	zarf
+C2	seedy	sıfat
+C2	seismic	sıfat
+C2	selectivity	isim
+C2	self-aggrandizement	isim
+C2	shamble	fiil
+C2	sheaf	isim
+C2	shimmer	fiil
+C2	shoal	isim
+C2	side-step	fiil
+C2	singe	fiil
+C2	skew	fiil
+C2	slab	isim
+C2	slither	fiil
+C2	smattering	isim
+C2	snippet	isim
+C2	snobbery	isim
+C2	solicit	fiil
+C2	soliloquize	fiil
+C2	solipsism	isim
+C2	solitariness	isim
+C2	solitary	sıfat · isim
+C2	solitude	isim
+C2	spatial	sıfat
+C2	spatially	zarf
+C2	spire	isim
+C2	splinter	fiil
+C2	spontaneity	isim
+C2	spurious	sıfat
+C2	spuriously	zarf
+C2	squint	fiil
+C2	squirm	fiil
+C2	squirmy	sıfat
+C2	stabilize	fiil
+C2	standing	isim
+C2	sterility	isim
+C2	stipulate	fiil
+C2	stipulation	isim
+C2	stoicism	isim
+C2	stratosphere	isim
+C2	stringent	sıfat
+C2	stringently	zarf
+C2	stultify	fiil
+C2	stultifyingly	zarf
+C2	subsidize	fiil
+C2	subsidy	isim
+C2	subsist	fiil
+C2	subsistence	isim
+C2	substantiate	fiil
+C2	succumb	fiil
+C2	suffuse	fiil
+C2	sulphur	isim
+C2	sulphuric	sıfat
+C2	summarily	zarf
+C2	superfluous	sıfat
+C2	superfluously	zarf
+C2	surrealism	isim
+C2	surrealist	isim
+C2	surreptitious	sıfat
+C2	surreptitiously	zarf
+C2	swivel	fiil
+C2	syllabic	sıfat
+C2	synthesis	isim
+C2	tacit	sıfat
+C2	tacitly	zarf
+C2	taciturn	sıfat
+C2	taciturnity	isim
+C2	tactic	isim
+C2	tactical	sıfat
+C2	tactically	zarf
+C2	tantalize	fiil
+C2	tantalizingly	zarf
+C2	taste-maker	isim
+C2	teem	fiil
+C2	telescopic	sıfat
+C2	telescopically	zarf
+C2	tenacious	sıfat
+C2	tenaciously	zarf
+C2	tenacity	isim
+C2	testimonial	isim
+C2	tetchy	sıfat
+C2	thicket	isim
+C2	timidity	isim
+C2	topographical	sıfat
+C2	topographically	zarf
+C2	topography	isim
+C2	topple	fiil
+C2	torrential	sıfat
+C2	totemic	sıfat
+C2	totter	fiil
+C2	tranquilize	fiil
+C2	transmitter	isim
+C2	treacherous	sıfat
+C2	treacherously	zarf
+C2	treachery	isim
+C2	trifle	isim · fiil
+C2	truism	isim
+C2	turret	isim
+C2	unadulterated	sıfat
+C2	uncanny	sıfat
+C2	undemonstrative	sıfat
+C2	undemonstratively	zarf
+C2	undiminishing	sıfat
+C2	unencumbered	sıfat
+C2	unequivocal	sıfat
+C2	unequivocally	zarf
+C2	unexceptional	sıfat
+C2	unexceptionally	zarf
+C2	unexcused	sıfat
+C2	unfeasible	sıfat
+C2	unfeasibly	zarf
+C2	unharried	sıfat
+C2	unmediated	sıfat
+C2	unnerve	fiil
+C2	unnerving	sıfat
+C2	unnervingly	zarf
+C2	unobtrusive	sıfat
+C2	unobtrusively	zarf
+C2	unobtrusiveness	isim
+C2	unpromising	sıfat
+C2	unravel	fiil
+C2	unsurpassed	sıfat
+C2	unsuspected	sıfat
+C2	utilitarian	sıfat
+C2	utilization	isim
+C2	vandal	isim
+C2	vandalize	fiil
+C2	venomous	sıfat
+C2	venomously	zarf
+C2	verbatim	sıfat · zarf
+C2	verily	zarf
+C2	verisimilitude	isim
+C2	veritable	sıfat
+C2	vermin	isim
+C2	vestigial	sıfat
+C2	vestigially	zarf
+C2	vicinity	isim
+C2	vindicate	fiil
+C2	vindication	isim
+C2	virginal	sıfat
+C2	virtuosity	isim
+C2	virtuoso	isim
+C2	vis-a-vis	edat
+C2	vocational	sıfat
+C2	voracity	isim
+C2	vortex	isim
+C2	wallow	fiil
+C2	wane	fiil
+C2	wayward	sıfat
+C2	wheeze	fiil
+C2	whir	fiil
+C2	whirlwind	isim
+C2	wholly	zarf
+C2	wistful	sıfat
+C2	wistfully	zarf
+C2	wordage	isim
+C2	wordsmith	isim
+C2	wrack	fiil
+C2	zoologist	isim
+C2	zoology	isim

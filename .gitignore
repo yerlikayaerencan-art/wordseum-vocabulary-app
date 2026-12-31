@@ -1,0 +1,7 @@
+.DS_Store
+build/
+out/
+bin/
+obj/
+# Licence unclear, never published
+textbook-lessons*.json

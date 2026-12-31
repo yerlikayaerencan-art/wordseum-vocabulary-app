@@ -1,0 +1,40 @@
+HSK 2.0 • Complete HSK Vocabulary, Yanis Zafirópulos
+https://github.com/drkameleon/complete-hsk-vocabulary
+MIT bildirimi HSK-MIT.txt dosyasındadır. 14 Kasım 2026 tarihli kopyadan
+“old-1”–“old-6” kayıtları seçilip alanlar sadeleştirildi. Aynı yazım tek
+kartta toplandı, kaynakta bulunan pinyin ve anlam seçenekleri korundu.
+
+İngilizce tanımlar • CC-CEDICT, MDBG ve CC-CEDICT katkıcıları
+https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+https://creativecommons.org/licenses/by-sa/4.0/
+İngilizce tanımlar ve derlemedeki uyarlama CC BY-SA 4.0 altında
+sunulmaktadır. HSK derlemesi üzerinden alındı, tekrar eden aynı anlamlar
+kaldırıldı. Lisansın tam metni CC-BY-SA-4.0.html dosyasındadır.
+
+Çizgi verisi • Make Me a Hanzi, Shaunak Kishore
+https://github.com/skishore/makemeahanzi
+Arphic Technology Co., Ltd. © 1999. Arphic Public License (ARPHICPL.TXT).
+14 Kasım 2026: graphics.txt HSK 2.0 ve 3.0 kataloğundaki karakterlerle sınırlandı ve
+strokes.json olarak yeniden paketlendi. Sıra, yollar ve koordinatlar korundu.
+
+İngilizce ve Fransızca desteler
+advanced.json bu uygulama için hazırlanmıştır. Türkçe açıklamalar ve örnek
+cümleler özgün yazılmıştır. Cambridge ve Le Robert seçili sözcüklerin
+güncel anlamlarını kontrol etmek için başvuru kaynağı olarak kullanıldı.
+https://dictionary.cambridge.org/dictionary/english/recrudescence
+https://dictionary.cambridge.org/dictionary/english/supererogatory
+https://dictionnaire.lerobert.com/definition/lenifiant
+https://dictionnaire.lerobert.com/definition/comminatoire
+
+HSK 3.0 (Data/hsk3.json, Tools/make-hsk3.py ile üretildi)
+2026 sınav programının kelimeleri aynı derlemenin “newest” listelerinden alındı.
+https://github.com/drkameleon/complete-hsk-vocabulary (MIT)
+
+Seviye listeleri (Data/levels-*.tsv, Tools/make-levels.py ile üretildi)
+- İngilizce A1–B2: The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from the Open Language Profiles repository.
+- İngilizce C1–C2: Octanove Vocabulary Profile C1/C2, Octanove Labs, CC BY-SA 4.0.
+- Fransızca FLELex, İspanyolca ELELex, Almanca DAFlex: CEFRLex, CENTAL, UCLouvain, CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- İtalyanca ve Arapça: Kelly Project, University of Leeds, CC BY-NC-SA 2.0 (https://creativecommons.org/licenses/by-nc-sa/2.0/).
+- İsim cinsiyetleri: Wiktionary, CC BY-SA 4.0.
+Yapılan değişiklikler: yalnız kelime, seviye ve tür alındı; tekrarlar çıkarıldı; İspanyolca ve Almancada seviye, kelimenin toplamda en az üç metinde görüldüğü ilk seviye olarak hesaplandı; isimlere cinsiyet eklendi.
+hsk2.json: soyadı ve "variant of" türü açıklamalar asıl anlamların arkasına alındı (Tools/sort-hsk.py).

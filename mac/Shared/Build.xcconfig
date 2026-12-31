@@ -1,0 +1,8 @@
+MACOSX_DEPLOYMENT_TARGET = 15.0
+SWIFT_VERSION = 5.0
+HSK_BUNDLE_ID = local.hskkart.study
+HSK_APP_GROUP = group.local.hskkart.study
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+CODE_SIGN_ENTITLEMENTS = Shared/HSKKart.entitlements
+ENABLE_APP_SANDBOX = YES

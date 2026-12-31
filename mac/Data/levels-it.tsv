@@ -1,0 +1,5206 @@
+A1	a	edat · isim
+A1	accadere	fiil
+A1	accettare	fiil
+A1	accogliere	fiil
+A1	accompagnare	fiil
+A1	adeguato	sıfat
+A1	adesso	zarf
+A1	adottare	fiil
+A1	affermare	fiil
+A1	affidare	fiil
+A1	affrontare	fiil
+A1	aggiungere	fiil
+A1	aiutare	fiil
+A1	alcun, alcuno	sıfat
+A1	allora	zarf · bağlaç · sıfat
+A1	almeno	zarf
+A1	alto	sıfat · isim
+A1	altro	sıfat · zamir
+A1	amare	fiil
+A1	ambientale	sıfat
+A1	americano	sıfat
+A1	ammettere	fiil
+A1	amministrativo	sıfat
+A1	ampio	sıfat
+A1	anche	zarf · bağlaç
+A1	anche se	bağlaç
+A1	ancora	zarf
+A1	andare	fiil
+A1	antico	sıfat
+A1	anzi	zarf · bağlaç
+A1	aperto	sıfat · isim
+A1	apparire	fiil
+A1	appartenere	fiil
+A1	appena	zarf · bağlaç
+A1	applicare	fiil
+A1	apposito	sıfat
+A1	approvare	fiil
+A1	aprire	fiil
+A1	arrivare	fiil
+A1	ascoltare	fiil
+A1	aspettare	fiil
+A1	assicurare	fiil
+A1	assolutamente	zarf
+A1	assoluto	sıfat
+A1	assumere	fiil
+A1	attivo	sıfat
+A1	attraverso	edat · zarf
+A1	attribuire	fiil
+A1	attuale	sıfat
+A1	attualmente	zarf
+A1	aumentare	fiil
+A1	avanti	zarf
+A1	avere	fiil
+A1	avvenire	fiil
+A1	avviare	fiil
+A1	azionista	isim, eril / dişil
+A1	basare	fiil
+A1	basso	sıfat
+A1	bastare	fiil
+A1	bello	sıfat
+A1	bene	zarf
+A1	bianco	sıfat
+A1	bisognare	fiil
+A1	breve	sıfat
+A1	buono	sıfat
+A1	cambiare	fiil
+A1	capace	sıfat
+A1	capire	fiil
+A1	caratterizzare	fiil
+A1	caro	sıfat
+A1	centrale	sıfat
+A1	cercare	fiil
+A1	certo	sıfat · zarf
+A1	che	zamir · bağlaç · sıfat
+A1	chi	zamir
+A1	chiamare	fiil
+A1	chiaro	sıfat · zarf
+A1	chiedere	fiil
+A1	chiudere	fiil
+A1	ci	zarf · zamir
+A1	ciao	
+A1	cinque	sayı
+A1	ciò	zamir
+A1	cioè	zarf
+A1	circa	zarf · edat
+A1	civile	sıfat
+A1	coinvolgere	fiil
+A1	collegare	fiil
+A1	coloro	zamir
+A1	colpire	fiil
+A1	come	edat · bağlaç · zarf
+A1	cominciare	fiil
+A1	commerciale	sıfat
+A1	competente	sıfat
+A1	compiere	fiil
+A1	complessivo	sıfat
+A1	completo	sıfat
+A1	componente	isim, eril / dişil
+A1	comporre	fiil
+A1	comportare	fiil
+A1	comprendere	fiil
+A1	comunale	sıfat
+A1	comune	sıfat
+A1	comunicare	fiil
+A1	comunque	zarf · bağlaç
+A1	con	edat
+A1	concludere	fiil
+A1	concreto	sıfat
+A1	condividere	fiil
+A1	condurre	fiil
+A1	confermare	fiil
+A1	conoscere	fiil
+A1	consentire	fiil
+A1	considerare	fiil
+A1	contenere	fiil
+A1	continuare	fiil
+A1	continuo	sıfat
+A1	contribuire	fiil
+A1	contro	edat · zarf
+A1	controllare	fiil
+A1	correre	fiil
+A1	così	zarf · bağlaç
+A1	costituire	fiil
+A1	costringere	fiil
+A1	costruire	fiil
+A1	creare	fiil
+A1	credere	fiil
+A1	crescere	fiil
+A1	culturale	sıfat
+A1	da	edat
+A1	dare	fiil
+A1	davvero	zarf
+A1	decidere	fiil
+A1	dedicare	fiil
+A1	definire	fiil
+A1	derivare	fiil
+A1	destinare	fiil
+A1	determinare	fiil
+A1	di	edat
+A1	dichiarare	fiil
+A1	dieci	sayı
+A1	difficile	sıfat
+A1	diffondere	fiil
+A1	dimenticare	fiil
+A1	dimostrare	fiil
+A1	dire	fiil
+A1	direttamente	zarf
+A1	diretto	sıfat
+A1	dirigente	isim, eril / dişil
+A1	disponibile	sıfat
+A1	disporre	fiil
+A1	divenire	fiil
+A1	diventare	fiil
+A1	diverso	sıfat
+A1	dopo	edat · zarf · bağlaç
+A1	dove	zarf
+A1	dovere	fiil
+A1	due	sayı
+A1	dunque	bağlaç
+A1	durante	edat
+A1	e	bağlaç
+A1	ecc.	
+A1	ecco	zarf
+A1	economico	sıfat
+A1	effettuare	fiil
+A1	egli	zamir
+A1	emergere	fiil
+A1	entrare	fiil
+A1	entro	edat
+A1	escludere	fiil
+A1	esistere	fiil
+A1	esporre	fiil
+A1	esprimere	fiil
+A1	essere	fiil
+A1	esterno	sıfat
+A1	europeo	sıfat
+A1	eventuale	sıfat
+A1	evidente	sıfat
+A1	evitare	fiil
+A1	ex	sıfat
+A1	fa	zarf
+A1	facile	sıfat
+A1	fare	fiil
+A1	favorire	fiil
+A1	fermare	fiil
+A1	finale	sıfat · isim, eril / dişil
+A1	finanziario	sıfat
+A1	fine	isim, eril / dişil · sıfat
+A1	finire	fiil
+A1	fino	edat · zarf
+A1	fino a	edat
+A1	fisico	sıfat
+A1	fissare	fiil
+A1	fondamentale	sıfat
+A1	formare	fiil
+A1	fornire	fiil
+A1	forse	zarf
+A1	forte	sıfat · zarf
+A1	fra	edat
+A1	fronte	isim, eril / dişil
+A1	fuori	zarf · edat
+A1	garantire	fiil
+A1	generale	sıfat · isim, eril / dişil
+A1	gestire	fiil
+A1	già	zarf
+A1	giocare	fiil
+A1	giovane	isim, eril / dişil · sıfat
+A1	giungere	fiil
+A1	giusto	sıfat · zarf
+A1	gli	belirleyici · zamir
+A1	grande	sıfat
+A1	grave	sıfat
+A1	grazie	
+A1	grazie a	edat
+A1	guardare	fiil
+A1	ieri	zarf
+A1	il bambino	isim, eril
+A1	il bene	isim, eril
+A1	il bilancio	isim, eril
+A1	il bisogno	isim, eril
+A1	il campo	isim, eril
+A1	il capo	isim, eril
+A1	il carattere	isim, eril
+A1	il carico	isim, eril
+A1	il caso	isim, eril
+A1	il centro	isim, eril
+A1	il cittadino	isim, eril
+A1	il codice	isim, eril
+A1	il colore	isim, eril
+A1	il comitato	isim, eril
+A1	il comma	isim, eril
+A1	il commento	isim, eril
+A1	il compito	isim, eril
+A1	il comportamento	isim, eril
+A1	il comune	isim, eril
+A1	il confronto	isim, eril
+A1	il consiglio	isim, eril
+A1	il contatto	isim, eril
+A1	il contenuto	isim, eril
+A1	il contesto	isim, eril
+A1	il conto	isim, eril
+A1	il contratto	isim, eril
+A1	il contributo	isim, eril
+A1	il controllo	isim, eril
+A1	il corpo	isim, eril
+A1	il corso	isim, eril
+A1	il costo	isim, eril
+A1	il criterio	isim, eril
+A1	il cuore	isim, eril
+A1	il danno	isim, eril
+A1	il dato	isim, eril
+A1	il decreto	isim, eril
+A1	il dicembre	isim, eril
+A1	il direttore	isim, eril
+A1	il diritto	isim, eril
+A1	il disegno	isim, eril
+A1	il documento	isim, eril
+A1	il dubbio	isim, eril
+A1	il fatto	isim, eril
+A1	il favore	isim, eril
+A1	il febbraio	isim, eril
+A1	il fenomeno	isim, eril
+A1	il figlio	isim, eril
+A1	il film	isim, eril
+A1	il fondo	isim, eril
+A1	il futuro	isim, eril
+A1	il genere	isim, eril
+A1	il gennaio	isim, eril
+A1	il gioco	isim, eril
+A1	il giorno	isim, eril
+A1	il giro	isim, eril
+A1	il giudizio	isim, eril
+A1	il giugno	isim, eril
+A1	il governo	isim, eril
+A1	il grado	isim, eril
+A1	il gruppo	isim, eril
+A1	il lato	isim, eril
+A1	il lavoratore	isim, eril
+A1	il lavoro	isim, eril
+A1	il libro	isim, eril
+A1	il limite	isim, eril
+A1	il livello	isim, eril
+A1	il luglio	isim, eril
+A1	il luogo	isim, eril
+A1	il maggio	isim, eril
+A1	il mare	isim, eril
+A1	il marzo	isim, eril
+A1	il materiale	isim, eril
+A1	il membro	isim, eril
+A1	il mercato	isim, eril
+A1	il merito	isim, eril
+A1	il mese	isim, eril
+A1	il messaggio	isim, eril
+A1	il metodo	isim, eril
+A1	il mezzo	isim, eril
+A1	il ministro	isim, eril
+A1	il minuto	isim, eril
+A1	il modello	isim, eril
+A1	il modo	isim, eril
+A1	il momento	isim, eril
+A1	il mondo	isim, eril
+A1	il motivo	isim, eril
+A1	il movimento	isim, eril
+A1	il New York	isim, eril
+A1	il nome	isim, eril
+A1	il novembre	isim, eril
+A1	il numero	isim, eril
+A1	il padre	isim, eril
+A1	il paese	isim, eril
+A1	il parere	isim, eril
+A1	il particolare	isim, eril
+A1	il partito	isim, eril
+A1	il passaggio	isim, eril
+A1	il passato	isim, eril
+A1	il passo	isim, eril
+A1	il pensiero	isim, eril
+A1	il percorso	isim, eril
+A1	il periodo	isim, eril
+A1	il personaggio	isim, eril
+A1	il personale	isim, eril
+A1	il piano	isim, eril
+A1	il popolo	isim, eril
+A1	il posto	isim, eril
+A1	il potere	isim, eril
+A1	il prezzo	isim, eril
+A1	il primo	isim, eril
+A1	il principio	isim, eril
+A1	il problema	isim, eril
+A1	il processo	isim, eril
+A1	il prodotto	isim, eril
+A1	il professore	isim, eril
+A1	il progetto	isim, eril
+A1	il programma	isim, eril
+A1	il proposito	isim, eril
+A1	il proprio	isim, eril
+A1	il provvedimento	isim, eril
+A1	il pubblico	isim, eril
+A1	il punto	isim, eril
+A1	il quadro	isim, eril
+A1	il ragazzo	isim, eril
+A1	il rapporto	isim, eril
+A1	il re	isim, eril
+A1	il regolamento	isim, eril
+A1	il rendiconto	isim, eril
+A1	il resto	isim, eril
+A1	il riferimento	isim, eril
+A1	il riguardo	isim, eril
+A1	il rischio	isim, eril
+A1	il rispetto	isim, eril
+A1	il risultato	isim, eril
+A1	il ruolo	isim, eril
+A1	il secolo	isim, eril
+A1	il segno	isim, eril
+A1	il seguito	isim, eril
+A1	il senso	isim, eril
+A1	il servizio	isim, eril
+A1	il settembre	isim, eril
+A1	il settore	isim, eril
+A1	il sistema	isim, eril
+A1	il sito	isim, eril
+A1	il soggetto	isim, eril
+A1	il sole	isim, eril
+A1	il sostegno	isim, eril
+A1	il successo	isim, eril
+A1	il tema	isim, eril
+A1	il tempo	isim, eril
+A1	il termine	isim, eril
+A1	il territorio	isim, eril
+A1	il testo	isim, eril
+A1	il tipo	isim, eril
+A1	il titolo	isim, eril
+A1	il trasporto	isim, eril
+A1	il trattamento	isim, eril
+A1	il valore	isim, eril
+A1	il viaggio	isim, eril
+A1	il visto	isim, eril
+A1	il voto	isim, eril
+A1	il, lo, la	belirleyici
+A1	impegnare	fiil
+A1	imporre	fiil
+A1	importante	sıfat
+A1	in	edat
+A1	in particolare	zarf
+A1	in quanto	bağlaç
+A1	incontrare	fiil
+A1	indicare	fiil
+A1	individuare	fiil
+A1	infatti	zarf
+A1	inferiore	sıfat
+A1	infine	zarf
+A1	iniziare	fiil
+A1	inoltre	zarf
+A1	inserire	fiil
+A1	insieme	zarf · edat
+A1	insomma	zarf
+A1	intendere	fiil
+A1	interessante	sıfat
+A1	interessare	fiil
+A1	interessato	sıfat
+A1	internazionale	sıfat
+A1	interno	sıfat
+A1	intero	sıfat
+A1	intervenire	fiil
+A1	introdurre	fiil
+A1	invece	zarf
+A1	inviare	fiil
+A1	invitare	fiil
+A1	io	zamir
+A1	iscrivere	fiil
+A1	italiano	sıfat
+A1	là	zarf
+A1	la	zamir
+A1	la base	isim, dişil
+A1	la Bosnia	isim, dişil
+A1	la camera	isim, dişil
+A1	la campagna	isim, dişil
+A1	la capacità	isim, dişil
+A1	la caratteristica	isim, dişil
+A1	la carta	isim, dişil
+A1	la casa	isim, dişil
+A1	la categoria	isim, dişil
+A1	la causa	isim, dişil
+A1	la chiesa	isim, dişil
+A1	la città	isim, dişil
+A1	la classe	isim, dişil
+A1	la collaborazione	isim, dişil
+A1	la commissione	isim, dişil
+A1	la competenza	isim, dişil
+A1	la comunicazione	isim, dişil
+A1	la comunità	isim, dişil
+A1	la conclusione	isim, dişil
+A1	la condizione	isim, dişil
+A1	la conferenza	isim, dişil
+A1	la conoscenza	isim, dişil
+A1	la conseguenza	isim, dişil
+A1	la considerazione	isim, dişil
+A1	la cosa	isim, dişil
+A1	la costituzione	isim, dişil
+A1	la costruzione	isim, dişil
+A1	la crescita	isim, dişil
+A1	la crisi	isim, dişil
+A1	la cultura	isim, dişil
+A1	la cura	isim, dişil
+A1	la data	isim, dişil
+A1	la decisione	isim, dişil
+A1	la definizione	isim, dişil
+A1	la dichiarazione	isim, dişil
+A1	la difesa	isim, dişil
+A1	la differenza	isim, dişil
+A1	la difficoltà	isim, dişil
+A1	la dimensione	isim, dişil
+A1	la direzione	isim, dişil
+A1	la disciplina	isim, dişil
+A1	la discussione	isim, dişil
+A1	la disposizione	isim, dişil
+A1	la domanda	isim, dişil
+A1	la domenica	isim, dişil
+A1	la donna	isim, dişil
+A1	la durata	isim, dişil
+A1	la famiglia	isim, dişil
+A1	la fase	isim, dişil
+A1	la figura	isim, dişil
+A1	la fonte	isim, dişil
+A1	la forma	isim, dişil
+A1	la formazione	isim, dişil
+A1	la forza	isim, dişil
+A1	la funzione	isim, dişil
+A1	la gente	isim, dişil
+A1	la gestione	isim, dişil
+A1	la giornata	isim, dişil
+A1	la giustizia	isim, dişil
+A1	la guerra	isim, dişil
+A1	la guida	isim, dişil
+A1	la legge	isim, dişil
+A1	la lettera	isim, dişil
+A1	la lettura	isim, dişil
+A1	la libertà	isim, dişil
+A1	la linea	isim, dişil
+A1	la lingua	isim, dişil
+A1	la liquidità	isim, dişil
+A1	la luce	isim, dişil
+A1	la maggioranza	isim, dişil
+A1	la maniera	isim, dişil
+A1	la manifestazione	isim, dişil
+A1	la mano	isim, dişil
+A1	la materia	isim, dişil
+A1	la metà	isim, dişil
+A1	la Milano	isim, dişil
+A1	la misura	isim, dişil
+A1	la modalità	isim, dişil
+A1	la modifica	isim, dişil
+A1	la morte	isim, dişil
+A1	la musica	isim, dişil
+A1	la natura	isim, dişil
+A1	la necessità	isim, dişil
+A1	la norma	isim, dişil
+A1	la nota	isim, dişil
+A1	la notizia	isim, dişil
+A1	la notte	isim, dişil
+A1	la pace	isim, dişil
+A1	la pagina	isim, dişil
+A1	la parola	isim, dişil
+A1	la parte	isim, dişil
+A1	la partecipazione	isim, dişil
+A1	la persona	isim, dişil
+A1	la politica	isim, dişil
+A1	la popolazione	isim, dişil
+A1	la porta	isim, dişil
+A1	la posizione	isim, dişil
+A1	la possibilità	isim, dişil
+A1	la pratica	isim, dişil
+A1	la presentazione	isim, dişil
+A1	la presenza	isim, dişil
+A1	la procedura	isim, dişil
+A1	la produzione	isim, dişil
+A1	la proposta	isim, dişil
+A1	la prova	isim, dişil
+A1	la provincia	isim, dişil
+A1	la pubblicazione	isim, dişil
+A1	la qualità	isim, dişil
+A1	la questione	isim, dişil
+A1	la quota	isim, dişil
+A1	la ragione	isim, dişil
+A1	la realizzazione	isim, dişil
+A1	la realtà	isim, dişil
+A1	la regione	isim, dişil
+A1	la regola	isim, dişil
+A1	la relazione	isim, dişil
+A1	la repubblica	isim, dişil
+A1	la responsabilità	isim, dişil
+A1	la rete	isim, dişil
+A1	la ricerca	isim, dişil
+A1	la richiesta	isim, dişil
+A1	la riforma	isim, dişil
+A1	la risorsa	isim, dişil
+A1	la risposta	isim, dişil
+A1	la Roma	isim, dişil
+A1	la salute	isim, dişil
+A1	la scelta	isim, dişil
+A1	la scienza	isim, dişil
+A1	la scuola	isim, dişil
+A1	la sede	isim, dişil
+A1	la sera	isim, dişil
+A1	la serie	isim, dişil
+A1	la settimana	isim, dişil
+A1	la sezione	isim, dişil
+A1	la sicurezza	isim, dişil
+A1	la sinistra	isim, dişil
+A1	la situazione	isim, dişil
+A1	la società	isim, dişil
+A1	la soluzione	isim, dişil
+A1	la spesa	isim, dişil
+A1	la stampa	isim, dişil
+A1	la storia	isim, dişil
+A1	la strada	isim, dişil
+A1	la struttura	isim, dişil
+A1	la tecnologia	isim, dişil
+A1	la terra	isim, dişil
+A1	la testa	isim, dişil
+A1	la tradizione	isim, dişil
+A1	la valutazione	isim, dişil
+A1	la verità	isim, dişil
+A1	la via	isim, dişil
+A1	la vista	isim, dişil
+A1	la vita	isim, dişil
+A1	la voce	isim, dişil
+A1	la volta	isim, dişil
+A1	la zona	isim, dişil
+A1	lasciare	fiil
+A1	lavorare	fiil
+A1	le	belirleyici · zamir
+A1	legare	fiil
+A1	leggere	fiil
+A1	legislativo	sıfat
+A1	lei	zamir
+A1	li	belirleyici · zamir
+A1	lì	zarf
+A1	libero	sıfat
+A1	limitare	fiil
+A1	lo scopo	isim, eril
+A1	lo spazio	isim, eril
+A1	lo Stati Uniti	isim, eril
+A1	lo stato	isim, eril
+A1	lo strumento	isim, eril
+A1	lo studente	isim, eril
+A1	lo studio	isim, eril
+A1	lo sviluppo	isim, eril
+A1	locale	sıfat
+A1	lontano	sıfat · zarf
+A1	loro	sıfat · zamir
+A1	lui	zamir
+A1	lungo	sıfat · edat
+A1	l’accesso	isim, eril
+A1	l’accordo	isim, eril
+A1	l’acqua	isim, dişil
+A1	l’agosto	isim, eril
+A1	l’aiuto	isim, eril
+A1	l’ambiente	isim, eril
+A1	l’ambito	isim, eril
+A1	l’amico	isim, eril
+A1	l’amministrazione	isim, dişil
+A1	l’amore	isim, eril
+A1	l’analisi	isim, dişil
+A1	l’anno	isim, eril
+A1	l’applicazione	isim, dişil
+A1	l’aprile	isim, eril
+A1	l’area	isim, dişil
+A1	l’argomento	isim, eril
+A1	l’arte	isim, dişil
+A1	l’articolo	isim, eril
+A1	l’aspetto	isim, eril
+A1	l’assistenza	isim, dişil
+A1	l’associazione	isim, dişil
+A1	l’attenzione	isim, dişil
+A1	l’attesa	isim, dişil
+A1	l’attività	isim, dişil
+A1	l’atto	isim, eril
+A1	l’attuazione	isim, dişil
+A1	l’autore	isim, eril
+A1	l’autorità	isim, dişil
+A1	l’azienda	isim, dişil
+A1	l’azione	isim, dişil
+A1	l’economia	isim, dişil
+A1	l’effetto	isim, eril
+A1	l’elemento	isim, eril
+A1	l’ente	isim, eril
+A1	l’entrata	isim, dişil
+A1	l’esame	isim, eril
+A1	l’esempio	isim, eril
+A1	l’esercizio	isim, eril
+A1	l’esigenza	isim, dişil
+A1	l’esperienza	isim, dişil
+A1	l’età	isim, dişil
+A1	l’euro	isim, eril
+A1	l’Europa	isim, dişil
+A1	l’evento	isim, eril
+A1	l’idea	isim, dişil
+A1	l’immagine	isim, dişil
+A1	l’impegno	isim, eril
+A1	l’impianto	isim, eril
+A1	l’importanza	isim, dişil
+A1	l’impresa	isim, dişil
+A1	l’incontro	isim, eril
+A1	l’indicazione	isim, dişil
+A1	l’indirizzo	isim, eril
+A1	l’informazione	isim, dişil
+A1	l’iniziativa	isim, dişil
+A1	l’inizio	isim, eril
+A1	l’integrazione	isim, dişil
+A1	l’interesse	isim, eril
+A1	l’interno	isim, eril
+A1	l’intervento	isim, eril
+A1	l’ipotesi	isim, dişil
+A1	l’istituto	isim, eril
+A1	l’istituzione	isim, dişil
+A1	l’istruzione	isim, dişil
+A1	l’Italia	isim, dişil
+A1	l’obbligo	isim, eril
+A1	l’obiettivo	isim, eril
+A1	l’occasione	isim, dişil
+A1	l’occhio	isim, eril
+A1	l’offerta	isim, dişil
+A1	l’oggetto	isim, eril
+A1	l’opera	isim, dişil
+A1	l’operatore	isim, eril
+A1	l’operazione	isim, dişil
+A1	l’opinione	isim, dişil
+A1	l’opportunità	isim, dişil
+A1	l’ora	isim, dişil
+A1	l’ordine	isim, eril
+A1	l’organizzazione	isim, dişil
+A1	l’organo	isim, eril
+A1	l’origine	isim, dişil
+A1	l’ottobre	isim, eril
+A1	l’ufficio	isim, eril
+A1	l’unione	isim, dişil
+A1	l’unità	isim, dişil
+A1	l’università	isim, dişil
+A1	l’uomo	isim, eril
+A1	l’uso	isim, eril
+A1	l’utilizzo	isim, eril
+A1	ma	bağlaç
+A1	magari	zarf
+A1	maggiore	sıfat · isim, eril / dişil
+A1	mai	zarf
+A1	male	zarf
+A1	mancare	fiil
+A1	mantenere	fiil
+A1	massimo	sıfat
+A1	me	zamir
+A1	medesimo	sıfat
+A1	mediante	edat
+A1	medio	sıfat
+A1	meglio	zarf
+A1	meno	zarf · sıfat · isim
+A1	mentre	bağlaç
+A1	mettere	fiil
+A1	mi	zamir
+A1	migliore	sıfat
+A1	milione	isim
+A1	militare	sıfat
+A1	minimo	sıfat
+A1	minore	sıfat
+A1	mio	sıfat · zamir
+A1	moderno	sıfat
+A1	modificare	fiil
+A1	molto	zarf · zamir · sıfat
+A1	mondiale	sıfat
+A1	morire	fiil
+A1	mostrare	fiil
+A1	muovere	fiil
+A1	nascere	fiil
+A1	naturale	sıfat
+A1	nazionale	sıfat
+A1	né	bağlaç
+A1	ne	zamir · zarf
+A1	necessario	sıfat
+A1	nei confronti di	edat
+A1	nel corso di	edat
+A1	nero	sıfat
+A1	nessun	sıfat
+A1	nessuno	zamir
+A1	niente	zarf · zamir
+A1	no	zarf
+A1	noi	zamir
+A1	non	zarf
+A1	nonché	bağlaç
+A1	nonostante	edat · bağlaç
+A1	normale	sıfat
+A1	nostro	sıfat · zamir
+A1	notare	fiil
+A1	noto	sıfat
+A1	nulla	zamir · zarf
+A1	numeroso	sıfat
+A1	nuovo	sıfat · isim
+A1	o	bağlaç
+A1	occorrere	fiil
+A1	occupare	fiil
+A1	offrire	fiil
+A1	oggi	zarf
+A1	ogni	sıfat
+A1	oltre	zarf · edat
+A1	oltre a	edat
+A1	operare	fiil
+A1	operativo	sıfat
+A1	oppure	bağlaç
+A1	ora	zarf
+A1	organizzare	fiil
+A1	ormai	zarf
+A1	osservare	fiil
+A1	ottenere	fiil
+A1	ovvero	bağlaç
+A1	ovviamente	zarf
+A1	pagare	fiil
+A1	parere	fiil
+A1	pari	sıfat
+A1	parlare	fiil
+A1	partecipare	fiil
+A1	particolare	sıfat
+A1	particolarmente	zarf
+A1	partire	fiil
+A1	passare	fiil
+A1	pensare	fiil
+A1	per	edat
+A1	per esempio	zarf
+A1	perché	bağlaç · zarf
+A1	perdere	fiil
+A1	permettere	fiil
+A1	però	zarf · bağlaç
+A1	personale	sıfat
+A1	pertanto	zarf · isim
+A1	piacere	fiil
+A1	piccolo	sıfat · isim
+A1	pieno	sıfat
+A1	pigliare	fiil
+A1	più	zarf · sıfat
+A1	piuttosto	zarf
+A1	po'	zamir
+A1	poco	zarf · sıfat · zamir
+A1	poi	zarf
+A1	poiché	bağlaç
+A1	politico	sıfat
+A1	porre	fiil
+A1	portare	fiil
+A1	positivo	sıfat
+A1	possibile	sıfat
+A1	potere	fiil
+A1	precedente	sıfat
+A1	preciso	sıfat
+A1	prendere	fiil
+A1	preparare	fiil
+A1	presentare	fiil
+A1	presente	sıfat
+A1	presidente	isim, eril / dişil
+A1	presso	edat
+A1	presto	zarf · sıfat
+A1	prevedere	fiil
+A1	previsto	sıfat
+A1	prima	zarf
+A1	prima di	edat
+A1	primo	sıfat
+A1	principale	sıfat
+A1	privato	sıfat
+A1	probabilmente	zarf
+A1	procedere	fiil
+A1	produrre	fiil
+A1	professionale	sıfat
+A1	profondo	sıfat
+A1	promuovere	fiil
+A1	pronto	sıfat
+A1	proporre	fiil
+A1	proprio	zarf · sıfat
+A1	proseguire	fiil
+A1	prossimo	sıfat
+A1	protagonista	isim, eril / dişil
+A1	provare	fiil
+A1	provenire	fiil
+A1	provinciale	sıfat
+A1	provvedere	fiil
+A1	pubblicare	fiil
+A1	pubblico	sıfat
+A1	pure	bağlaç · zarf
+A1	purtroppo	zarf
+A1	qualche	sıfat
+A1	qualcosa	zamir
+A1	qualcuno	zamir
+A1	quale	zamir · sıfat
+A1	qualsiasi	sıfat
+A1	quando	bağlaç · zarf
+A1	quanto	zamir · zarf · belirleyici
+A1	quasi	zarf · bağlaç
+A1	quello	sıfat · zamir
+A1	questo	sıfat · zamir
+A1	qui	zarf
+A1	quindi	zarf · bağlaç
+A1	raccogliere	fiil
+A1	raccontare	fiil
+A1	raggiungere	fiil
+A1	rappresentante	isim, eril / dişil
+A1	rappresentare	fiil
+A1	reale	sıfat
+A1	realizzare	fiil
+A1	recente	sıfat
+A1	regionale	sıfat
+A1	registrare	fiil
+A1	relativo	sıfat
+A1	rendere	fiil
+A1	responsabile	isim, eril / dişil · sıfat
+A1	restare	fiil
+A1	ricco	sıfat
+A1	ricevere	fiil
+A1	richiedere	fiil
+A1	riconoscere	fiil
+A1	ricordare	fiil
+A1	ridurre	fiil
+A1	riferire	fiil
+A1	riguardare	fiil
+A1	rilevare	fiil
+A1	rimanere	fiil
+A1	riportare	fiil
+A1	riprendere	fiil
+A1	risolvere	fiil
+A1	rispetto a	edat
+A1	rispondere	fiil
+A1	risultare	fiil
+A1	ritenere	fiil
+A1	ritrovare	fiil
+A1	riuscire	fiil
+A1	rivolgere	fiil
+A1	sapere	fiil
+A1	scegliere	fiil
+A1	scientifico	sıfat
+A1	scolastico	sıfat
+A1	scoprire	fiil
+A1	scorso	sıfat
+A1	scrivere	fiil
+A1	se	bağlaç · zamir
+A1	sé	zamir
+A1	secondo	edat · sıfat
+A1	segnalare	fiil
+A1	seguente	sıfat
+A1	seguire	fiil
+A1	sei	sayı
+A1	sembrare	fiil
+A1	semplice	sıfat
+A1	sempre	zarf
+A1	sennò	zarf
+A1	sentire	fiil · isim
+A1	senza	edat · bağlaç
+A1	serbo	sıfat
+A1	Serbo	isim
+A1	servire	fiil
+A1	si	zamir
+A1	sì	zarf
+A1	sia	bağlaç
+A1	sicuramente	zarf
+A1	significare	fiil
+A1	significativo	sıfat
+A1	simile	sıfat
+A1	singolo	sıfat
+A1	sociale	sıfat
+A1	solo	zarf · sıfat
+A1	soltanto	zarf
+A1	sopra	zarf · edat
+A1	soprattutto	zarf
+A1	sostenere	fiil
+A1	sostituire	fiil
+A1	sotto	edat · zarf
+A1	sottolineare	fiil
+A1	sottoporre	fiil
+A1	speciale	sıfat
+A1	specifico	sıfat
+A1	sperare	fiil
+A1	spesso	zarf · sıfat
+A1	spiegare	fiil
+A1	stabilire	fiil
+A1	stare	fiil
+A1	stesso	sıfat · zamir
+A1	storico	sıfat
+A1	straordinario	sıfat
+A1	su	edat · zarf
+A1	subito	zarf
+A1	succedere	fiil
+A1	successivo	sıfat
+A1	suo	sıfat · zamir
+A1	superare	fiil
+A1	superiore	sıfat
+A1	sviluppare	fiil
+A1	svolgere	fiil
+A1	tale	sıfat · zamir
+A1	tanto	zarf · zamir · sıfat · bağlaç · isim
+A1	te	zamir
+A1	tecnico	sıfat
+A1	tenere	fiil
+A1	terzo	sıfat
+A1	ti	zamir
+A1	tornare	fiil
+A1	tra	edat
+A1	tramite	edat
+A1	trasformare	fiil
+A1	trasmettere	fiil
+A1	trattare	fiil
+A1	tre	sayı
+A1	troppo	zarf · sıfat · zamir
+A1	trovare	fiil
+A1	tu	zamir
+A1	tuo	zamir · sıfat
+A1	tutto	sıfat · zamir
+A1	ufficiale	sıfat
+A1	ulteriore	sıfat
+A1	ultimo	sıfat
+A1	umano	sıfat
+A1	un, uno, una	belirleyici
+A1	unico	sıfat
+A1	unito	sıfat
+A1	uno	sayı · zamir · isim
+A1	usare	fiil
+A1	uscire	fiil
+A1	utente	isim, eril / dişil
+A1	utile	sıfat
+A1	utilizzare	fiil
+A1	valere	fiil
+A1	valutare	fiil
+A1	vario	sıfat
+A1	vecchio	sıfat
+A1	vedere	fiil
+A1	venire	fiil
+A1	veramente	zarf
+A1	verificare	fiil
+A1	verso	edat
+A1	via	zarf
+A1	vicino	sıfat · zarf
+A1	vincere	fiil
+A1	vivere	fiil
+A1	volere	fiil
+A1	vostro	sıfat
+A2	a causa di	edat
+A2	abbandonare	fiil
+A2	abbastanza	zarf
+A2	abitante	isim, eril / dişil
+A2	accanto	zarf
+A2	accedere	fiil
+A2	accertare	fiil
+A2	acquisire	fiil
+A2	acquistare	fiil
+A2	addirittura	zarf
+A2	aderire	fiil
+A2	affatto	zarf
+A2	affinché	bağlaç
+A2	aggiornare	fiil
+A2	agire	fiil
+A2	agricolo	sıfat
+A2	al di là di	edat
+A2	alcuno	zamir
+A2	alimentare	sıfat · fiil · isim
+A2	all'interno di	edat
+A2	allegare	fiil
+A2	alternativo	sıfat
+A2	altrettanto	zarf · sıfat
+A2	altrimenti	zarf
+A2	alzare	fiil
+A2	analizzare	fiil
+A2	analogo	sıfat
+A2	annuale	sıfat
+A2	annunciare	fiil
+A2	apprezzare	fiil
+A2	approfondire	fiil
+A2	appunto	zarf
+A2	armare	fiil
+A2	armato	sıfat
+A2	artista	isim, eril / dişil
+A2	artistico	sıfat
+A2	assai	zarf
+A2	assegnare	fiil
+A2	assistere	fiil
+A2	associare	fiil
+A2	attaccare	fiil
+A2	attendere	fiil
+A2	attento	sıfat
+A2	attivare	fiil
+A2	attorno a	edat
+A2	attraversare	fiil
+A2	attuare	fiil
+A2	autonomo	sıfat
+A2	autorizzare	fiil
+A2	avanzare	fiil
+A2	avvertire	fiil
+A2	avvicinare	fiil
+A2	aziendale	sıfat
+A2	azionario	sıfat
+A2	basta	
+A2	battere	fiil
+A2	bloccare	fiil
+A2	bravo	sıfat
+A2	brutto	sıfat
+A2	cadere	fiil
+A2	calcolare	fiil
+A2	caldo	sıfat
+A2	cancellare	fiil
+A2	cantare	fiil
+A2	capitale	isim, eril / dişil
+A2	capitare	fiil
+A2	cattivo	sıfat
+A2	cattolico	sıfat
+A2	causare	fiil
+A2	certamente	zarf
+A2	chiaramente	zarf
+A2	chiarire	fiil
+A2	chiunque	zamir
+A2	chiuso	sıfat
+A2	ciascun, ciascuno	sıfat
+A2	ciascuno	zamir
+A2	citare	fiil
+A2	classico	sıfat
+A2	cliente	isim, eril / dişil
+A2	cogliere	fiil
+A2	collaborare	fiil
+A2	collega	isim, eril / dişil
+A2	collettivo	sıfat
+A2	collocare	fiil
+A2	combattere	fiil
+A2	come se	bağlaç
+A2	commentare	fiil
+A2	comparire	fiil
+A2	complesso	sıfat
+A2	completamente	zarf
+A2	completare	fiil
+A2	comprare	fiil
+A2	compreso	sıfat
+A2	comunitario	sıfat
+A2	concedere	fiil
+A2	concentrare	fiil
+A2	concernere	fiil
+A2	concordare	fiil
+A2	concorrere	fiil
+A2	condannare	fiil
+A2	conferire	fiil
+A2	confrontare	fiil
+A2	connesso	sıfat
+A2	conquistare	fiil
+A2	consapevole	sıfat
+A2	consegnare	fiil
+A2	conseguente	sıfat
+A2	conseguire	fiil
+A2	conservare	fiil
+A2	consigliare	fiil
+A2	consistere	fiil
+A2	contare	fiil
+A2	contemporaneo	sıfat
+A2	contrario	sıfat
+A2	convincere	fiil
+A2	coordinare	fiil
+A2	coprire	fiil
+A2	correggere	fiil
+A2	corrispondente	sıfat · isim, eril / dişil
+A2	corrispondere	fiil
+A2	cosiddetto	sıfat
+A2	costante	sıfat
+A2	costare	fiil
+A2	costituzionale	sıfat
+A2	cristiano	sıfat
+A2	critico	sıfat
+A2	croato	sıfat
+A2	curare	fiil
+A2	davanti	zarf · edat
+A2	debole	sıfat
+A2	definitivo	sıfat
+A2	delicato	sıfat
+A2	democratico	sıfat
+A2	dentro	zarf · edat
+A2	denunciare	fiil
+A2	descrivere	fiil
+A2	desiderare	fiil
+A2	determinato	sıfat
+A2	dettare	fiil
+A2	didattico	sıfat
+A2	dietro	zarf · edat
+A2	difendere	fiil
+A2	differente	sıfat
+A2	dipendente	isim, eril / dişil · sıfat
+A2	dipendere	fiil
+A2	dirigere	fiil
+A2	discutere	fiil
+A2	distinguere	fiil
+A2	distribuire	fiil
+A2	distruggere	fiil
+A2	dividere	fiil
+A2	docente	isim, eril / dişil · sıfat
+A2	dolce	sıfat
+A2	domani	zarf
+A2	doppio	sıfat
+A2	dotare	fiil
+A2	durare	fiil
+A2	duro	sıfat
+A2	educativo	sıfat
+A2	effettivamente	zarf
+A2	effettivo	sıfat
+A2	efficace	sıfat
+A2	elaborare	fiil
+A2	eleggere	fiil
+A2	elementare	sıfat
+A2	elettorale	sıfat
+A2	elettrico	sıfat
+A2	elettronico	sıfat
+A2	elevato	sıfat
+A2	eliminare	fiil
+A2	emanare	fiil
+A2	emettere	fiil
+A2	enorme	sıfat
+A2	entrambi	sıfat · zamir
+A2	eppure	zarf · bağlaç
+A2	esaminare	fiil
+A2	esattamente	zarf
+A2	esclusivamente	zarf
+A2	esclusivo	sıfat
+A2	eseguire	fiil
+A2	esercitare	fiil
+A2	esistente	sıfat
+A2	essenziale	sıfat
+A2	esso	zamir
+A2	estendere	fiil
+A2	estero	sıfat
+A2	estremamente	zarf
+A2	estremo	sıfat
+A2	eventualmente	zarf
+A2	evidenziare	fiil
+A2	facilmente	zarf
+A2	familiare	sıfat · isim, eril / dişil
+A2	famoso	sıfat
+A2	favorevole	sıfat
+A2	felice	sıfat
+A2	femminile	sıfat
+A2	fermo	sıfat
+A2	finalmente	zarf
+A2	finanziare	fiil
+A2	finora	zarf
+A2	firmare	fiil
+A2	fiscale	sıfat
+A2	fondare	fiil
+A2	formale	sıfat
+A2	formulare	fiil
+A2	fortemente	zarf
+A2	francese	sıfat
+A2	freddo	sıfat
+A2	frequentare	fiil
+A2	funzionale	sıfat
+A2	funzionare	fiil
+A2	fuori da	edat
+A2	futuro	sıfat
+A2	generare	fiil
+A2	giornalista	isim, eril / dişil
+A2	girare	fiil
+A2	giudicare	fiil
+A2	giudice	isim, eril / dişil
+A2	giudiziario	sıfat
+A2	giuridico	sıfat
+A2	giustificare	fiil
+A2	globale	sıfat
+A2	godere	fiil
+A2	gratuito	sıfat
+A2	grosso	sıfat
+A2	guidare	fiil
+A2	ideale	sıfat
+A2	identificare	fiil
+A2	idoneo	sıfat
+A2	il babbo	isim, eril
+A2	il bagnino	isim, eril
+A2	il bandito	isim, eril
+A2	il bando	isim, eril
+A2	il beneficio	isim, eril
+A2	il braccio	isim, eril
+A2	il calcio	isim, eril
+A2	il cambiamento	isim, eril
+A2	il cambio	isim, eril
+A2	il campione	isim, eril
+A2	il canale	isim, eril
+A2	il candidato	isim, eril
+A2	il canto	isim, eril
+A2	il capitolo	isim, eril
+A2	il casco	isim, eril
+A2	il centinaio	isim, eril
+A2	il ciclo	isim, eril
+A2	il cielo	isim, eril
+A2	il cinema	isim, eril
+A2	il clima	isim, eril
+A2	il collegamento	isim, eril
+A2	il colpo	isim, eril
+A2	il comando	isim, eril
+A2	il commercio	isim, eril
+A2	il compagno	isim, eril
+A2	il complesso	isim, eril
+A2	il computer	isim, eril
+A2	il concerto	isim, eril
+A2	il concetto	isim, eril
+A2	il concorso	isim, eril
+A2	il confine	isim, eril
+A2	il conflitto	isim, eril
+A2	il consenso	isim, eril
+A2	il consumatore	isim, eril
+A2	il consumo	isim, eril
+A2	il contrario	isim, eril
+A2	il contrasto	isim, eril
+A2	il convegno	isim, eril
+A2	il coordinamento	isim, eril
+A2	il coraggio	isim, eril
+A2	il credito	isim, eril
+A2	il decennio	isim, eril
+A2	il deputato	isim, eril
+A2	il desiderio	isim, eril
+A2	il dettaglio	isim, eril
+A2	il dialogo	isim, eril
+A2	il dibattito	isim, eril
+A2	il Dio	isim, eril
+A2	il dipartimento	isim, eril
+A2	il disco	isim, eril
+A2	il discorso	isim, eril
+A2	il dividendo	isim, eril
+A2	il dolore	isim, eril
+A2	il dottore	isim, eril
+A2	il fattore	isim, eril
+A2	il fax	isim, eril
+A2	il filo	isim, eril
+A2	il finanziamento	isim, eril
+A2	il fiume	isim, eril
+A2	il forum	isim, eril
+A2	il fratello	isim, eril
+A2	il frutto	isim, eril
+A2	il funzionamento	isim, eril
+A2	il fuoco	isim, eril
+A2	il genitore	isim, eril
+A2	il giornale	isim, eril
+A2	il giovedì	isim, eril
+A2	il gusto	isim, eril
+A2	il laboratorio	isim, eril
+A2	il lettore	isim, eril
+A2	il linguaggio	isim, eril
+A2	il link	isim, eril
+A2	il listino	isim, eril
+A2	il lunedì	isim, eril
+A2	il maestro	isim, eril
+A2	il maiale	isim, eril
+A2	il male	isim, eril
+A2	il martedì	isim, eril
+A2	il massimo	isim, eril
+A2	il meccanismo	isim, eril
+A2	il medico	isim, eril
+A2	il mercoledì	isim, eril
+A2	il metro	isim, eril
+A2	il migliaio	isim, eril
+A2	il miglioramento	isim, eril
+A2	il ministero	isim, eril
+A2	il modulo	isim, eril
+A2	il monte	isim, eril
+A2	il motore	isim, eril
+A2	il muro	isim, eril
+A2	il museo	isim, eril
+A2	il negozio	isim, eril
+A2	il nord	isim, eril
+A2	il nucleo	isim, eril
+A2	il pagamento	isim, eril
+A2	il paio	isim, eril
+A2	il palazzo	isim, eril
+A2	il parametro	isim, eril
+A2	il parco	isim, eril
+A2	il parlamento	isim, eril
+A2	il patrimonio	isim, eril
+A2	il patto	isim, eril
+A2	il pentito	isim, eril
+A2	il pericolo	isim, eril
+A2	il peso	isim, eril
+A2	il pezzo	isim, eril
+A2	il piacere	isim, eril
+A2	il piede	isim, eril
+A2	il pignoramento	isim, eril
+A2	il poco	isim, eril
+A2	il pollo	isim, eril
+A2	il pomeriggio	isim, eril
+A2	il porto	isim, eril
+A2	il possesso	isim, eril
+A2	il premio	isim, eril
+A2	il procedimento	isim, eril
+A2	il produttore	isim, eril
+A2	il profilo	isim, eril
+A2	il profugo	isim, eril
+A2	il protocollo	isim, eril
+A2	il quartiere	isim, eril
+A2	il racconto	isim, eril
+A2	il raggruppamento	isim, eril
+A2	il reato	isim, eril
+A2	il recupero	isim, eril
+A2	il reddito	isim, eril
+A2	il regime	isim, eril
+A2	il relatore	isim, eril
+A2	il requisito	isim, eril
+A2	il rialzo	isim, eril
+A2	il ribasso	isim, eril
+A2	il ricavo	isim, eril
+A2	il ricercatore	isim, eril
+A2	il riconoscimento	isim, eril
+A2	il ricordo	isim, eril
+A2	il ricorso	isim, eril
+A2	il rifiuto	isim, eril
+A2	il rilievo	isim, eril
+A2	il ritardo	isim, eril
+A2	il ritmo	isim, eril
+A2	il ritorno	isim, eril
+A2	il Ruanda	isim, eril
+A2	il sabato	isim, eril
+A2	il sangue	isim, eril
+A2	il secondo	isim, eril
+A2	il segnale	isim, eril
+A2	il segretario	isim, eril
+A2	il senato	isim, eril
+A2	il sentimento	isim, eril
+A2	il sigaro	isim, eril
+A2	il significato	isim, eril
+A2	il signore	isim, eril
+A2	il silenzio	isim, eril
+A2	il simbolo	isim, eril
+A2	il sindacato	isim, eril
+A2	il sindaco	isim, eril
+A2	il socio	isim, eril
+A2	il software	isim, eril
+A2	il sogno	isim, eril
+A2	il soldo	isim, eril
+A2	il solito	isim, eril
+A2	il sud	isim, eril
+A2	il suono	isim, eril
+A2	il supporto	isim, eril
+A2	il tasso	isim, eril
+A2	il tavolo	isim, eril
+A2	il teatro	isim, eril
+A2	il tecnico	isim, eril
+A2	il telefono	isim, eril
+A2	il tentativo	isim, eril
+A2	il terreno	isim, eril
+A2	il terzo	isim, eril
+A2	il totale	isim, eril
+A2	il traffico	isim, eril
+A2	il trasferimento	isim, eril
+A2	il tratto	isim, eril
+A2	il tribunale	isim, eril
+A2	il turismo	isim, eril
+A2	il vantaggio	isim, eril
+A2	il venerdì	isim, eril
+A2	il vertice	isim, eril
+A2	il video	isim, eril
+A2	il vigore	isim, eril
+A2	il vino	isim, eril
+A2	il volto	isim, eril
+A2	il volume	isim, eril
+A2	il web	isim, eril
+A2	illustrare	fiil
+A2	immaginare	fiil
+A2	immediatamente	zarf
+A2	immediato	sıfat
+A2	imparare	fiil
+A2	impedire	fiil
+A2	impiegare	fiil
+A2	importare	fiil
+A2	impossibile	sıfat
+A2	in base a	edat
+A2	in grado di	edat
+A2	incidere	fiil
+A2	includere	fiil
+A2	indietro	zarf
+A2	indipendente	sıfat
+A2	indispensabile	sıfat
+A2	individuale	sıfat
+A2	indurre	fiil
+A2	industriale	sıfat
+A2	informare	fiil
+A2	informatico	sıfat
+A2	informativo	sıfat
+A2	inglese	sıfat · isim, eril / dişil
+A2	iniziale	sıfat
+A2	innovativo	sıfat
+A2	insegnante	isim, eril / dişil
+A2	insegnare	fiil
+A2	insieme a	edat
+A2	intanto	zarf
+A2	integrare	fiil
+A2	integrato	sıfat
+A2	intenso	sıfat
+A2	interpretare	fiil
+A2	intorno	edat · zarf
+A2	intorno a	edat
+A2	inutile	sıfat
+A2	investire	fiil
+A2	ispirare	fiil
+A2	istituire	fiil
+A2	istituzionale	sıfat
+A2	km	
+A2	la banca	isim, dişil
+A2	la barzelletta	isim, dişil
+A2	la battaglia	isim, dişil
+A2	la bellezza	isim, dişil
+A2	la biblioteca	isim, dişil
+A2	la bocca	isim, dişil
+A2	la Bologna	isim, dişil
+A2	la borsa	isim, dişil
+A2	la Bruxelles	isim, dişil
+A2	la canzone	isim, dişil
+A2	la carica	isim, dişil
+A2	la carne	isim, dişil
+A2	la carriera	isim, dişil
+A2	la cassa	isim, dişil
+A2	la certezza	isim, dişil
+A2	la chiave	isim, dişil
+A2	la chiusura	isim, dişil
+A2	la cifra	isim, dişil
+A2	la circostanza	isim, dişil
+A2	la colpa	isim, dişil
+A2	la compagnia	isim, dişil
+A2	la composizione	isim, dişil
+A2	la concessione	isim, dişil
+A2	la consapevolezza	isim, dişil
+A2	la convenzione	isim, dişil
+A2	la cooperazione	isim, dişil
+A2	la copertura	isim, dişil
+A2	la copia	isim, dişil
+A2	la coppia	isim, dişil
+A2	la corsa	isim, dişil
+A2	la corte	isim, dişil
+A2	la coscienza	isim, dişil
+A2	la creazione	isim, dişil
+A2	la critica	isim, dişil
+A2	la Croazia	isim, dişil
+A2	la decina	isim, dişil
+A2	la delibera	isim, dişil
+A2	la democrazia	isim, dişil
+A2	la descrizione	isim, dişil
+A2	la destra	isim, dişil
+A2	la determinazione	isim, dişil
+A2	la diffusione	isim, dişil
+A2	la direttiva	isim, dişil
+A2	la disponibilità	isim, dişil
+A2	la distanza	isim, dişil
+A2	la distribuzione	isim, dişil
+A2	la documentazione	isim, dişil
+A2	la faccia	isim, dişil
+A2	la facoltà	isim, dişil
+A2	la fascia	isim, dişil
+A2	la fata	isim, dişil
+A2	la fede	isim, dişil
+A2	la festa	isim, dişil
+A2	la fiducia	isim, dişil
+A2	la figlia	isim, dişil
+A2	la fila	isim, dişil
+A2	la filosofia	isim, dişil
+A2	la finanza	isim, dişil
+A2	la finestra	isim, dişil
+A2	la Firenze	isim, dişil
+A2	la firma	isim, dişil
+A2	la flessione	isim, dişil
+A2	la fondazione	isim, dişil
+A2	la fortuna	isim, dişil
+A2	la foto	isim, dişil
+A2	la fragola	isim, dişil
+A2	la Francia	isim, dişil
+A2	la frase	isim, dişil
+A2	la frequenza	isim, dişil
+A2	la gara	isim, dişil
+A2	la garanzia	isim, dişil
+A2	la generazione	isim, dişil
+A2	la Genova	isim, dişil
+A2	la Germania	isim, dişil
+A2	la giunta	isim, dişil
+A2	la Gran Bretagna	isim, dişil
+A2	la guardia	isim, dişil
+A2	la laurea	isim, dişil
+A2	la legislazione	isim, dişil
+A2	la letteratura	isim, dişil
+A2	la lezione	isim, dişil
+A2	la lista	isim, dişil
+A2	la località	isim, dişil
+A2	la logica	isim, dişil
+A2	la lotta	isim, dişil
+A2	la macchina	isim, dişil
+A2	la madre	isim, dişil
+A2	la malattia	isim, dişil
+A2	la mancanza	isim, dişil
+A2	la maratona	isim, dişil
+A2	la massa	isim, dişil
+A2	la mattina	isim, dişil
+A2	la media	isim, dişil
+A2	la medicina	isim, dişil
+A2	la memoria	isim, dişil
+A2	la mente	isim, dişil
+A2	la messa	isim, dişil
+A2	la missione	isim, dişil
+A2	la modificazione	isim, dişil
+A2	la moglie	isim, dişil
+A2	la montagna	isim, dişil
+A2	la mostra	isim, dişil
+A2	la motivazione	isim, dişil
+A2	la nascita	isim, dişil
+A2	la nazione	isim, dişil
+A2	la nomina	isim, dişil
+A2	la novità	isim, dişil
+A2	la partenza	isim, dişil
+A2	la partita	isim, dişil
+A2	la passione	isim, dişil
+A2	la paura	isim, dişil
+A2	la Pechino	isim, dişil
+A2	la pelle	isim, dişil
+A2	la pena	isim, dişil
+A2	la percentuale	isim, dişil
+A2	la perdita	isim, dişil
+A2	la personalità	isim, dişil
+A2	la piastrella	isim, dişil
+A2	la piazza	isim, dişil
+A2	la poesia	isim, dişil
+A2	la polizia	isim, dişil
+A2	la posta	isim, dişil
+A2	la potenza	isim, dişil
+A2	la preoccupazione	isim, dişil
+A2	la preparazione	isim, dişil
+A2	la presa	isim, dişil
+A2	la presidenza	isim, dişil
+A2	la pressione	isim, dişil
+A2	la prestazione	isim, dişil
+A2	la prevenzione	isim, dişil
+A2	la previsione	isim, dişil
+A2	la professione	isim, dişil
+A2	la progettazione	isim, dişil
+A2	la programmazione	isim, dişil
+A2	la promozione	isim, dişil
+A2	la proprietà	isim, dişil
+A2	la prospettiva	isim, dişil
+A2	la protezione	isim, dişil
+A2	la pubblicità	isim, dişil
+A2	la quantità	isim, dişil
+A2	la quotazione	isim, dişil
+A2	la raccolta	isim, dişil
+A2	la ragazza	isim, dişil
+A2	la rappresentanza	isim, dişil
+A2	la reazione	isim, dişil
+A2	la redazione	isim, dişil
+A2	la religione	isim, dişil
+A2	la riduzione	isim, dişil
+A2	la riflessione	isim, dişil
+A2	la ripresa	isim, dişil
+A2	la riserva	isim, dişil
+A2	la risoluzione	isim, dişil
+A2	la riunione	isim, dişil
+A2	la rivista	isim, dişil
+A2	la sala	isim, dişil
+A2	la sanità	isim, dişil
+A2	la sanzione	isim, dişil
+A2	la scadenza	isim, dişil
+A2	la scala	isim, dişil
+A2	la scena	isim, dişil
+A2	la scheda	isim, dişil
+A2	la scoperta	isim, dişil
+A2	la seduta	isim, dişil
+A2	la selezione	isim, dişil
+A2	la sensazione	isim, dişil
+A2	la sentenza	isim, dişil
+A2	la serata	isim, dişil
+A2	la sfida	isim, dişil
+A2	la sintesi	isim, dişil
+A2	la solidarietà	isim, dişil
+A2	la somma	isim, dişil
+A2	la sostanza	isim, dişil
+A2	la spalla	isim, dişil
+A2	la specie	isim, dişil
+A2	la speranza	isim, dişil
+A2	la squadra	isim, dişil
+A2	la stagione	isim, dişil
+A2	la stanza	isim, dişil
+A2	la stazione	isim, dişil
+A2	la stella	isim, dişil
+A2	la strategia	isim, dişil
+A2	la superficie	isim, dişil
+A2	la svalutazione	isim, dişil
+A2	la tabella	isim, dişil
+A2	la tavola	isim, dişil
+A2	la tecnica	isim, dişil
+A2	la televisione	isim, dişil
+A2	la tendenza	isim, dişil
+A2	la tensione	isim, dişil
+A2	la teoria	isim, dişil
+A2	la tesi	isim, dişil
+A2	la testimonianza	isim, dişil
+A2	la Torino	isim, dişil
+A2	la traccia	isim, dişil
+A2	la trasformazione	isim, dişil
+A2	la trasmissione	isim, dişil
+A2	la vacanza	isim, dişil
+A2	la variazione	isim, dişil
+A2	la velocità	isim, dişil
+A2	la vendita	isim, dişil
+A2	la Venezia	isim, dişil
+A2	la verifica	isim, dişil
+A2	la versione	isim, dişil
+A2	la vicenda	isim, dişil
+A2	la violazione	isim, dişil
+A2	la violenza	isim, dişil
+A2	la visione	isim, dişil
+A2	la visita	isim, dişil
+A2	la vittima	isim, dişil
+A2	la vittoria	isim, dişil
+A2	la voglia	isim, dişil
+A2	la volontà	isim, dişil
+A2	la Zagabria	isim, dişil
+A2	lanciare	fiil
+A2	largo	sıfat
+A2	lavorativo	sıfat
+A2	leader	isim, eril / dişil · sıfat
+A2	legale	sıfat
+A2	legato	sıfat
+A2	leggero	sıfat
+A2	liberare	fiil
+A2	lo scambio	isim, eril
+A2	lo schema	isim, eril
+A2	lo scontro	isim, eril
+A2	lo sforzo	isim, eril
+A2	lo sguardo	isim, eril
+A2	lo spettacolo	isim, eril
+A2	lo spirito	isim, eril
+A2	lo sport	isim, eril
+A2	lo statuto	isim, eril
+A2	lo stile	isim, eril
+A2	lo svolgimento	isim, eril
+A2	lo Zaire	isim, eril
+A2	l’accertamento	isim, eril
+A2	l’accusa	isim, dişil
+A2	l’acquisizione	isim, dişil
+A2	l’acquisto	isim, eril
+A2	l’adozione	isim, dişil
+A2	l’affare	isim, eril
+A2	l’affermazione	isim, dişil
+A2	l’agente	isim, eril
+A2	l’agenzia	isim, dişil
+A2	l’aggiornamento	isim, eril
+A2	l’agricoltura	isim, dişil
+A2	l’allegato	isim, eril
+A2	l’alternativa	isim, dişil
+A2	l’America	isim, dişil
+A2	l’amministratore	isim, eril
+A2	l’anima	isim, dişil
+A2	l’animale	isim, eril
+A2	l’apertura	isim, dişil
+A2	l’appello	isim, eril
+A2	l’approccio	isim, eril
+A2	l’approfondimento	isim, eril
+A2	l’approvazione	isim, dişil
+A2	l’appuntamento	isim, eril
+A2	l’archivio	isim, eril
+A2	l’arco	isim, eril
+A2	l’aria	isim, dişil
+A2	l’arma	isim, dişil
+A2	l’arrivo	isim, eril
+A2	l’assemblea	isim, dişil
+A2	l’assenza	isim, dişil
+A2	l’assessore	isim, eril
+A2	l’assunzione	isim, dişil
+A2	l’atmosfera	isim, dişil
+A2	l’attacco	isim, eril
+A2	l’atteggiamento	isim, eril
+A2	l’attore	isim, eril
+A2	l’aula	isim, dişil
+A2	l’aumento	isim, eril
+A2	l’auto	isim, dişil
+A2	l’autonomia	isim, dişil
+A2	l’autorizzazione	isim, dişil
+A2	l’avvio	isim, eril
+A2	l’avviso	isim, eril
+A2	l’avvocato	isim, eril
+A2	l’eccezione	isim, dişil
+A2	l’edificio	isim, eril
+A2	l’editore	isim, eril
+A2	l’edizione	isim, dişil
+A2	l’educazione	isim, dişil
+A2	l’efficacia	isim, dişil
+A2	l’elaborazione	isim, dişil
+A2	l’elenco	isim, eril
+A2	l’elezione	isim, dişil
+A2	l’emergenza	isim, dişil
+A2	l’emozione	isim, dişil
+A2	l’energia	isim, dişil
+A2	l’episodio	isim, eril
+A2	l’epoca	isim, dişil
+A2	l’equilibrio	isim, eril
+A2	l’errore	isim, eril
+A2	l’esclusione	isim, dişil
+A2	l’esecuzione	isim, dişil
+A2	l’esercito	isim, eril
+A2	l’esistenza	isim, dişil
+A2	l’esito	isim, eril
+A2	l’esperto	isim, eril
+A2	l’esposizione	isim, dişil
+A2	l’espressione	isim, dişil
+A2	l’essere	isim, eril
+A2	l’estate	isim, dişil
+A2	l’evoluzione	isim, dişil
+A2	l’identità	isim, dişil
+A2	l’impatto	isim, eril
+A2	l’impiego	isim, eril
+A2	l’importo	isim, eril
+A2	l’imposta	isim, dişil
+A2	l’incarico	isim, eril
+A2	l’incidente	isim, eril
+A2	l’indagine	isim, dişil
+A2	l’indice	isim, eril
+A2	l’individuazione	isim, dişil
+A2	l’individuo	isim, eril
+A2	l’industria	isim, dişil
+A2	l’industriale	isim, eril
+A2	l’infrastruttura	isim, dişil
+A2	l’ingresso	isim, eril
+A2	l’innovazione	isim, dişil
+A2	l’insegnamento	isim, eril
+A2	l’inserimento	isim, eril
+A2	l’insieme	isim, eril
+A2	l’intenzione	isim, dişil
+A2	l’interessato	isim, eril
+A2	l’Internet	isim, dişil
+A2	l’interpretazione	isim, dişil
+A2	l’interrogatorio	isim, eril
+A2	l’intervista	isim, dişil
+A2	l’intesa	isim, dişil
+A2	l’introduzione	isim, dişil
+A2	l’investimento	isim, eril
+A2	l’investitore	isim, eril
+A2	l’invito	isim, eril
+A2	l’iscrizione	isim, dişil
+A2	l’isola	isim, dişil
+A2	l’istanza	isim, dişil
+A2	l’italiano	isim, eril
+A2	l’occupazione	isim, dişil
+A2	l’oggi	isim, eril
+A2	l’ombra	isim, dişil
+A2	l’onda	isim, dişil
+A2	l’opposizione	isim, dişil
+A2	l’orario	isim, eril
+A2	l’ordinamento	isim, eril
+A2	l’organismo	isim, eril
+A2	l’orientamento	isim, eril
+A2	l’oro	isim, eril
+A2	l’ospedale	isim, eril
+A2	l’osservazione	isim, dişil
+A2	l’umanità	isim, dişil
+A2	l’uscita	isim, dişil
+A2	mandare	fiil
+A2	mangiare	fiil
+A2	manifestare	fiil
+A2	materiale	sıfat
+A2	medico	sıfat
+A2	meritare	fiil
+A2	mezzo	sıfat
+A2	migliorare	fiil
+A2	miliardo	isim
+A2	mille	sayı · isim
+A2	mirare	fiil
+A2	morale	sıfat · isim, eril / dişil
+A2	musicale	sıfat
+A2	Napoli	isim, eril / dişil
+A2	nascondere	fiil
+A2	naturalmente	zarf
+A2	neanche	zarf
+A2	negare	fiil
+A2	negativo	sıfat
+A2	nel frattempo	zarf
+A2	nemmeno	zarf
+A2	neppure	zarf · bağlaç
+A2	nominare	fiil
+A2	normativo	sıfat
+A2	notevole	sıfat
+A2	obbligatorio	sıfat
+A2	occidentale	sıfat
+A2	oddio	
+A2	ognuno	zamir
+A2	opportuno	sıfat
+A2	ordinare	fiil
+A2	ordinario	sıfat
+A2	organizzativo	sıfat
+A2	originale	sıfat
+A2	ospitare	fiil
+A2	ossia	bağlaç
+A2	otto	sayı
+A2	parlamentare	sıfat · isim, eril / dişil
+A2	parziale	sıfat
+A2	penale	sıfat
+A2	per quanto riguarda	edat
+A2	percepire	fiil
+A2	perciò	bağlaç
+A2	perfetto	sıfat
+A2	pericoloso	sıfat
+A2	permanente	sıfat
+A2	perseguire	fiil
+A2	persino	zarf
+A2	personalmente	zarf
+A2	pervenire	fiil
+A2	pesante	sıfat
+A2	piccino	sıfat
+A2	popolare	sıfat · fiil
+A2	possedere	fiil
+A2	potente	sıfat
+A2	povero	sıfat
+A2	praticamente	zarf
+A2	pratico	sıfat
+A2	precisare	fiil
+A2	predetto	sıfat
+A2	predisporre	fiil
+A2	preferire	fiil
+A2	preoccupare	fiil
+A2	prestare	fiil
+A2	preventivo	sıfat
+A2	prezioso	sıfat
+A2	primario	sıfat
+A2	privare	fiil
+A2	problematico	sıfat
+A2	produttivo	sıfat
+A2	professionista	isim, eril / dişil
+A2	promettere	fiil
+A2	pronunciare	fiil
+A2	proteggere	fiil
+A2	provocare	fiil
+A2	puntare	fiil
+A2	puro	sıfat
+A2	qualora	bağlaç
+A2	qualunque	sıfat
+A2	quarto	sıfat
+A2	quotidiano	sıfat
+A2	rafforzare	fiil
+A2	rapido	sıfat
+A2	recentemente	zarf
+A2	recuperare	fiil
+A2	regista	isim, eril / dişil
+A2	regolare	fiil · sıfat
+A2	relativamente	zarf
+A2	religioso	sıfat
+A2	richiamare	fiil
+A2	ricorrere	fiil
+A2	ridere	fiil
+A2	rientrare	fiil
+A2	rifiutare	fiil
+A2	riflettere	fiil
+A2	rilasciare	fiil
+A2	rilevante	sıfat
+A2	rimettere	fiil
+A2	ringraziare	fiil
+A2	rinnovare	fiil
+A2	rinunciare	fiil
+A2	ripetere	fiil
+A2	risalire	fiil
+A2	rischiare	fiil
+A2	riservare	fiil
+A2	rispettare	fiil
+A2	rispettivamente	zarf
+A2	rispettivo	sıfat
+A2	ritirare	fiil
+A2	ritornare	fiil
+A2	riunire	fiil
+A2	rivelare	fiil
+A2	romano	sıfat
+A2	rosso	sıfat
+A2	salire	fiil
+A2	saltare	fiil
+A2	salvare	fiil
+A2	sanitario	sıfat
+A2	santo	sıfat
+A2	sbagliare	fiil
+A2	scaricare	fiil
+A2	scarso	sıfat
+A2	scendere	fiil
+A2	scusare	fiil
+A2	secondario	sıfat
+A2	sedere	fiil
+A2	segnare	fiil
+A2	semplicemente	zarf
+A2	separatamente	zarf
+A2	serio	sıfat · isim
+A2	sette	sayı
+A2	sfruttare	fiil
+A2	sicuro	sıfat · zarf
+A2	sindacale	sıfat
+A2	soddisfare	fiil
+A2	soffrire	fiil
+A2	sollevare	fiil
+A2	sorgere	fiil
+A2	sospendere	fiil
+A2	sottoscrivere	fiil
+A2	specializzare	fiil
+A2	specializzato	sıfat
+A2	spendere	fiil
+A2	spettare	fiil
+A2	spingere	fiil
+A2	sportivo	sıfat
+A2	spostare	fiil
+A2	statale	sıfat · isim, eril / dişil
+A2	stipulare	fiil
+A2	straniero	sıfat
+A2	strano	sıfat
+A2	strategico	sıfat
+A2	stretto	sıfat
+A2	studiare	fiil
+A2	subire	fiil
+A2	successivamente	zarf
+A2	suddetto	sıfat
+A2	sufficiente	sıfat
+A2	suggerire	fiil
+A2	suonare	fiil
+A2	svedese	sıfat
+A2	tagliare	fiil
+A2	tecnologico	sıfat
+A2	tedesco	sıfat
+A2	tel.	
+A2	televisivo	sıfat
+A2	temere	fiil
+A2	tendere	fiil
+A2	tentare	fiil
+A2	terminare	fiil
+A2	territoriale	sıfat
+A2	tipico	sıfat
+A2	tirare	fiil
+A2	titolare	isim, eril / dişil
+A2	toccare	fiil
+A2	togliere	fiil
+A2	totale	sıfat
+A2	tradizionale	sıfat
+A2	tradurre	fiil
+A2	tranquillo	sıfat
+A2	trarre	fiil
+A2	trascorrere	fiil
+A2	trasferire	fiil
+A2	trenta	sayı
+A2	turistico	sıfat
+A2	tuttavia	bağlaç
+A2	uccidere	fiil
+A2	uguale	sıfat
+A2	unire	fiil
+A2	universitario	sıfat
+A2	urbano	sıfat
+A2	urgente	sıfat
+A2	Usa	isim
+A2	vabbè	
+A2	valido	sıfat
+A2	vasto	sıfat
+A2	veloce	sıfat
+A2	vendere	fiil
+A2	verde	sıfat
+A2	versare	fiil
+A2	vicino a	edat
+A2	vietare	fiil
+A2	vigente	sıfat
+A2	visitare	fiil
+A2	vivo	sıfat
+A2	voi	zamir · isim
+A2	volgere	fiil
+A2	votare	fiil
+B1	a caso	zarf
+B1	a disposizione	zarf
+B1	abbassare	fiil
+B1	abitare	fiil
+B1	abituare	fiil
+B1	accademico	sıfat
+B1	accendere	fiil
+B1	accennare	fiil
+B1	accessibile	sıfat
+B1	accusare	fiil
+B1	adattare	fiil
+B1	adatto	sıfat
+B1	adeguare	fiil
+B1	adulto	sıfat
+B1	aereo	sıfat
+B1	affiancare	fiil
+B1	agevolare	fiil
+B1	aggiuntivo	sıfat
+B1	al di sotto di	edat
+B1	al posto di	edat
+B1	allargare	fiil
+B1	allegato	sıfat
+B1	allontanare	fiil
+B1	amico	sıfat
+B1	ampliare	fiil
+B1	animare	fiil
+B1	annullare	fiil
+B1	annuo	sıfat
+B1	anticipare	fiil
+B1	anziano	sıfat
+B1	anziché	bağlaç
+B1	applaudire	fiil
+B1	applicabile	sıfat
+B1	appoggiare	fiil
+B1	apportare	fiil
+B1	apprendere	fiil
+B1	arabo	sıfat
+B1	arrestare	fiil
+B1	arricchire	fiil
+B1	articolare	fiil
+B1	articolato	sıfat
+B1	assieme	zarf
+B1	assurdo	sıfat
+B1	attestare	fiil
+B1	attorno	zarf · edat
+B1	augurare	fiil
+B1	autentico	sıfat
+B1	autista	isim, eril / dişil
+B1	automaticamente	zarf
+B1	automatico	sıfat
+B1	azzurro	sıfat
+B1	bancario	sıfat
+B1	benissimo	zarf
+B1	bensì	bağlaç
+B1	bere	fiil
+B1	biologico	sıfat
+B1	blu	sıfat
+B1	britannico	sıfat
+B1	buttare	fiil
+B1	caccia	isim, eril / dişil
+B1	calare	fiil
+B1	camminare	fiil
+B1	candidare	fiil
+B1	cardiaco	sıfat
+B1	cd	
+B1	cedere	fiil
+B1	celebrare	fiil
+B1	celebre	sıfat
+B1	cessare	fiil
+B1	chimico	sıfat
+B1	chissà	zarf
+B1	cinematografico	sıfat
+B1	cinese	sıfat
+B1	cinquanta	sayı
+B1	circondare	fiil
+B1	cittadino	sıfat
+B1	civico	sıfat
+B1	cliccare	fiil
+B1	clinico	sıfat
+B1	coerente	sıfat
+B1	coincidere	fiil
+B1	colui	zamir
+B1	commettere	fiil
+B1	commuovere	fiil
+B1	compatibile	sıfat
+B1	compilare	fiil
+B1	complessivamente	zarf
+B1	comunista	sıfat
+B1	concepire	fiil
+B1	condizionare	fiil
+B1	configurare	fiil
+B1	confondere	fiil
+B1	conforme	sıfat
+B1	connettere	fiil
+B1	consigliere	isim, eril / dişil
+B1	consistente	sıfat
+B1	consolidare	fiil
+B1	constatare	fiil
+B1	consultare	fiil
+B1	consumare	fiil
+B1	contabile	sıfat
+B1	contattare	fiil
+B1	contemporaneamente	zarf
+B1	contento	sıfat
+B1	contestare	fiil
+B1	continuamente	zarf
+B1	contrastare	fiil
+B1	contrattuale	sıfat
+B1	convenire	fiil
+B1	convertire	fiil
+B1	convocare	fiil
+B1	correlare	fiil
+B1	corrente	sıfat
+B1	corretto	sıfat
+B1	corto	sıfat
+B1	cosa	zamir
+B1	costituente	sıfat
+B1	creativo	sıfat
+B1	crescente	sıfat
+B1	decisamente	zarf
+B1	decisivo	sıfat
+B1	definitivamente	zarf
+B1	delegare	fiil
+B1	delineare	fiil
+B1	denominare	fiil
+B1	depositare	fiil
+B1	designare	fiil
+B1	dettagliato	sıfat
+B1	difficilmente	zarf
+B1	diffuso	sıfat
+B1	digitale	sıfat
+B1	diminuire	fiil
+B1	dimostrante	isim, eril / dişil
+B1	dinamico	sıfat
+B1	direttivo	sıfat
+B1	disabile	sıfat
+B1	disciplinare	fiil · sıfat
+B1	disegnare	fiil
+B1	dispiacere	fiil
+B1	distinto	sıfat
+B1	diversamente	zarf
+B1	divertente	sıfat
+B1	divertire	fiil
+B1	dodici	sayı
+B1	domandare	fiil
+B1	domattina	zarf
+B1	domestico	sıfat
+B1	dominare	fiil
+B1	donare	fiil
+B1	dopo che	bağlaç
+B1	dormire	fiil
+B1	dovuto	sıfat
+B1	drammatico	sıfat
+B1	eccessivo	sıfat
+B1	eccezionale	sıfat
+B1	edilizio	sıfat
+B1	efficiente	sıfat
+B1	elencare	fiil
+B1	elevare	fiil
+B1	energetico	sıfat
+B1	ennesimo	sıfat
+B1	EQUIVOCO	isim
+B1	es.	
+B1	esatto	sıfat
+B1	esecutivo	sıfat
+B1	esplicito	sıfat
+B1	espressamente	zarf
+B1	espresso	sıfat
+B1	estivo	sıfat
+B1	etico	sıfat
+B1	evidentemente	zarf
+B1	facilitare	fiil
+B1	FALSO	sıfat · isim
+B1	fantastico	sıfat
+B1	fedele	sıfat · isim, eril / dişil
+B1	figurare	fiil
+B1	finché	bağlaç
+B1	fotografico	sıfat
+B1	frequente	sıfat
+B1	fresco	sıfat
+B1	fuggire	fiil
+B1	generalmente	zarf
+B1	generico	sıfat
+B1	geografico	sıfat
+B1	gettare	fiil
+B1	giallo	sıfat
+B1	giovanile	sıfat
+B1	giù	zarf
+B1	giurista	isim, eril / dişil
+B1	governare	fiil
+B1	governativo	sıfat
+B1	grafico	sıfat
+B1	gridare	fiil
+B1	guadagnare	fiil
+B1	identico	sıfat
+B1	ignorare	fiil
+B1	il bagno	isim, eril
+B1	il bar	isim, eril
+B1	il barile	isim, eril
+B1	il benessere	isim, eril
+B1	il biglietto	isim, eril
+B1	il blocco	isim, eril
+B1	il bordo	isim, eril
+B1	il bosco	isim, eril
+B1	il brano	isim, eril
+B1	il calcolo	isim, eril
+B1	il calendario	isim, eril
+B1	il camion	isim, eril
+B1	il cammino	isim, eril
+B1	il campionato	isim, eril
+B1	il cane	isim, eril
+B1	il cantiere	isim, eril
+B1	il capello	isim, eril
+B1	il carabiniere	isim, eril
+B1	il carcere	isim, eril
+B1	il cavaliere	isim, eril
+B1	il cavallo	isim, eril
+B1	il certificato	isim, eril
+B1	il cervello	isim, eril
+B1	il chiarimento	isim, eril
+B1	il chilometro	isim, eril
+B1	il cibo	isim, eril
+B1	il Cile	isim, eril
+B1	il circolo	isim, eril
+B1	il circuito	isim, eril
+B1	il civile	isim, eril
+B1	il coinvolgimento	isim, eril
+B1	il collaboratore	isim, eril
+B1	il collegio	isim, eril
+B1	il colloquio	isim, eril
+B1	il colosso	isim, eril
+B1	il commissario	isim, eril
+B1	il compenso	isim, eril
+B1	il comunicato	isim, eril
+B1	il congresso	isim, eril
+B1	il consorzio	isim, eril
+B1	il coordinatore	isim, eril
+B1	il costume	isim, eril
+B1	il debito	isim, eril
+B1	il debutto	isim, eril
+B1	il denaro	isim, eril
+B1	il deposito	isim, eril
+B1	il destinatario	isim, eril
+B1	il destino	isim, eril
+B1	il difetto	isim, eril
+B1	il diploma	isim, eril
+B1	il diplomatico	isim, eril
+B1	il disagio	isim, eril
+B1	il dispositivo	isim, eril
+B1	il dito	isim, eril
+B1	il divieto	isim, eril
+B1	il dollaro	isim, eril
+B1	il dominio	isim, eril
+B1	il dono	isim, eril
+B1	il duomo	isim, eril
+B1	il falegname	isim, eril
+B1	il fallimento	isim, eril
+B1	il farmaco	isim, eril
+B1	il ferro	isim, eril
+B1	il fianco	isim, eril
+B1	il fidanzato	isim, eril
+B1	il fiore	isim, eril
+B1	il fisco	isim, eril
+B1	il flusso	isim, eril
+B1	il foglio	isim, eril
+B1	il fondamento	isim, eril
+B1	il formato	isim, eril
+B1	il freddo	isim, eril
+B1	il fulmine	isim, eril
+B1	il funzionario	isim, eril
+B1	il gas	isim, eril
+B1	il genocidio	isim, eril
+B1	il gesto	isim, eril
+B1	il giardino	isim, eril
+B1	il giocatore	isim, eril
+B1	il gorilla	isim, eril
+B1	il grillo	isim, eril
+B1	il latte	isim, eril
+B1	il Lazio	isim, eril
+B1	il legame	isim, eril
+B1	il legno	isim, eril
+B1	il letto	isim, eril
+B1	il locale	isim, eril
+B1	il magistrato	isim, eril
+B1	il mandato	isim, eril
+B1	il mantenimento	isim, eril
+B1	il margine	isim, eril
+B1	il marito	isim, eril
+B1	il massaggio	isim, eril
+B1	il match	isim, eril
+B1	il matrimonio	isim, eril
+B1	il mattino	isim, eril
+B1	il meccanico	isim, eril
+B1	il meglio	isim, eril
+B1	il minimo	isim, eril
+B1	il mistero	isim, eril
+B1	il mito	isim, eril
+B1	il mobile	isim, eril
+B1	il monitoraggio	isim, eril
+B1	il morto	isim, eril
+B1	il Natale	isim, eril
+B1	il nemico	isim, eril
+B1	il nodo	isim, eril
+B1	il pacchetto	isim, eril
+B1	il paesaggio	isim, eril
+B1	il Palermo	isim, eril
+B1	il pane	isim, eril
+B1	il panorama	isim, eril
+B1	il papa	isim, eril
+B1	il parroco	isim, eril
+B1	il permesso	isim, eril
+B1	il pesce	isim, eril
+B1	il pianeta	isim, eril
+B1	il piatto	isim, eril
+B1	il Piemonte	isim, eril
+B1	il poeta	isim, eril
+B1	il polo	isim, eril
+B1	il ponte	isim, eril
+B1	il portafoglio	isim, eril
+B1	il portiere	isim, eril
+B1	il precedente	isim, eril
+B1	il pregiudizio	isim, eril
+B1	il presente	isim, eril
+B1	il prestito	isim, eril
+B1	il presupposto	isim, eril
+B1	il privato	isim, eril
+B1	il progresso	isim, eril
+B1	il proprietario	isim, eril
+B1	il pugile	isim, eril
+B1	il quarto	isim, eril
+B1	il quesito	isim, eril
+B1	il quotidiano	isim, eril
+B1	il raggio	isim, eril
+B1	il raggiungimento	isim, eril
+B1	il ragioniere	isim, eril
+B1	il rame	isim, eril
+B1	il referendum	isim, eril
+B1	il registro	isim, eril
+B1	il richiamo	isim, eril
+B1	il rilascio	isim, eril
+B1	il rinnovo	isim, eril
+B1	il rinvio	isim, eril
+B1	il riposo	isim, eril
+B1	il risparmio	isim, eril
+B1	il ristorante	isim, eril
+B1	il ritiro	isim, eril
+B1	il rito	isim, eril
+B1	il romanzo	isim, eril
+B1	il round	isim, eril
+B1	il rumore	isim, eril
+B1	il sacco	isim, eril
+B1	il sacrificio	isim, eril
+B1	il salto	isim, eril
+B1	il saluto	isim, eril
+B1	il santo	isim, eril
+B1	il segreto	isim, eril
+B1	il senatore	isim, eril
+B1	il sesso	isim, eril
+B1	il singolo	isim, eril
+B1	il soccorso	isim, eril
+B1	il soggiorno	isim, eril
+B1	il soldato	isim, eril
+B1	il sorriso	isim, eril
+B1	il sospetto	isim, eril
+B1	il sottosegretario	isim, eril
+B1	il suggerimento	isim, eril
+B1	il suolo	isim, eril
+B1	il superamento	isim, eril
+B1	il taglio	isim, eril
+B1	il tavolino	isim, eril
+B1	il terrorismo	isim, eril
+B1	il tesoro	isim, eril
+B1	il tessuto	isim, eril
+B1	il test	isim, eril
+B1	il timore	isim, eril
+B1	il tono	isim, eril
+B1	il trattato	isim, eril
+B1	il treno	isim, eril
+B1	il turno	isim, eril
+B1	il veicolo	isim, eril
+B1	il Veneto	isim, eril
+B1	il vento	isim, eril
+B1	il verde	isim, eril
+B1	il verso	isim, eril
+B1	il vescovo	isim, eril
+B1	il viale	isim, eril
+B1	il vicino	isim, eril
+B1	il villaggio	isim, eril
+B1	il vincolo	isim, eril
+B1	il visitatore	isim, eril
+B1	il volo	isim, eril
+B1	il volontariato	isim, eril
+B1	il volontario	isim, eril
+B1	il vuoto	isim, eril
+B1	immateriale	sıfat
+B1	immenso	sıfat
+B1	implicare	fiil
+B1	improvviso	sıfat
+B1	in effetti	zarf
+B1	in mezzo a	edat
+B1	in seguito a	edat
+B1	inaugurare	fiil
+B1	incaricare	fiil
+B1	incredibile	sıfat
+B1	incrementare	fiil
+B1	indagare	fiil
+B1	indicato	sıfat
+B1	indipendentemente	zarf
+B1	indirizzare	fiil
+B1	indossare	fiil
+B1	inerente	sıfat
+B1	inevitabile	sıfat
+B1	infinito	sıfat
+B1	influenzare	fiil
+B1	Inghilterra	isim, eril / dişil
+B1	inizialmente	zarf
+B1	innanzitutto	zarf
+B1	insistere	fiil
+B1	installare	fiil
+B1	intellettuale	sıfat · isim, eril / dişil
+B1	intelligente	sıfat
+B1	interamente	zarf
+B1	interrogare	fiil
+B1	interrompere	fiil
+B1	intitolare	fiil
+B1	intraprendere	fiil
+B1	invece di	edat
+B1	inventare	fiil
+B1	ipotizzare	fiil
+B1	islamico	sıfat
+B1	la banda	isim, dişil
+B1	la bandiera	isim, dişil
+B1	la barriera	isim, dişil
+B1	la battuta	isim, dişil
+B1	la Belgrado	isim, dişil
+B1	la bistecca	isim, dişil
+B1	la bomba	isim, dişil
+B1	la caduta	isim, dişil
+B1	la Calabria	isim, dişil
+B1	la Capri	isim, dişil
+B1	la carenza	isim, dişil
+B1	la catena	isim, dişil
+B1	la cellula	isim, dişil
+B1	la cellulite	isim, dişil
+B1	la cena	isim, dişil
+B1	la ceramica	isim, dişil
+B1	la certificazione	isim, dişil
+B1	la chiarezza	isim, dişil
+B1	la cima	isim, dişil
+B1	la Cina	isim, dişil
+B1	la circolare	isim, dişil
+B1	la circolazione	isim, dişil
+B1	la citazione	isim, dişil
+B1	la cittadinanza	isim, dişil
+B1	la civiltà	isim, dişil
+B1	la classifica	isim, dişil
+B1	la coda	isim, dişil
+B1	la coerenza	isim, dişil
+B1	la colonna	isim, dişil
+B1	la competizione	isim, dişil
+B1	la complessità	isim, dişil
+B1	la comprensione	isim, dişil
+B1	la concentrazione	isim, dişil
+B1	la concezione	isim, dişil
+B1	la concorrenza	isim, dişil
+B1	la condanna	isim, dişil
+B1	la conferma	isim, dişil
+B1	la conformità	isim, dişil
+B1	la connessione	isim, dişil
+B1	la consegna	isim, dişil
+B1	la conservazione	isim, dişil
+B1	la consulenza	isim, dişil
+B1	la consultazione	isim, dişil
+B1	la continuità	isim, dişil
+B1	la contraddizione	isim, dişil
+B1	la conversione	isim, dişil
+B1	la convinzione	isim, dişil
+B1	la cooperativa	isim, dişil
+B1	la corrente	isim, dişil
+B1	la corrispondenza	isim, dişil
+B1	la costa	isim, dişil
+B1	la cronaca	isim, dişil
+B1	la cucina	isim, dişil
+B1	la curiosità	isim, dişil
+B1	la delega	isim, dişil
+B1	la denuncia	isim, dişil
+B1	la destinazione	isim, dişil
+B1	la didattica	isim, dişil
+B1	la dignità	isim, dişil
+B1	la dimostrazione	isim, dişil
+B1	la dipendenza	isim, dişil
+B1	la distinzione	isim, dişil
+B1	la distruzione	isim, dişil
+B1	la ditta	isim, dişil
+B1	la diversità	isim, dişil
+B1	la divisione	isim, dişil
+B1	la dotazione	isim, dişil
+B1	la droga	isim, dişil
+B1	la fabbrica	isim, dişil
+B1	la fame	isim, dişil
+B1	la fantasia	isim, dişil
+B1	la fatica	isim, dişil
+B1	la federazione	isim, dişil
+B1	la filiale	isim, dişil
+B1	la formula	isim, dişil
+B1	la formulazione	isim, dişil
+B1	la fornitura	isim, dişil
+B1	la fotografia	isim, dişil
+B1	la Francoforte	isim, dişil
+B1	la fretta	isim, dişil
+B1	la frontiera	isim, dişil
+B1	la fuga	isim, dişil
+B1	la funzionalità	isim, dişil
+B1	la galleria	isim, dişil
+B1	la gamba	isim, dişil
+B1	la gioia	isim, dişil
+B1	la graduatoria	isim, dişil
+B1	la grazia	isim, dişil
+B1	la lastra	isim, dişil
+B1	la lega	isim, dişil
+B1	la legittimità	isim, dişil
+B1	la licenza	isim, dişil
+B1	la limitazione	isim, dişil
+B1	la Lombardia	isim, dişil
+B1	la Londra	isim, dişil
+B1	la luna	isim, dişil
+B1	la lunghezza	isim, dişil
+B1	la mail	isim, dişil
+B1	la mamma	isim, dişil
+B1	la mancia	isim, dişil
+B1	la manutenzione	isim, dişil
+B1	la mappa	isim, dişil
+B1	la marcia	isim, dişil
+B1	la merce	isim, dişil
+B1	la metodologia	isim, dişil
+B1	la minaccia	isim, dişil
+B1	la minoranza	isim, dişil
+B1	la mobilità	isim, dişil
+B1	la moda	isim, dişil
+B1	la moto	isim, dişil
+B1	la nave	isim, dişil
+B1	la navigazione	isim, dişil
+B1	la Padova	isim, dişil
+B1	la palla	isim, dişil
+B1	la parete	isim, dişil
+B1	la Parigi	isim, dişil
+B1	la parità	isim, dişil
+B1	la Parma	isim, dişil
+B1	la patologia	isim, dişil
+B1	la patria	isim, dişil
+B1	la pensione	isim, dişil
+B1	la pesca	isim, dişil
+B1	la pianificazione	isim, dişil
+B1	la pianta	isim, dişil
+B1	la piattaforma	isim, dişil
+B1	la pietra	isim, dişil
+B1	la pioggia	isim, dişil
+B1	la pista	isim, dişil
+B1	la polemica	isim, dişil
+B1	la portata	isim, dişil
+B1	la povertà	isim, dişil
+B1	la precedenza	isim, dişil
+B1	la preghiera	isim, dişil
+B1	la premessa	isim, dişil
+B1	la prescrizione	isim, dişil
+B1	la primavera	isim, dişil
+B1	la priorità	isim, dişil
+B1	la procura	isim, dişil
+B1	la promessa	isim, dişil
+B1	la protesta	isim, dişil
+B1	la provenienza	isim, dişil
+B1	la punta	isim, dişil
+B1	la qualifica	isim, dişil
+B1	la qualificazione	isim, dişil
+B1	la radice	isim, dişil
+B1	la rapina	isim, dişil
+B1	la rappresentazione	isim, dişil
+B1	la rassegna	isim, dişil
+B1	la razza	isim, dişil
+B1	la recensione	isim, dişil
+B1	la regia	isim, dişil
+B1	la registrazione	isim, dişil
+B1	la residenza	isim, dişil
+B1	la resistenza	isim, dişil
+B1	la revisione	isim, dişil
+B1	la ricchezza	isim, dişil
+B1	la ricostruzione	isim, dişil
+B1	la riga	isim, dişil
+B1	la rilevanza	isim, dişil
+B1	la riproduzione	isim, dişil
+B1	la ristrutturazione	isim, dişil
+B1	la rivalutazione	isim, dişil
+B1	la rivoluzione	isim, dişil
+B1	la salvaguardia	isim, dişil
+B1	la santa	isim, dişil
+B1	la Sardegna	isim, dişil
+B1	la scrittura	isim, dişil
+B1	la segreteria	isim, dişil
+B1	la sensibilità	isim, dişil
+B1	la sequenza	isim, dişil
+B1	la sfera	isim, dişil
+B1	la Sicilia	isim, dişil
+B1	la significatività	isim, dişil
+B1	la signora	isim, dişil
+B1	la signorina	isim, dişil
+B1	la soddisfazione	isim, dişil
+B1	la sofferenza	isim, dişil
+B1	la soglia	isim, dişil
+B1	la sorella	isim, dişil
+B1	la sorpresa	isim, dişil
+B1	la sorte	isim, dişil
+B1	la sospensione	isim, dişil
+B1	la sostituzione	isim, dişil
+B1	la Spagna	isim, dişil
+B1	la specializzazione	isim, dişil
+B1	la spiaggia	isim, dişil
+B1	la spiegazione	isim, dişil
+B1	la stabilità	isim, dişil
+B1	la sterlina	isim, dişil
+B1	la stima	isim, dişil
+B1	la Stoccolma	isim, dişil
+B1	la stufa	isim, dişil
+B1	la svolta	isim, dişil
+B1	la tangente	isim, dişil
+B1	la tappa	isim, dişil
+B1	la tariffa	isim, dişil
+B1	la tassa	isim, dişil
+B1	la tematica	isim, dişil
+B1	la temperatura	isim, dişil
+B1	la terapia	isim, dişil
+B1	la Toscana	isim, dişil
+B1	la traduzione	isim, dişil
+B1	la tragedia	isim, dişil
+B1	la trasparenza	isim, dişil
+B1	la trattativa	isim, dişil
+B1	la validità	isim, dişil
+B1	la valorizzazione	isim, dişil
+B1	la varietà	isim, dişil
+B1	la vigilanza	isim, dişil
+B1	la virtù	isim, dişil
+B1	la votazione	isim, dişil
+B1	la Zurigo	isim, dişil
+B1	laddove	bağlaç
+B1	laggiù	zarf
+B1	lamentare	fiil
+B1	legittimo	sıfat
+B1	lento	sıfat
+B1	letterario	sıfat
+B1	liberamente	zarf
+B1	limitato	sıfat
+B1	linguistico	sıfat
+B1	lo scenario	isim, eril
+B1	lo schermo	isim, eril
+B1	lo scienziato	isim, eril
+B1	lo sciopero	isim, eril
+B1	lo scrittore	isim, eril
+B1	lo scudetto	isim, eril
+B1	lo spettatore	isim, eril
+B1	lo sportello	isim, eril
+B1	lo spunto	isim, eril
+B1	lo stadio	isim, eril
+B1	lo straniero	isim, eril
+B1	lo straordinario	isim, eril
+B1	lo striscione	isim, eril
+B1	lo studioso	isim, eril
+B1	lo zucchino	isim, eril
+B1	lontano da	edat
+B1	lottare	fiil
+B1	l’abilità	isim, dişil
+B1	l’abitazione	isim, dişil
+B1	l’abitudine	isim, dişil
+B1	l’abuso	isim, eril
+B1	l’accoglienza	isim, dişil
+B1	l’addetto	isim, eril
+B1	l’adempimento	isim, eril
+B1	l’adesione	isim, dişil
+B1	l’aereo	isim, eril
+B1	l’affidamento	isim, eril
+B1	l’Africa	isim, dişil
+B1	l’albergo	isim, eril
+B1	l’albero	isim, eril
+B1	l’album	isim, eril
+B1	l’alimentazione	isim, dişil
+B1	l’allarme	isim, eril
+B1	l’allievo	isim, eril
+B1	l’altezza	isim, dişil
+B1	l’alunno	isim, eril
+B1	l’amicizia	isim, dişil
+B1	l’ammissione	isim, dişil
+B1	l’andamento	isim, eril
+B1	l’angolo	isim, eril
+B1	l’animo	isim, eril
+B1	l’annuncio	isim, eril
+B1	l’anticipo	isim, eril
+B1	l’anziano	isim, eril
+B1	l’appartenenza	isim, dişil
+B1	l’apprendimento	isim, eril
+B1	l’architettura	isim, dişil
+B1	l’arresto	isim, eril
+B1	l’ascolto	isim, eril
+B1	l’aspettativa	isim, dişil
+B1	l’assegnazione	isim, dişil
+B1	l’assicurazione	isim, dişil
+B1	l’attaccante	isim, eril
+B1	l’attentato	isim, eril
+B1	l’attimo	isim, eril
+B1	l’attrezzatura	isim, dişil
+B1	l’avvenimento	isim, eril
+B1	l’avventura	isim, dişil
+B1	l’avversario	isim, eril
+B1	l’azzurro	isim, eril
+B1	l’efficienza	isim, dişil
+B1	l’emendamento	isim, eril
+B1	l’emissione	isim, dişil
+B1	l’entità	isim, dişil
+B1	l’entusiasmo	isim, eril
+B1	l’era	isim, dişil
+B1	l’eroe	isim, eril
+B1	l’esperimento	isim, eril
+B1	l’estensione	isim, dişil
+B1	l’esterno	isim, eril
+B1	l’evidenza	isim, dişil
+B1	l’identificazione	isim, dişil
+B1	l’immigrato	isim, eril
+B1	l’immigrazione	isim, dişil
+B1	l’immobile	isim, eril
+B1	l’impostazione	isim, dişil
+B1	l’imprenditore	isim, eril
+B1	l’impressione	isim, dişil
+B1	l’incasso	isim, eril
+B1	l’incertezza	isim, dişil
+B1	l’inchiesta	isim, dişil
+B1	l’infanzia	isim, dişil
+B1	l’influenza	isim, dişil
+B1	l’ingegnere	isim, eril
+B1	l’inquinamento	isim, eril
+B1	l’insediamento	isim, eril
+B1	l’installazione	isim, dişil
+B1	l’intelligenza	isim, dişil
+B1	l’intento	isim, eril
+B1	l’inverno	isim, eril
+B1	l’investigatore	isim, eril
+B1	l’invio	isim, eril
+B1	l’iscritto	isim, eril
+B1	l’occidente	isim, eril
+B1	l’offensiva	isim, dişil
+B1	l’olio	isim, eril
+B1	l’onore	isim, eril
+B1	l’opzione	isim, dişil
+B1	l’ordinanza	isim, dişil
+B1	l’orecchio	isim, eril
+B1	l’oriente	isim, eril
+B1	l’orizzonte	isim, eril
+B1	l’ostacolo	isim, eril
+B1	l’ottica	isim, dişil
+B1	l’ulivo	isim, eril
+B1	l’ultimo	isim, eril
+B1	l’Ungheria	isim, dişil
+B1	l’Unione Sovietica	isim, dişil
+B1	l’urgenza	isim, dişil
+B1	l’utilità	isim, dişil
+B1	maggiormente	zarf
+B1	magico	sıfat
+B1	marciare	fiil
+B1	maturare	fiil
+B1	mensile	sıfat
+B1	mentale	sıfat
+B1	meraviglioso	sıfat
+B1	minacciare	fiil
+B1	ministeriale	sıfat
+B1	misto	sıfat
+B1	misurare	fiil
+B1	mobile	sıfat
+B1	modesto	sıfat
+B1	molteplice	sıfat
+B1	motivare	fiil
+B1	mutare	fiil
+B1	necessariamente	zarf
+B1	necessitare	fiil
+B1	netto	sıfat
+B1	normalmente	zarf
+B1	notturno	sıfat
+B1	nove	sayı
+B1	nuovamente	zarf
+B1	obbligare	fiil
+B1	odierno	sıfat
+B1	oggettivo	sıfat
+B1	okay	isim
+B1	online	sıfat
+B1	opporre	fiil
+B1	opposto	sıfat
+B1	orario	sıfat
+B1	organico	sıfat
+B1	orientale	sıfat
+B1	orientare	fiil
+B1	originario	sıfat
+B1	ottimo	sıfat
+B1	ovvio	sıfat
+B1	parente	isim, eril / dişil
+B1	partecipante	isim, eril / dişil · sıfat
+B1	partner	isim, eril / dişil
+B1	passato	sıfat
+B1	paziente	isim, eril / dişil · sıfat
+B1	pc	
+B1	peggio	zarf · sıfat
+B1	per sempre	zarf
+B1	percorrere	fiil
+B1	perfettamente	zarf
+B1	perfino	zarf
+B1	periodico	sıfat
+B1	piacevole	sıfat
+B1	piangere	fiil
+B1	pienamente	zarf
+B1	pignorare	fiil
+B1	postale	sıfat
+B1	potenziale	sıfat
+B1	praticare	fiil
+B1	precedentemente	zarf
+B1	precedere	fiil
+B1	pregare	fiil
+B1	preliminare	sıfat
+B1	premiare	fiil
+B1	preoccupato	sıfat
+B1	prescrivere	fiil
+B1	presiedere	fiil
+B1	preso	sıfat
+B1	presunto	sıfat
+B1	pretendere	fiil
+B1	prevalentemente	zarf
+B1	prevalere	fiil
+B1	prevenire	fiil
+B1	principalmente	zarf
+B1	privo	sıfat
+B1	probabile	sıfat
+B1	profondamente	zarf
+B1	progettare	fiil
+B1	programmare	fiil
+B1	progressivo	sıfat
+B1	protetto	sıfat
+B1	provvisorio	sıfat
+B1	psicologico	sıfat
+B1	pubblicitario	sıfat
+B1	purché	bağlaç
+B1	qua	zarf
+B1	quadro	sıfat
+B1	qualificato	sıfat
+B1	quattro	sayı
+B1	quindici	sayı
+B1	quinto	sıfat
+B1	raccomandare	fiil
+B1	radicale	sıfat
+B1	radio	isim, eril / dişil
+B1	rapidamente	zarf
+B1	rappresentativo	sıfat
+B1	raro	sıfat
+B1	realmente	zarf
+B1	reciproco	sıfat
+B1	recitare	fiil
+B1	redigere	fiil
+B1	regalare	fiil
+B1	reggere	fiil
+B1	regolarmente	zarf
+B1	resistere	fiil
+B1	respingere	fiil
+B1	restituire	fiil
+B1	revocare	fiil
+B1	riassumere	fiil
+B1	ricavare	fiil
+B1	ricercare	fiil
+B1	ricoprire	fiil
+B1	ricostruire	fiil
+B1	riempire	fiil
+B1	rifare	fiil
+B1	rigido	sıfat
+B1	rimandare	fiil
+B1	rimuovere	fiil
+B1	rinviare	fiil
+B1	ripartire	fiil
+B1	riprodurre	fiil
+B1	riscontrare	fiil
+B1	riservato	sıfat
+B1	risparmiare	fiil
+B1	rivedere	fiil
+B1	rivestire	fiil
+B1	rompere	fiil
+B1	rosa	isim, eril / dişil · sıfat
+B1	rubare	fiil
+B1	sacro	sıfat
+B1	saggio	sıfat
+B1	salutare	fiil
+B1	salvo	sıfat · edat
+B1	sano	sıfat
+B1	scadere	fiil
+B1	scambiare	fiil
+B1	scappare	fiil
+B1	scatenare	fiil
+B1	scattare	fiil
+B1	sciogliere	fiil
+B1	scomparire	fiil
+B1	sconfiggere	fiil
+B1	scorrere	fiil
+B1	scritto	sıfat
+B1	sebbene	zarf
+B1	segreto	sıfat
+B1	selezionare	fiil
+B1	sensibile	sıfat
+B1	separare	fiil
+B1	separato	sıfat
+B1	sereno	sıfat
+B1	server	
+B1	sessanta	sayı
+B1	sessuale	sıfat
+B1	sesto	sıfat
+B1	settimanale	sıfat
+B1	sfuggire	fiil
+B1	simpatico	sıfat
+B1	sinistro	sıfat
+B1	sino a	edat
+B1	situare	fiil
+B1	smettere	fiil
+B1	soggetto	sıfat
+B1	sognare	fiil
+B1	solamente	zarf
+B1	solare	sıfat
+B1	solido	sıfat
+B1	solito	sıfat
+B1	sollecitare	fiil
+B1	sommare	fiil
+B1	sonoro	sıfat
+B1	sopportare	fiil
+B1	sopravvivere	fiil
+B1	sorprendere	fiil
+B1	sorridere	fiil
+B1	sostanziale	sıfat
+B1	sostanzialmente	zarf
+B1	sostenibile	sıfat
+B1	sostitutivo	sıfat
+B1	sottile	sıfat
+B1	sottrarre	fiil
+B1	spagnolo	sıfat
+B1	sparare	fiil
+B1	specialmente	zarf
+B1	specie	zarf
+B1	specificare	fiil
+B1	spedire	fiil
+B1	sperimentale	sıfat
+B1	sperimentare	fiil
+B1	spirituale	sıfat
+B1	splendido	sıfat
+B1	sposare	fiil
+B1	stabile	sıfat
+B1	stabilito	sıfat
+B1	stanco	sıfat
+B1	standard	sıfat
+B1	statistico	sıfat
+B1	stimare	fiil
+B1	stimolare	fiil
+B1	stradale	sıfat
+B1	strettamente	zarf
+B1	stringere	fiil
+B1	strumentale	sıfat
+B1	strutturale	sıfat
+B1	supportare	fiil
+B1	suscitare	fiil
+B1	sussistere	fiil
+B1	svegliare	fiil
+B1	talmente	zarf
+B1	talvolta	zarf
+B1	tardi	zarf
+B1	teatrale	sıfat
+B1	telefonico	sıfat
+B1	temporale	sıfat
+B1	temporaneo	sıfat
+B1	teorico	sıfat
+B1	terribile	sıfat
+B1	testimone	isim, eril / dişil
+B1	testimoniare	fiil
+B1	totalmente	zarf
+B1	tour	
+B1	tragico	sıfat
+B1	tranne	edat
+B1	trascinare	fiil
+B1	trasportare	fiil
+B1	triste	sıfat
+B1	tuttora	zarf
+B1	tv	
+B1	udire	fiil
+B1	ulteriormente	zarf
+B1	unitario	sıfat
+B1	universale	sıfat
+B1	universo	sıfat
+B1	valorizzare	fiil
+B1	vantare	fiil
+B1	variare	fiil
+B1	verbale	sıfat
+B1	vestire	fiil
+B1	viaggiare	fiil
+B1	vice	isim, eril / dişil
+B1	violare	fiil
+B1	violentare	fiil
+B1	violento	sıfat
+B1	virtuale	sıfat
+B1	visibile	sıfat
+B1	vitale	sıfat
+B1	volare	fiil
+B1	volontario	sıfat
+B1	zero	sayı
+B2	a fianco	zarf
+B2	a proposito di	edat
+B2	abbattere	fiil
+B2	abbracciare	fiil
+B2	abrogare	fiil
+B2	accelerare	fiil
+B2	accettabile	sıfat
+B2	accontentare	fiil
+B2	accorrere	fiil
+B2	accrescere	fiil
+B2	accumulare	fiil
+B2	accurato	sıfat
+B2	adeguatamente	zarf
+B2	adoperare	fiil
+B2	adorare	fiil
+B2	affascinante	sıfat
+B2	affiorare	fiil
+B2	affluire	fiil
+B2	affrettare	fiil
+B2	africano	sıfat
+B2	aggiornato	sıfat
+B2	aggirare	fiil
+B2	al contrario	zarf
+B2	al di fuori di	edat
+B2	al fine di	edat
+B2	allestire	fiil
+B2	allungare	fiil
+B2	altamente	zarf
+B2	altrove	zarf
+B2	amante	isim, eril / dişil
+B2	ammirare	fiil
+B2	ampiamente	zarf
+B2	animale	sıfat
+B2	annegare	fiil
+B2	annualmente	zarf
+B2	anonimo	sıfat
+B2	anteriore	sıfat
+B2	apparentemente	zarf
+B2	appassionato	isim · sıfat
+B2	appositamente	zarf
+B2	approfittare	fiil
+B2	approfondito	sıfat
+B2	appropriato	sıfat
+B2	archeologico	sıfat
+B2	architettonico	sıfat
+B2	artificiale	sıfat
+B2	assassinare	fiil
+B2	assente	sıfat
+B2	assicurativo	sıfat
+B2	assistente	isim, eril / dişil
+B2	assolvere	fiil
+B2	assorbire	fiil
+B2	atleta	isim, eril / dişil
+B2	attirare	fiil
+B2	attrarre	fiil
+B2	australiano	sıfat
+B2	autorevole	sıfat
+B2	avvolgere	fiil
+B2	badare	fiil
+B2	band	isim
+B2	benché	zarf
+B2	beneficiare	fiil
+B2	boicottare	fiil
+B2	bruciare	fiil
+B2	brusco	sıfat
+B2	burocratico	sıfat
+B2	cacciare	fiil
+B2	calmo	sıfat
+B2	cantante	isim, eril / dişil
+B2	capogruppo	isim, eril / dişil
+B2	caratteristico	sıfat
+B2	caricare	fiil
+B2	Catania	isim, eril / dişil
+B2	catturare	fiil
+B2	cauto	sıfat
+B2	cento	sayı
+B2	centrare	fiil
+B2	certificare	fiil
+B2	circolare	fiil · sıfat
+B2	classificare	fiil
+B2	cm	
+B2	colorato	sıfat
+B2	colpevole	sıfat
+B2	coltivare	fiil
+B2	comandare	fiil
+B2	combinare	fiil
+B2	compensare	fiil
+B2	competere	fiil
+B2	competitivo	sıfat
+B2	complementare	sıfat
+B2	comprensibile	sıfat
+B2	comprensivo	sıfat
+B2	compromettere	fiil
+B2	conclusivo	sıfat
+B2	concorrente	sıfat · isim, eril / dişil
+B2	concretamente	zarf
+B2	confuso	sıfat
+B2	conosciuto	sıfat
+B2	consecutivo	sıfat
+B2	conseguentemente	zarf
+B2	consueto	sıfat
+B2	consulente	isim, eril / dişil
+B2	consultivo	sıfat
+B2	contemplare	fiil
+B2	contraddittorio	sıfat
+B2	convinto	sıfat
+B2	convivente	isim, eril / dişil
+B2	convivere	fiil
+B2	coraggioso	sıfat
+B2	correttamente	zarf
+B2	costantemente	zarf
+B2	costoso	sıfat
+B2	costruttivo	sıfat
+B2	criminale	sıfat
+B2	criticare	fiil
+B2	cronista	isim, eril / dişil
+B2	cruciale	sıfat
+B2	curioso	sıfat
+B2	danese	sıfat
+B2	danneggiare	fiil
+B2	dannoso	sıfat
+B2	deciso	sıfat
+B2	decollare	fiil
+B2	dedurre	fiil
+B2	degno	sıfat
+B2	degradare	fiil
+B2	deliberare	fiil
+B2	detto	sıfat
+B2	dichiarato	sıfat
+B2	dietro a	edat
+B2	differenziare	fiil
+B2	dipingere	fiil
+B2	diplomatico	sıfat
+B2	discendere	fiil
+B2	discreto	sıfat
+B2	disperato	sıfat
+B2	distintamente	zarf
+B2	disturbare	fiil
+B2	divino	sıfat
+B2	documentare	fiil
+B2	doloroso	sıfat
+B2	dominante	sıfat
+B2	dotato	sıfat
+B2	dubbio	sıfat
+B2	durevole	sıfat
+B2	ebbene	zarf
+B2	ebraico	sıfat
+B2	eccellente	sıfat
+B2	ecologico	sıfat
+B2	ecologista	isim, eril / dişil · sıfat
+B2	economista	isim, eril / dişil
+B2	editore	sıfat
+B2	editoriale	sıfat
+B2	educare	fiil
+B2	elegante	sıfat
+B2	elettricista	isim, eril / dişil
+B2	emotivo	sıfat
+B2	equilibrato	sıfat
+B2	equivalere	fiil
+B2	equo	sıfat
+B2	esaltare	fiil
+B2	esaurire	fiil
+B2	escluso	sıfat
+B2	esibire	fiil
+B2	esigere	fiil
+B2	esplicitamente	zarf
+B2	esplodere	fiil
+B2	esplorare	fiil
+B2	essenzialmente	zarf
+B2	estetico	sıfat
+B2	estraneo	sıfat
+B2	estrarre	fiil
+B2	eterno	sıfat
+B2	etnico	sıfat
+B2	fallire	fiil
+B2	fatale	sıfat
+B2	federale	sıfat
+B2	ferire	fiil
+B2	ferroviario	sıfat
+B2	festeggiare	fiil
+B2	fiero	sıfat
+B2	filosofico	sıfat
+B2	fingere	fiil
+B2	flessibile	sıfat
+B2	forestale	sıfat
+B2	Francese	isim, eril / dişil
+B2	franco	sıfat
+B2	frantumare	fiil
+B2	fregare	fiil
+B2	fucilare	fiil
+B2	fumare	fiil
+B2	g	isim
+B2	gamma	isim, eril / dişil
+B2	genetico	sıfat
+B2	gentile	sıfat
+B2	giacere	fiil
+B2	giapponese	sıfat
+B2	giornaliero	sıfat
+B2	giustamente	zarf
+B2	gonfiare	fiil
+B2	gratis	zarf
+B2	gratuitamente	zarf
+B2	greco	sıfat
+B2	grigio	sıfat
+B2	ideologico	sıfat
+B2	il bacino	isim, eril
+B2	il bacio	isim, eril
+B2	il ballo	isim, eril
+B2	il banco	isim, eril
+B2	il basso	isim, eril
+B2	il bidello	isim, eril
+B2	il bimbo	isim, eril
+B2	il blog	isim, eril
+B2	il bollettino	isim, eril
+B2	il Brasile	isim, eril
+B2	il buio	isim, eril
+B2	il business	isim, eril
+B2	il cacao	isim, eril
+B2	il caffè	isim, eril
+B2	il calo	isim, eril
+B2	il calore	isim, eril
+B2	il cancello	isim, eril
+B2	il canone	isim, eril
+B2	il capitano	isim, eril
+B2	il capolavoro	isim, eril
+B2	il capoluogo	isim, eril
+B2	il castello	isim, eril
+B2	il catalogo	isim, eril
+B2	il cellulare	isim, eril
+B2	il cenno	isim, eril
+B2	il centimetro	isim, eril
+B2	il cerchio	isim, eril
+B2	il chirurgo	isim, eril
+B2	il cioccolato	isim, eril
+B2	il clan	isim, eril
+B2	il clandestino	isim, eril
+B2	il club	isim, eril
+B2	il cognome	isim, eril
+B2	il collo	isim, eril
+B2	il colonnello	isim, eril
+B2	il coma	isim, eril
+B2	il comandante	isim, eril
+B2	il combattimento	isim, eril
+B2	il commissariato	isim, eril
+B2	il compimento	isim, eril
+B2	il completamento	isim, eril
+B2	il compratore	isim, eril
+B2	il compromesso	isim, eril
+B2	il conseguimento	isim, eril
+B2	il consolato	isim, eril
+B2	il contante	isim, eril
+B2	il conte	isim, eril
+B2	il continente	isim, eril
+B2	il copyright	isim, eril
+B2	il coro	isim, eril
+B2	il corridore	isim, eril
+B2	il crimine	isim, eril
+B2	il critico	isim, eril
+B2	il culto	isim, eril
+B2	il cuoio	isim, eril
+B2	il curriculum	isim, eril
+B2	il delegato	isim, eril
+B2	il delitto	isim, eril
+B2	il dente	isim, eril
+B2	il deserto	isim, eril
+B2	il design	isim, eril
+B2	il desktop	isim, eril
+B2	il diario	isim, eril
+B2	il difensore	isim, eril
+B2	il disastro	isim, eril
+B2	il distretto	isim, eril
+B2	il disturbo	isim, eril
+B2	il divertimento	isim, eril
+B2	il domicilio	isim, eril
+B2	il dramma	isim, eril
+B2	il fascino	isim, eril
+B2	il festival	isim, eril
+B2	il fieno	isim, eril
+B2	il filosofo	isim, eril
+B2	il fondatore	isim, eril
+B2	il fotogramma	isim, eril
+B2	il frigorifero	isim, eril
+B2	il fumetto	isim, eril
+B2	il fumo	isim, eril
+B2	il gatto	isim, eril
+B2	il genio	isim, eril
+B2	il Giappone	isim, eril
+B2	il grafico	isim, eril
+B2	il grasso	isim, eril
+B2	il grattacielo	isim, eril
+B2	il handicap	isim, eril
+B2	il hotel	isim, eril
+B2	il lago	isim, eril
+B2	il lancio	isim, eril
+B2	il largo	isim, eril
+B2	il legislatore	isim, eril
+B2	il liceo	isim, eril
+B2	il lupo	isim, eril
+B2	il malato	isim, eril
+B2	il manifesto	isim, eril
+B2	il manuale	isim, eril
+B2	il marchio	isim, eril
+B2	il maresciallo	isim, eril
+B2	il marketing	isim, eril
+B2	il Mediterraneo	isim, eril
+B2	il memoriale	isim, eril
+B2	il menu	isim, eril
+B2	il mestiere	isim, eril
+B2	il mezzogiorno	isim, eril
+B2	il militare	isim, eril
+B2	il millennio	isim, eril
+B2	il miracolo	isim, eril
+B2	il missile	isim, eril
+B2	il monumento	isim, eril
+B2	il mostro	isim, eril
+B2	il motorino	isim, eril
+B2	il motoscafo	isim, eril
+B2	il mutamento	isim, eril
+B2	il naso	isim, eril
+B2	il nero	isim, eril
+B2	il no	isim, eril
+B2	il nonno	isim, eril
+B2	il notiziario	isim, eril
+B2	il nucleare	isim, eril
+B2	il palco	isim, eril
+B2	il papà	isim, eril
+B2	il paradiso	isim, eril
+B2	il parcheggio	isim, eril
+B2	il partenariato	isim, eril
+B2	il pasto	isim, eril
+B2	il peccato	isim, eril
+B2	il pedaggio	isim, eril
+B2	il perché	isim, eril
+B2	il petrolio	isim, eril
+B2	il piazzale	isim, eril
+B2	il pittore	isim, eril
+B2	il politico	isim, eril
+B2	il poliziotto	isim, eril
+B2	il portale	isim, eril
+B2	il portatore	isim, eril
+B2	il povero	isim, eril
+B2	il pranzo	isim, eril
+B2	il prefetto	isim, eril
+B2	il pregio	isim, eril
+B2	il presidio	isim, eril
+B2	il prete	isim, eril
+B2	il privilegio	isim, eril
+B2	il procuratore	isim, eril
+B2	il profitto	isim, eril
+B2	il proiettile	isim, eril
+B2	il punteggio	isim, eril
+B2	il ragionamento	isim, eril
+B2	il ramo	isim, eril
+B2	il reattore	isim, eril
+B2	il record	isim, eril
+B2	il regalo	isim, eril
+B2	il regno	isim, eril
+B2	il reparto	isim, eril
+B2	il resoconto	isim, eril
+B2	il respiro	isim, eril
+B2	il restauro	isim, eril
+B2	il ricevimento	isim, eril
+B2	il rientro	isim, eril
+B2	il riflesso	isim, eril
+B2	il riflettore	isim, eril
+B2	il rigore	isim, eril
+B2	il rimborso	isim, eril
+B2	il rimedio	isim, eril
+B2	il risarcimento	isim, eril
+B2	il ritrovamento	isim, eril
+B2	il rock	isim, eril
+B2	il sacerdote	isim, eril
+B2	il saggio	isim, eril
+B2	il sapere	isim, eril
+B2	il sapore	isim, eril
+B2	il seme	isim, eril
+B2	il seno	isim, eril
+B2	il sentiero	isim, eril
+B2	il sintomo	isim, eril
+B2	il sondaggio	isim, eril
+B2	il Sondrio	isim, eril
+B2	il sonno	isim, eril
+B2	il Sudafrica	isim, eril
+B2	il tabù	isim, eril
+B2	il talento	isim, eril
+B2	il taxi	isim, eril
+B2	il tè	isim, eril
+B2	il temporale	isim, eril
+B2	il terrore	isim, eril
+B2	il tetto	isim, eril
+B2	il tifoso	isim, eril
+B2	il tiro	isim, eril
+B2	il traguardo	isim, eril
+B2	il tutto	isim, eril
+B2	il vangelo	isim, eril
+B2	il verbale	isim, eril
+B2	il verdetto	isim, eril
+B2	il versamento	isim, eril
+B2	il versante	isim, eril
+B2	il vestito	isim, eril
+B2	il vetro	isim, eril
+B2	il vicepresidente	isim, eril
+B2	il vigile	isim, eril
+B2	il vincitore	isim, eril
+B2	il virus	isim, eril
+B2	il viso	isim, eril
+B2	illegale	sıfat
+B2	illuminare	fiil
+B2	imbarcare	fiil
+B2	immergere	fiil
+B2	immobile	sıfat
+B2	impegnativo	sıfat
+B2	impostare	fiil
+B2	imprenditoriale	sıfat
+B2	improvvisamente	zarf
+B2	in breve	zarf
+B2	in fretta	zarf
+B2	in modo che	bağlaç
+B2	in relazione a	edat
+B2	in seguito	zarf
+B2	incapace	sıfat
+B2	incatenare	fiil
+B2	incerto	sıfat
+B2	inchiodare	fiil
+B2	incoraggiare	fiil
+B2	incrociare	fiil
+B2	indiano	sıfat
+B2	indiretto	sıfat
+B2	indubbiamente	zarf
+B2	inedito	sıfat
+B2	inevitabilmente	zarf
+B2	innamorare	fiil
+B2	innanzi	edat
+B2	inoltrare	fiil
+B2	inseguire	fiil
+B2	insufficiente	sıfat
+B2	integrale	sıfat
+B2	interiore	sıfat
+B2	intermedio	sıfat
+B2	interpretativo	sıfat
+B2	interprete	isim, eril / dişil
+B2	intrecciare	fiil
+B2	invadere	fiil
+B2	invisibile	sıfat
+B2	invocare	fiil
+B2	iracheno	sıfat
+B2	isolare	fiil
+B2	la bambina	isim, dişil
+B2	la barca	isim, dişil
+B2	la batteria	isim, dişil
+B2	la Berlino	isim, dişil
+B2	la bibliografia	isim, dişil
+B2	la bilancia	isim, dişil
+B2	la Bolzano	isim, dişil
+B2	la botta	isim, dişil
+B2	la bottiglia	isim, dişil
+B2	la Bretagna	isim, dişil
+B2	la Brianza	isim, dişil
+B2	la busta	isim, dişil
+B2	la cabina	isim, dişil
+B2	la Cagliari	isim, dişil
+B2	la camomilla	isim, dişil
+B2	la Campania	isim, dişil
+B2	la candidatura	isim, dişil
+B2	la carità	isim, dişil
+B2	la cassaforte	isim, dişil
+B2	la celebrazione	isim, dişil
+B2	la censura	isim, dişil
+B2	la centrale	isim, dişil
+B2	la cerimonia	isim, dişil
+B2	la cessazione	isim, dişil
+B2	la cessione	isim, dişil
+B2	la chiamata	isim, dişil
+B2	la chimica	isim, dişil
+B2	la chitarra	isim, dişil
+B2	la ciliegia	isim, dişil
+B2	la cintura	isim, dişil
+B2	la cittadina	isim, dişil
+B2	la classificazione	isim, dişil
+B2	la clausola	isim, dişil
+B2	la coalizione	isim, dişil
+B2	la cocaina	isim, dişil
+B2	la cognata	isim, dişil
+B2	la collettività	isim, dişil
+B2	la collezione	isim, dişil
+B2	la collina	isim, dişil
+B2	la collocazione	isim, dişil
+B2	la combinazione	isim, dişil
+B2	la commedia	isim, dişil
+B2	la compatibilità	isim, dişil
+B2	la competitività	isim, dişil
+B2	la condivisione	isim, dişil
+B2	la condotta	isim, dişil
+B2	la configurazione	isim, dişil
+B2	la confisca	isim, dişil
+B2	la confusione	isim, dişil
+B2	la congiuntura	isim, dişil
+B2	la conquista	isim, dişil
+B2	la consistenza	isim, dişil
+B2	la contestazione	isim, dişil
+B2	la controversia	isim, dişil
+B2	la conversazione	isim, dişil
+B2	la convivenza	isim, dişil
+B2	la convocazione	isim, dişil
+B2	la coppa	isim, dişil
+B2	la correzione	isim, dişil
+B2	la creatività	isim, dişil
+B2	la creatura	isim, dişil
+B2	la croce	isim, dişil
+B2	la danza	isim, dişil
+B2	la debolezza	isim, dişil
+B2	la delegazione	isim, dişil
+B2	la denominazione	isim, dişil
+B2	la deroga	isim, dişil
+B2	la diagnosi	isim, dişil
+B2	la diminuzione	isim, dişil
+B2	la dimissione	isim, dişil
+B2	la dinamica	isim, dişil
+B2	la diplomazia	isim, dişil
+B2	la discriminazione	isim, dişil
+B2	la disoccupazione	isim, dişil
+B2	la dose	isim, dişil
+B2	la dottrina	isim, dişil
+B2	la fama	isim, dişil
+B2	la felicità	isim, dişil
+B2	la ferita	isim, dişil
+B2	la fiamma	isim, dişil
+B2	la fiera	isim, dişil
+B2	la flessibilità	isim, dişil
+B2	la foglia	isim, dişil
+B2	la foresta	isim, dişil
+B2	la formica	isim, dişil
+B2	la frana	isim, dişil
+B2	la frazione	isim, dişil
+B2	la frutta	isim, dişil
+B2	la Gibilterra	isim, dişil
+B2	la ginnastica	isim, dişil
+B2	la globalizzazione	isim, dişil
+B2	la gloria	isim, dişil
+B2	la grandezza	isim, dişil
+B2	la gravità	isim, dişil
+B2	la Grecia	isim, dişil
+B2	la lacrima	isim, dişil
+B2	la lavorazione	isim, dişil
+B2	la leggenda	isim, dişil
+B2	la leggerezza	isim, dişil
+B2	la lentezza	isim, dişil
+B2	la lesione	isim, dişil
+B2	la leva	isim, dişil
+B2	la liberazione	isim, dişil
+B2	la Libia	isim, dişil
+B2	la libreria	isim, dişil
+B2	la liquidazione	isim, dişil
+B2	la lotteria	isim, dişil
+B2	la magia	isim, dişil
+B2	la magistratura	isim, dişil
+B2	la maglia	isim, dişil
+B2	la manovra	isim, dişil
+B2	la Marche	isim, dişil
+B2	la maschera	isim, dişil
+B2	la massima	isim, dişil
+B2	la maturità	isim, dişil
+B2	la mediazione	isim, dişil
+B2	la meta	isim, dişil
+B2	la metropoli	isim, dişil
+B2	la moneta	isim, dişil
+B2	la mossa	isim, dişil
+B2	la mutande	isim, dişil
+B2	la Nazioni Unite	isim, dişil
+B2	la neve	isim, dişil
+B2	la nozione	isim, dişil
+B2	la paglia	isim, dişil
+B2	la parata	isim, dişil
+B2	la pasta	isim, dişil
+B2	la pattuglia	isim, dişil
+B2	la pausa	isim, dişil
+B2	la pazienza	isim, dişil
+B2	la pellicola	isim, dişil
+B2	la percezione	isim, dişil
+B2	la performance	isim, dişil
+B2	la periferia	isim, dişil
+B2	la permanenza	isim, dişil
+B2	la perplessità	isim, dişil
+B2	la Perugia	isim, dişil
+B2	la Pisa	isim, dişil
+B2	la pittura	isim, dişil
+B2	la pizzeria	isim, dişil
+B2	la polvere	isim, dişil
+B2	la porzione	isim, dişil
+B2	la prassi	isim, dişil
+B2	la precisione	isim, dişil
+B2	la predisposizione	isim, dişil
+B2	la preferenza	isim, dişil
+B2	la prenotazione	isim, dişil
+B2	la pretesa	isim, dişil
+B2	la previdenza	isim, dişil
+B2	la prima	isim, dişil
+B2	la probabilità	isim, dişil
+B2	la profondità	isim, dişil
+B2	la proiezione	isim, dişil
+B2	la proporzione	isim, dişil
+B2	la psicologia	isim, dişil
+B2	la Puglia	isim, dişil
+B2	la pulizia	isim, dişil
+B2	la puntata	isim, dişil
+B2	la rabbia	isim, dişil
+B2	la redditività	isim, dişil
+B2	la regolamentazione	isim, dişil
+B2	la respirazione	isim, dişil
+B2	la retribuzione	isim, dişil
+B2	la ricetta	isim, dişil
+B2	la rilevazione	isim, dişil
+B2	la ripartizione	isim, dişil
+B2	la rivincita	isim, dişil
+B2	la roba	isim, dişil
+B2	la Romagna	isim, dişil
+B2	la rotta	isim, dişil
+B2	la rottura	isim, dişil
+B2	la rubrica	isim, dişil
+B2	la ruota	isim, dişil
+B2	la Russia	isim, dişil
+B2	la salvezza	isim, dişil
+B2	la scarpa	isim, dişil
+B2	la scomparsa	isim, dişil
+B2	la sconfitta	isim, dişil
+B2	la scorta	isim, dişil
+B2	la scritta	isim, dişil
+B2	la scusa	isim, dişil
+B2	la semplicità	isim, dişil
+B2	la semplificazione	isim, dişil
+B2	la separazione	isim, dişil
+B2	la Serbia	isim, dişil
+B2	la sessione	isim, dişil
+B2	la Siena	isim, dişil
+B2	la sistemazione	isim, dişil
+B2	la solitudine	isim, dişil
+B2	la sopravvivenza	isim, dişil
+B2	la sorveglianza	isim, dişil
+B2	la sosta	isim, dişil
+B2	la spada	isim, dişil
+B2	la spedizione	isim, dişil
+B2	la spinta	isim, dişil
+B2	la star	isim, dişil
+B2	la statistica	isim, dişil
+B2	la stesura	isim, dişil
+B2	la strage	isim, dişil
+B2	la Svizzera	isim, dişil
+B2	la tasca	isim, dişil
+B2	la telecomunicazione	isim, dişil
+B2	la telefonata	isim, dişil
+B2	la tenuta	isim, dişil
+B2	la testata	isim, dişil
+B2	la torre	isim, dişil
+B2	la trama	isim, dişil
+B2	la tregua	isim, dişil
+B2	la truppa	isim, dişil
+B2	la valle	isim, dişil
+B2	la variante	isim, dişil
+B2	la veste	isim, dişil
+B2	la vicinanza	isim, dişil
+B2	la villa	isim, dişil
+B2	la visibilità	isim, dişil
+B2	la vocazione	isim, dişil
+B2	la volpe	isim, dişil
+B2	la zanna	isim, dişil
+B2	la zucca	isim, dişil
+B2	laico	sıfat
+B2	latino	sıfat
+B2	laureare	fiil
+B2	lavare	fiil
+B2	leggermente	zarf
+B2	legittimare	fiil
+B2	lentamente	zarf
+B2	letteralmente	zarf
+B2	levare	fiil
+B2	liberale	sıfat
+B2	lieve	sıfat
+B2	lino	sıfat
+B2	lo pneumatico	isim, eril
+B2	lo scandalo	isim, eril
+B2	lo scetticismo	isim, eril
+B2	lo sfondo	isim, eril
+B2	lo sfruttamento	isim, eril
+B2	lo specchio	isim, eril
+B2	lo sposo	isim, eril
+B2	lo spostamento	isim, eril
+B2	lo stabilimento	isim, eril
+B2	lo staff	isim, eril
+B2	lo stanziamento	isim, eril
+B2	lo status	isim, eril
+B2	lo stimolo	isim, eril
+B2	lo stipendio	isim, eril
+B2	lo stivale	isim, eril
+B2	lo storico	isim, eril
+B2	lo strato	isim, eril
+B2	lo svizzero	isim, eril
+B2	logicamente	zarf
+B2	logico	sıfat
+B2	luminoso	sıfat
+B2	l’abbandono	isim, eril
+B2	l’abito	isim, eril
+B2	l’accademia	isim, dişil
+B2	l’acceleratore	isim, eril
+B2	l’accettazione	isim, dişil
+B2	l’adattamento	isim, eril
+B2	l’aeroporto	isim, eril
+B2	l’affetto	isim, eril
+B2	l’agenda	isim, dişil
+B2	l’aggiunta	isim, dişil
+B2	l’AIDS	isim, eril
+B2	l’ala	isim, dişil
+B2	l’alba	isim, dişil
+B2	l’alienazione	isim, dişil
+B2	l’alimento	isim, eril
+B2	l’alleanza	isim, dişil
+B2	l’alloggio	isim, eril
+B2	l’ambulanza	isim, dişil
+B2	l’americano	isim, eril
+B2	l’amica	isim, dişil
+B2	l’amichevole	isim, dişil
+B2	l’ammontare	isim, eril
+B2	l’ampliamento	isim, eril
+B2	l’anello	isim, eril
+B2	l’angelo	isim, eril
+B2	l’animazione	isim, dişil
+B2	l’ansia	isim, dişil
+B2	l’antenna	isim, dişil
+B2	l’apparecchio	isim, eril
+B2	l’appartamento	isim, eril
+B2	l’appoggio	isim, eril
+B2	l’apporto	isim, eril
+B2	l’architetto	isim, eril
+B2	l’armonia	isim, dişil
+B2	l’articolazione	isim, dişil
+B2	l’artigianato	isim, eril
+B2	l’ascesa	isim, dişil
+B2	l’Asia	isim, dişil
+B2	l’asilo	isim, eril
+B2	l’assassino	isim, eril
+B2	l’asse	isim, eril
+B2	l’assegno	isim, eril
+B2	l’asta	isim, dişil
+B2	l’atletica	isim, dişil
+B2	l’attrice	isim, dişil
+B2	l’attualità	isim, dişil
+B2	l’augurio	isim, eril
+B2	l’Austria	isim, dişil
+B2	l’autobus	isim, eril
+B2	l’automobile	isim, dişil
+B2	l’autostrada	isim, dişil
+B2	l’autunno	isim, eril
+B2	l’avanguardia	isim, dişil
+B2	l’ebreo	isim, eril
+B2	l’eccedenza	isim, dişil
+B2	l’eccellenza	isim, dişil
+B2	l’eccesso	isim, eril
+B2	l’edilizia	isim, dişil
+B2	l’elettore	isim, eril
+B2	l’elettricità	isim, dişil
+B2	l’eliminazione	isim, dişil
+B2	l’embargo	isim, eril
+B2	l’erba	isim, dişil
+B2	l’eredità	isim, dişil
+B2	l’ergastolo	isim, eril
+B2	l’esecutivo	isim, eril
+B2	l’espansione	isim, dişil
+B2	l’esplosione	isim, dişil
+B2	l’essenza	isim, dişil
+B2	l’est	isim, eril
+B2	l’etichetta	isim, dişil
+B2	l’ideale	isim, eril
+B2	l’ideologia	isim, dişil
+B2	l’idoneità	isim, dişil
+B2	l’illusione	isim, dişil
+B2	l’impero	isim, eril
+B2	l’impiegato	isim, eril
+B2	l’impossibilità	isim, dişil
+B2	l’impulso	isim, eril
+B2	l’incendio	isim, eril
+B2	l’incentivo	isim, eril
+B2	l’incidenza	isim, dişil
+B2	l’indennità	isim, dişil
+B2	l’India	isim, dişil
+B2	l’indicatore	isim, eril
+B2	l’indipendenza	isim, dişil
+B2	l’infarto	isim, eril
+B2	l’informatica	isim, dişil
+B2	l’ingegneria	isim, dişil
+B2	l’ingrediente	isim, eril
+B2	l’insegna	isim, dişil
+B2	l’insistenza	isim, dişil
+B2	l’intensità	isim, dişil
+B2	l’interazione	isim, dişil
+B2	l’interferenza	isim, dişil
+B2	l’interlocutore	isim, eril
+B2	l’internazionalizzazione	isim, dişil
+B2	l’interrogazione	isim, dişil
+B2	l’interruzione	isim, dişil
+B2	l’invenzione	isim, dişil
+B2	l’ironia	isim, dişil
+B2	l’ispirazione	isim, dişil
+B2	l’Israele	isim, eril
+B2	l’istante	isim, eril
+B2	l’itinerario	isim, eril
+B2	l’odio	isim, eril
+B2	l’odore	isim, eril
+B2	l’olocausto	isim, eril
+B2	l’omaggio	isim, eril
+B2	l’omicidio	isim, eril
+B2	l’operaio	isim, eril
+B2	l’organico	isim, eril
+B2	l’orgoglio	isim, eril
+B2	l’originale	isim, eril
+B2	l’orrore	isim, eril
+B2	l’oscillazione	isim, dişil
+B2	l’osso	isim, eril
+B2	l’udienza	isim, dişil
+B2	l’ufficiale	isim, eril
+B2	l’unico	isim, eril
+B2	l’uovo	isim, eril
+B2	malato	sıfat
+B2	maledetto	isim · sıfat
+B2	malgrado	zarf
+B2	maschile	sıfat
+B2	massacrare	fiil
+B2	massiccio	sıfat
+B2	master	isim
+B2	matematico	sıfat
+B2	materno	sıfat
+B2	maturo	sıfat
+B2	meccanico	sıfat
+B2	mediterraneo	sıfat
+B2	menzionare	fiil
+B2	meridionale	sıfat
+B2	mescolare	fiil
+B2	metropolitano	sıfat
+B2	mila	
+B2	minuto	sıfat
+B2	mirato	sıfat
+B2	misterioso	sıfat
+B2	moltiplicare	fiil
+B2	montare	fiil
+B2	mortale	sıfat
+B2	motivato	sıfat
+B2	multimediale	sıfat
+B2	munire	fiil
+B2	musicista	isim, eril / dişil
+B2	musulmano	sıfat
+B2	narrare	fiil
+B2	nascosto	sıfat
+B2	navigare	fiil
+B2	negro	sıfat
+B2	nel contempo	zarf
+B2	nel quadro di	edat
+B2	nervoso	sıfat
+B2	network	isim
+B2	nobile	sıfat
+B2	notevolmente	zarf
+B2	notificare	fiil
+B2	nucleare	sıfat
+B2	nudo	sıfat
+B2	numerico	sıfat
+B2	nutrire	fiil
+B2	nuvoloso	sıfat
+B2	occupazionale	sıfat
+B2	odiare	fiil
+B2	offendere	fiil
+B2	oliare	fiil
+B2	omettere	fiil
+B2	omogeneo	sıfat
+B2	onorario	sıfat
+B2	orale	sıfat
+B2	organizzato	sıfat
+B2	osare	fiil
+B2	oscuro	sıfat
+B2	ospedaliero	sıfat
+B2	ospite	isim, eril / dişil · sıfat
+B2	ostacolare	fiil
+B2	P.E.	
+B2	pacifico	sıfat
+B2	pacifista	isim, eril / dişil
+B2	paralizzare	fiil
+B2	parallelo	sıfat
+B2	parzialmente	zarf
+B2	passante	isim, eril / dişil
+B2	passivo	sıfat
+B2	patriottico	sıfat
+B2	pazzo	sıfat
+B2	per di più	zarf
+B2	perdonare	fiil
+B2	perduto	sıfat
+B2	periferico	sıfat
+B2	permesso	sıfat
+B2	perso	sıfat
+B2	pesare	fiil
+B2	piano	zarf · sıfat
+B2	piegare	fiil
+B2	pilota	isim, eril / dişil
+B2	poetico	sıfat
+B2	pomeridiano	sıfat
+B2	portavoce	isim, eril / dişil
+B2	Porto	isim
+B2	posizionare	fiil
+B2	posteriore	sıfat
+B2	poverino	sıfat
+B2	Praga	isim, eril / dişil
+B2	precipitare	fiil
+B2	precisamente	zarf
+B2	predecessore	isim, eril / dişil
+B2	premere	fiil
+B2	preoccupante	sıfat
+B2	prestigioso	sıfat
+B2	presupporre	fiil
+B2	prevalente	sıfat
+B2	prioritario	sıfat
+B2	privatizzare	fiil
+B2	proclamare	fiil
+B2	procurare	fiil
+B2	progressista	isim, eril / dişil · sıfat
+B2	progressivamente	zarf
+B2	proiettare	fiil
+B2	pulito	sıfat
+B2	punire	fiil
+B2	punk	isim
+B2	puntuale	sıfat
+B2	quadrato	sıfat
+B2	qualificare	fiil
+B2	qualitativo	sıfat
+B2	quantitativo	sıfat
+B2	quaranta	sayı
+B2	quotidianamente	zarf
+B2	ragionare	fiil
+B2	ragionevole	sıfat
+B2	RAI	
+B2	rassicurare	fiil
+B2	razionale	sıfat
+B2	razziale	sıfat
+B2	reagire	fiil
+B2	record	sıfat
+B2	relazionare	fiil
+B2	remoto	sıfat
+B2	residenziale	sıfat
+B2	respirare	fiil
+B2	restante	sıfat
+B2	riaprire	fiil
+B2	ricadere	fiil
+B2	ricamare	fiil
+B2	ricominciare	fiil
+B2	ricondurre	fiil
+B2	ridotto	sıfat
+B2	rigoroso	sıfat
+B2	risiedere	fiil
+B2	rivendicare	fiil
+B2	rivisto	sıfat
+B2	rivoluzionario	sıfat
+B2	rotondo	sıfat
+B2	rovinare	fiil
+B2	rurale	sıfat
+B2	russo	sıfat
+B2	salvaguardare	fiil
+B2	sbagliato	sıfat
+B2	scettico	sıfat
+B2	scherzare	fiil
+B2	schierare	fiil
+B2	sconosciuto	sıfat
+B2	scoppiare	fiil
+B2	scuro	sıfat
+B2	secco	sıfat
+B2	semplificare	fiil
+B2	seppellire	fiil
+B2	seriamente	zarf
+B2	settanta	sayı
+B2	settimo	sıfat
+B2	severo	sıfat
+B2	sfiorare	fiil
+B2	simbolico	sıfat
+B2	sinceramente	zarf
+B2	sincero	sıfat
+B2	singolare	sıfat
+B2	sintetico	sıfat
+B2	sistemare	fiil
+B2	sistematico	sıfat
+B2	smentire	fiil
+B2	soddisfatto	sıfat
+B2	soggettivo	sıfat
+B2	solidale	sıfat
+B2	solitamente	zarf
+B2	somigliare	fiil
+B2	sommario	sıfat
+B2	sopprimere	fiil
+B2	sparire	fiil
+B2	spaziale	sıfat
+B2	specialista	isim, eril / dişil
+B2	specialistico	sıfat
+B2	spegnere	fiil
+B2	spettacolare	sıfat
+B2	spezzare	fiil
+B2	spontaneo	sıfat
+B2	spuntare	fiil
+B2	staccare	fiil
+B2	stampare	fiil
+B2	stasera	zarf
+B2	stavolta	zarf
+B2	stendere	fiil
+B2	strappare	fiil
+B2	strutturare	fiil
+B2	stupendo	sıfat
+B2	stupire	fiil
+B2	sufficientemente	zarf
+B2	super	sıfat
+B2	supporre	fiil
+B2	supremo	sıfat
+B2	sussurrare	fiil
+B2	svelare	fiil
+B2	sviluppato	sıfat
+B2	tacere	fiil
+B2	tardo	sıfat
+B2	tassista	isim, eril / dişil
+B2	telefonare	fiil
+B2	tematico	sıfat
+B2	terapeutico	sıfat
+B2	terrestre	sıfat
+B2	terrorista	isim, eril / dişil
+B2	tocco	sıfat
+B2	tracciare	fiil
+B2	tradire	fiil
+B2	tranquillamente	zarf
+B2	transitorio	sıfat
+B2	trapiantare	fiil
+B2	trascurare	fiil
+B2	trasparente	sıfat
+B2	trattenere	fiil
+B2	triennale	sıfat
+B2	turista	isim, eril / dişil
+B2	ufficialmente	zarf
+B2	ugualmente	zarf
+B2	umanitario	sıfat
+B2	unicamente	zarf
+B2	unificato	sıfat
+B2	unitamente	zarf
+B2	urlare	fiil
+B2	varare	fiil
+B2	variabile	sıfat
+B2	velocemente	zarf
+B2	venti	sayı
+B2	verticale	sıfat
+B2	viceversa	zarf
+B2	vigere	fiil
+B2	vincitore	sıfat
+B2	vincolare	fiil
+B2	visivo	sıfat
+B2	visualizzare	fiil
+B2	vivente	sıfat
+B2	volentieri	zarf
+B2	vuoto	sıfat
+C1	a meno che	bağlaç
+C1	abbandonato	sıfat
+C1	abbinare	fiil
+C1	abbondante	sıfat
+C1	abbondantemente	zarf
+C1	abile	sıfat
+C1	abituale	sıfat
+C1	abolire	fiil
+C1	accentuare	fiil
+C1	accessorio	sıfat
+C1	accordare	fiil
+C1	accostare	fiil
+C1	accreditare	fiil
+C1	acustico	sıfat
+C1	acuto	sıfat
+C1	addebitare	fiil
+C1	adempiere	fiil
+C1	aderente	sıfat
+C1	adolescente	isim, eril / dişil
+C1	affascinare	fiil
+C1	affetto	sıfat
+C1	affidabile	sıfat
+C1	affittare	fiil
+C1	affollare	fiil
+C1	affondare	fiil
+C1	aggravare	fiil
+C1	aggressivo	sıfat
+C1	agrario	sıfat
+C1	al di sopra di	edat
+C1	alleato	sıfat
+C1	alleggerire	fiil
+C1	allegro	sıfat
+C1	allenare	fiil
+C1	alquanto	zarf
+C1	alterare	fiil
+C1	altrui	zamir
+C1	amaro	sıfat
+C1	amato	sıfat
+C1	ambizioso	sıfat
+C1	ammazzare	fiil
+C1	amministrare	fiil
+C1	ammontare	fiil
+C1	analitico	sıfat
+C1	anzitutto	zarf
+C1	apparente	sıfat
+C1	appassionare	fiil
+C1	applicato	sıfat
+C1	archiviare	fiil
+C1	arrivederci	
+C1	artigianale	sıfat
+C1	artigiano	sıfat
+C1	asiatico	sıfat
+C1	aspirare	fiil
+C1	assemblare	fiil
+C1	assimilare	fiil
+C1	assomigliare	fiil
+C1	astratto	sıfat
+C1	atletico	sıfat
+C1	atmosferico	sıfat
+C1	attentamente	zarf
+C1	atteso	sıfat
+C1	attingere	fiil
+C1	attivamente	zarf
+C1	atto	sıfat
+C1	attrezzare	fiil
+C1	avanzato	sıfat
+C1	avvisare	fiil
+C1	baciare	fiil
+C1	ballare	fiil
+C1	banale	sıfat
+C1	bandire	fiil
+C1	battezzare	fiil
+C1	bocciare	fiil
+C1	brevemente	zarf
+C1	brillante	sıfat
+C1	brillare	fiil
+C1	bruscamente	zarf
+C1	buio	sıfat
+C1	buonasera	
+C1	bussare	fiil
+C1	carico	sıfat
+C1	carino	sıfat
+C1	cartaceo	sıfat
+C1	casuale	sıfat
+C1	celeste	sıfat
+C1	cellulare	sıfat
+C1	cenare	fiil
+C1	chinare	fiil
+C1	circostante	sıfat
+C1	clamoroso	sıfat
+C1	clandestino	sıfat
+C1	climatico	sıfat
+C1	codificare	fiil
+C1	cognitivo	sıfat
+C1	colmare	fiil
+C1	colorare	fiil
+C1	commerciante	isim, eril / dişil
+C1	comodo	sıfat · isim
+C1	compatto	sıfat
+C1	complicare	fiil
+C1	complicato	sıfat
+C1	complice	isim, eril / dişil
+C1	composto	sıfat
+C1	comunicativo	sıfat
+C1	conciliare	fiil
+C1	confessare	fiil
+C1	confidare	fiil
+C1	congiuntamente	zarf
+C1	coniuge	isim, eril / dişil
+C1	conoscitivo	sıfat
+C1	consolare	fiil
+C1	console	isim, eril / dişil
+C1	contadino	sıfat
+C1	contenuto	sıfat
+C1	contrapporre	fiil
+C1	contrarre	fiil
+C1	contribuente	isim, eril / dişil
+C1	conveniente	sıfat
+C1	convenzionale	sıfat
+C1	convincente	sıfat
+C1	copiare	fiil
+C1	cordiale	sıfat
+C1	costitutivo	sıfat
+C1	credibile	sıfat
+C1	crollare	fiil
+C1	cronico	sıfat
+C1	crudele	sıfat
+C1	culminare	fiil
+C1	cuocere	fiil
+C1	custode	isim, eril / dişil
+C1	custodire	fiil
+C1	dapprima	zarf
+C1	delegato	sıfat
+C1	deludere	fiil
+C1	denso	sıfat
+C1	destro	sıfat
+C1	determinante	sıfat
+C1	dialogare	fiil
+C1	difensivo	sıfat
+C1	differire	fiil
+C1	dilagare	fiil
+C1	disseminare	fiil
+C1	distante	sıfat
+C1	distare	fiil
+C1	disteso	sıfat
+C1	dopodomani	zarf
+C1	dubitare	fiil
+C1	DVD	
+C1	eccedere	fiil
+C1	economicamente	zarf
+C1	elettromagnetico	sıfat
+C1	equivalente	sıfat
+C1	erede	isim, eril / dişil
+C1	errato	sıfat
+C1	esemplare	sıfat
+C1	esercente	isim, eril / dişil
+C1	esitare	fiil
+C1	esperto	sıfat
+C1	esportare	fiil
+C1	evolutivo	sıfat
+C1	extracomunitario	sıfat
+C1	farmaceutico	sıfat
+C1	fascista	sıfat
+C1	ferie	isim
+C1	feroce	sıfat
+C1	filare	fiil
+C1	filtrare	fiil
+C1	finito	sıfat
+C1	finto	sıfat
+C1	fisicamente	zarf
+C1	fitto	sıfat
+C1	focalizzare	fiil
+C1	folle	sıfat
+C1	fondato	sıfat
+C1	fondere	fiil
+C1	formalmente	zarf
+C1	fortunatamente	zarf
+C1	fortunato	sıfat
+C1	fotografare	fiil
+C1	fragile	sıfat
+C1	frenare	fiil
+C1	friggere	fiil
+C1	fronteggiare	fiil
+C1	furbo	sıfat
+C1	gel	isim
+C1	generalizzare	fiil
+C1	generoso	sıfat
+C1	gigantesco	sıfat
+C1	giornalistico	sıfat
+C1	giovare	fiil
+C1	gioventù	zarf
+C1	giurare	fiil
+C1	graduale	sıfat
+C1	grasso	sıfat
+C1	gravemente	zarf
+C1	guarire	fiil
+C1	gustare	fiil
+C1	hardware	isim
+C1	ideare	fiil
+C1	il bagaglio	isim, eril
+C1	il bancario	isim, eril
+C1	il banchiere	isim, eril
+C1	il barbone	isim, eril
+C1	il Belgio	isim, eril
+C1	il bicchiere	isim, eril
+C1	il biscotto	isim, eril
+C1	il blitz	isim, eril
+C1	il borgo	isim, eril
+C1	il brodo	isim, eril
+C1	il browser	isim, eril
+C1	il buco	isim, eril
+C1	il buono	isim, eril
+C1	il cadavere	isim, eril
+C1	il caldo	isim, eril
+C1	il calzino	isim, eril
+C1	il cancro	isim, eril
+C1	il cannone	isim, eril
+C1	il caos	isim, eril
+C1	il cardinale	isim, eril
+C1	il caro	isim, eril
+C1	il carro	isim, eril
+C1	il cartello	isim, eril
+C1	il cartone	isim, eril
+C1	il cast	isim, eril
+C1	il cattolico	isim, eril
+C1	il cespuglio	isim, eril
+C1	il chilo	isim, eril
+C1	il ciclismo	isim, eril
+C1	il cinghiale	isim, eril
+C1	il classico	isim, eril
+C1	il collocamento	isim, eril
+C1	il commentatore	isim, eril
+C1	il commesso	isim, eril
+C1	il complimento	isim, eril
+C1	il coniglio	isim, eril
+C1	il conservatore	isim, eril
+C1	il consolidamento	isim, eril
+C1	il contadino	isim, eril
+C1	il contenimento	isim, eril
+C1	il contenitore	isim, eril
+C1	il contingente	isim, eril
+C1	il contorno	isim, eril
+C1	il corridoio	isim, eril
+C1	il corteo	isim, eril
+C1	il cortile	isim, eril
+C1	il cristianesimo	isim, eril
+C1	il cristiano	isim, eril
+C1	il crollo	isim, eril
+C1	il database	isim, eril
+C1	il declino	isim, eril
+C1	il deficit	isim, eril
+C1	il detenuto	isim, eril
+C1	il diavolo	isim, eril
+C1	il dissenso	isim, eril
+C1	il distacco	isim, eril
+C1	il dittatore	isim, eril
+C1	il divano	isim, eril
+C1	il domani	isim, eril
+C1	il dopoguerra	isim, eril
+C1	il doppio	isim, eril
+C1	il fabbisogno	isim, eril
+C1	il fantasma	isim, eril
+C1	il fascicolo	isim, eril
+C1	il fascio	isim, eril
+C1	il fascismo	isim, eril
+C1	il fastidio	isim, eril
+C1	il fatturato	isim, eril
+C1	il ferito	isim, eril
+C1	il fiato	isim, eril
+C1	il filmato	isim, eril
+C1	il filtro	isim, eril
+C1	il fine settimana	isim, eril
+C1	il fischio	isim, eril
+C1	il fisico	isim, eril
+C1	il formaggio	isim, eril
+C1	il fornitore	isim, eril
+C1	il forno	isim, eril
+C1	il foro	isim, eril
+C1	il frammento	isim, eril
+C1	il Friuli	isim, eril
+C1	il frumento	isim, eril
+C1	il furto	isim, eril
+C1	il garage	isim, eril
+C1	il genero	isim, eril
+C1	il ghetto	isim, eril
+C1	il ghiaccio	isim, eril
+C1	il gigante	isim, eril
+C1	il ginocchio	isim, eril
+C1	il gioiello	isim, eril
+C1	il gol	isim, eril
+C1	il golf	isim, eril
+C1	il golfo	isim, eril
+C1	il governatore	isim, eril
+C1	il grazie	isim, eril
+C1	il greco	isim, eril
+C1	il grido	isim, eril
+C1	il guadagno	isim, eril
+C1	il guaio	isim, eril
+C1	il guanto	isim, eril
+C1	il labbro	isim, eril
+C1	il libretto	isim, eril
+C1	il licenziamento	isim, eril
+C1	il litro	isim, eril
+C1	il lusso	isim, eril
+C1	il magazzino	isim, eril
+C1	il mago	isim, eril
+C1	il management	isim, eril
+C1	il manganello	isim, eril
+C1	il medioevo	isim, eril
+C1	il metallo	isim, eril
+C1	il monopolio	isim, eril
+C1	il negoziato	isim, eril
+C1	il nulla	isim, eril
+C1	il padrone	isim, eril
+C1	il palloncino	isim, eril
+C1	il pallone	isim, eril
+C1	il paniere	isim, eril
+C1	il pannello	isim, eril
+C1	il panno	isim, eril
+C1	il pantaloni	isim, eril
+C1	il paradosso	isim, eril
+C1	il paragrafo	isim, eril
+C1	il pareggio	isim, eril
+C1	il passeggero	isim, eril
+C1	il pastore	isim, eril
+C1	il pavimento	isim, eril
+C1	il pelo	isim, eril
+C1	il pepe	isim, eril
+C1	il perfezionamento	isim, eril
+C1	il periodico	isim, eril
+C1	il petto	isim, eril
+C1	il piccione	isim, eril
+C1	il pino	isim, eril
+C1	il potenziale	isim, eril
+C1	il prato	isim, eril
+C1	il prelievo	isim, eril
+C1	il prestigio	isim, eril
+C1	il prigioniero	isim, eril
+C1	il primato	isim, eril
+C1	il profumo	isim, eril
+C1	il pugno	isim, eril
+C1	il puzzo	isim, eril
+C1	il raccordo	isim, eril
+C1	il radicale	isim, eril
+C1	il rafforzamento	isim, eril
+C1	il ragazzino	isim, eril
+C1	il rapinatore	isim, eril
+C1	il reclutamento	isim, eril
+C1	il registratore	isim, eril
+C1	il rendimento	isim, eril
+C1	il repertorio	isim, eril
+C1	il residuo	isim, eril
+C1	il restituzione	isim, eril
+C1	il rettore	isim, eril
+C1	il ricovero	isim, eril
+C1	il rifugio	isim, eril
+C1	il rilassamento	isim, eril
+C1	il ringraziamento	isim, eril
+C1	il rinnovamento	isim, eril
+C1	il riparo	isim, eril
+C1	il ripristino	isim, eril
+C1	il risanamento	isim, eril
+C1	il riscaldamento	isim, eril
+C1	il riso	isim, eril
+C1	il ritratto	isim, eril
+C1	il rosso	isim, eril
+C1	il rugby	isim, eril
+C1	il russo	isim, eril
+C1	il salario	isim, eril
+C1	il sale	isim, eril
+C1	il salone	isim, eril
+C1	il salvataggio	isim, eril
+C1	il satellite	isim, eril
+C1	il segmento	isim, eril
+C1	il semestre	isim, eril
+C1	il seminario	isim, eril
+C1	il sequestro	isim, eril
+C1	il set	isim, eril
+C1	il si	isim, eril
+C1	il socialismo	isim, eril
+C1	il soffitto	isim, eril
+C1	il sostenitore	isim, eril
+C1	il supermercato	isim, eril
+C1	il tabacco	isim, eril
+C1	il tasto	isim, eril
+C1	il telegiornale	isim, eril
+C1	il telespettatore	isim, eril
+C1	il televisore	isim, eril
+C1	il tempio	isim, eril
+C1	il terremoto	isim, eril
+C1	il tirocinio	isim, eril
+C1	il torneo	isim, eril
+C1	il torto	isim, eril
+C1	il tramonto	isim, eril
+C1	il transito	isim, eril
+C1	il trapianto	isim, eril
+C1	il tributo	isim, eril
+C1	il trionfo	isim, eril
+C1	il trofeo	isim, eril
+C1	il tumore	isim, eril
+C1	il vano	isim, eril
+C1	il Vaticano	isim, eril
+C1	il vecchio	isim, eril
+C1	il velo	isim, eril
+C1	il venditore	isim, eril
+C1	il veto	isim, eril
+C1	il vizio	isim, eril
+C1	il volante	isim, eril
+C1	illegittimo	sıfat
+C1	illustre	sıfat
+C1	immigrato	sıfat
+C1	imminente	sıfat
+C1	impazzire	fiil
+C1	impiccare	fiil
+C1	imponente	sıfat
+C1	impressionante	sıfat
+C1	improbabile	sıfat
+C1	in avanti	zarf
+C1	inaccettabile	sıfat
+C1	inadeguato	sıfat
+C1	incentrare	fiil
+C1	incluso	sıfat
+C1	incominciare	fiil
+C1	incompatibile	sıfat
+C1	indifferente	sıfat
+C1	indirettamente	zarf
+C1	indovinare	fiil
+C1	inesistente	sıfat
+C1	infantile	sıfat
+C1	infilare	fiil
+C1	influire	fiil
+C1	informale	sıfat
+C1	ingannare	fiil
+C1	ingiusto	sıfat
+C1	ingrassare	fiil
+C1	innalzare	fiil
+C1	innescare	fiil
+C1	innumerevole	sıfat
+C1	inquietante	sıfat
+C1	interagire	fiil
+C1	interminabile	sıfat
+C1	intervistare	fiil
+C1	intimo	sıfat
+C1	intrappolare	fiil
+C1	intravedere	fiil
+C1	intuire	fiil
+C1	invernale	sıfat
+C1	ironico	sıfat
+C1	irregolare	sıfat
+C1	irresponsabile	sıfat
+C1	israeliano	sıfat
+C1	kg	
+C1	la benzina	isim, dişil
+C1	la bestia	isim, dişil
+C1	la bevanda	isim, dişil
+C1	la bicicletta	isim, dişil
+C1	la biografia	isim, dişil
+C1	la birra	isim, dişil
+C1	la bontà	isim, dişil
+C1	la bozza	isim, dişil
+C1	la bugia	isim, dişil
+C1	la burocrazia	isim, dişil
+C1	la calma	isim, dişil
+C1	la candela	isim, dişil
+C1	la canna	isim, dişil
+C1	la cartella	isim, dişil
+C1	la cartolina	isim, dişil
+C1	la casella	isim, dişil
+C1	la cattedra	isim, dişil
+C1	la cattura	isim, dişil
+C1	la cella	isim, dişil
+C1	la chirurgia	isim, dişil
+C1	la circoscrizione	isim, dişil
+C1	la Cisgiordania	isim, dişil
+C1	la coesione	isim, dişil
+C1	la coincidenza	isim, dişil
+C1	la colazione	isim, dişil
+C1	la collana	isim, dişil
+C1	la collisione	isim, dişil
+C1	la coltivazione	isim, dişil
+C1	la comicità	isim, dişil
+C1	la compilazione	isim, dişil
+C1	la comunione	isim, dişil
+C1	la conduzione	isim, dişil
+C1	la confessione	isim, dişil
+C1	la confezione	isim, dişil
+C1	la contabilità	isim, dişil
+C1	la copertina	isim, dişil
+C1	la corda	isim, dişil
+C1	la cornice	isim, dişil
+C1	la correttezza	isim, dişil
+C1	la corruzione	isim, dişil
+C1	la coscia	isim, dişil
+C1	la credibilità	isim, dişil
+C1	la criminalità	isim, dişil
+C1	la crociera	isim, dişil
+C1	la curva	isim, dişil
+C1	la custodia	isim, dişil
+C1	la decadenza	isim, dişil
+C1	la delusione	isim, dişil
+C1	la detenzione	isim, dişil
+C1	la dieta	isim, dişil
+C1	la dimora	isim, dişil
+C1	la discesa	isim, dişil
+C1	la disperazione	isim, dişil
+C1	la dittatura	isim, dişil
+C1	la divisa	isim, dişil
+C1	la donazione	isim, dişil
+C1	la dote	isim, dişil
+C1	la durezza	isim, dişil
+C1	la facciata	isim, dişil
+C1	la facilità	isim, dişil
+C1	la fattura	isim, dişil
+C1	la favola	isim, dişil
+C1	la feci	isim, dişil
+C1	la fedeltà	isim, dişil
+C1	la femmina	isim, dişil
+C1	la ferrovia	isim, dişil
+C1	la fetta	isim, dişil
+C1	la fibra	isim, dişil
+C1	la folla	isim, dişil
+C1	la follia	isim, dişil
+C1	la frustrazione	isim, dişil
+C1	la fusione	isim, dişil
+C1	la gerarchia	isim, dişil
+C1	la Gerusalemme	isim, dişil
+C1	la gita	isim, dişil
+C1	la giurisdizione	isim, dişil
+C1	la giustificazione	isim, dişil
+C1	la gola	isim, dişil
+C1	la gomma	isim, dişil
+C1	la grafica	isim, dişil
+C1	la grana	isim, dişil
+C1	la gravidanza	isim, dişil
+C1	la leadership	isim, dişil
+C1	la legalità	isim, dişil
+C1	la Liguria	isim, dişil
+C1	la Livorno	isim, dişil
+C1	la locazione	isim, dişil
+C1	la macchia	isim, dişil
+C1	la mafia	isim, dişil
+C1	la marca	isim, dişil
+C1	la matematica	isim, dişil
+C1	la maternità	isim, dişil
+C1	la matrice	isim, dişil
+C1	la mattinata	isim, dişil
+C1	la medaglia	isim, dişil
+C1	la mensa	isim, dişil
+C1	la mentalità	isim, dişil
+C1	la meraviglia	isim, dişil
+C1	la merenda	isim, dişil
+C1	la metafora	isim, dişil
+C1	la miseria	isim, dişil
+C1	la mobilitazione	isim, dişil
+C1	la Mosca	isim, dişil
+C1	la multa	isim, dişil
+C1	la multinazionale	isim, dişil
+C1	la narrazione	isim, dişil
+C1	la nazionalità	isim, dişil
+C1	la Norvegia	isim, dişil
+C1	la notifica	isim, dişil
+C1	la palestra	isim, dişil
+C1	la parrocchia	isim, dişil
+C1	la partitura	isim, dişil
+C1	la passeggiata	isim, dişil
+C1	la Pavia	isim, dişil
+C1	la peculiarità	isim, dişil
+C1	la penna	isim, dişil
+C1	la pera	isim, dişil
+C1	la perfezione	isim, dişil
+C1	la pianura	isim, dişil
+C1	la piega	isim, dişil
+C1	la pietà	isim, dişil
+C1	la piscina	isim, dişil
+C1	la plastica	isim, dişil
+C1	la Polonia	isim, dişil
+C1	la popolarità	isim, dişil
+C1	la posa	isim, dişil
+C1	la preda	isim, dişil
+C1	la prefettura	isim, dişil
+C1	la prigione	isim, dişil
+C1	la privacy	isim, dişil
+C1	la privatizzazione	isim, dişil
+C1	la problematica	isim, dişil
+C1	la produttività	isim, dişil
+C1	la prognosi	isim, dişil
+C1	la pronuncia	isim, dişil
+C1	la propaganda	isim, dişil
+C1	la proroga	isim, dişil
+C1	la prosecuzione	isim, dişil
+C1	la prossimità	isim, dişil
+C1	la raccomandazione	isim, dişil
+C1	la regina	isim, dişil
+C1	la regolarità	isim, dişil
+C1	la regolazione	isim, dişil
+C1	la replica	isim, dişil
+C1	la repressione	isim, dişil
+C1	la resa	isim, dişil
+C1	la riabilitazione	isim, dişil
+C1	la ricezione	isim, dişil
+C1	la Rimini	isim, dişil
+C1	la rimozione	isim, dişil
+C1	la rinuncia	isim, dişil
+C1	la riorganizzazione	isim, dişil
+C1	la risata	isim, dişil
+C1	la rissa	isim, dişil
+C1	la riva	isim, dişil
+C1	la rivelazione	isim, dişil
+C1	la rivolta	isim, dişil
+C1	la roccia	isim, dişil
+C1	la rotazione	isim, dişil
+C1	la rotella	isim, dişil
+C1	la sabbia	isim, dişil
+C1	la salita	isim, dişil
+C1	la scatola	isim, dişil
+C1	la sceneggiatura	isim, dişil
+C1	la schiena	isim, dişil
+C1	la scuderia	isim, dişil
+C1	la scultura	isim, dişil
+C1	la sedia	isim, dişil
+C1	la sega	isim, dişil
+C1	la segretaria	isim, dişil
+C1	la serenità	isim, dişil
+C1	la sigaretta	isim, dişil
+C1	la sigla	isim, dişil
+C1	la simpatia	isim, dişil
+C1	la sindrome	isim, dişil
+C1	la somministrazione	isim, dişil
+C1	la sorgente	isim, dişil
+C1	la sottoscrizione	isim, dişil
+C1	la sovranità	isim, dişil
+C1	la Spalato	isim, dişil
+C1	la specialità	isim, dişil
+C1	la specifica	isim, dişil
+C1	la specificità	isim, dişil
+C1	la spia	isim, dişil
+C1	la spirale	isim, dişil
+C1	la sponda	isim, dişil
+C1	la sponsorizzazione	isim, dişil
+C1	la stampante	isim, dişil
+C1	la statua	isim, dişil
+C1	la stoffa	isim, dişil
+C1	la strega	isim, dişil
+C1	la successione	isim, dişil
+C1	la suocera	isim, dişil
+C1	la suora	isim, dişil
+C1	la Svezia	isim, dişil
+C1	la tastiera	isim, dişil
+C1	la telecamera	isim, dişil
+C1	la tentazione	isim, dişil
+C1	la tessera	isim, dişil
+C1	la tinta	isim, dişil
+C1	la tivù	isim, dişil
+C1	la tolleranza	isim, dişil
+C1	la Tolone	isim, dişil
+C1	la Tolosa	isim, dişil
+C1	la tomba	isim, dişil
+C1	la tonnellata	isim, dişil
+C1	la tortura	isim, dişil
+C1	la totalità	isim, dişil
+C1	la tranquillità	isim, dişil
+C1	la transizione	isim, dişil
+C1	la tristezza	isim, dişil
+C1	la Turchia	isim, dişil
+C1	la valanga	isim, dişil
+C1	la valigia	isim, dişil
+C1	la variabile	isim, dişil
+C1	la vendetta	isim, dişil
+C1	la verdura	isim, dişil
+C1	la vergogna	isim, dişil
+C1	la vespa	isim, dişil
+C1	la vetrina	isim, dişil
+C1	la vettura	isim, dişil
+C1	la viabilità	isim, dişil
+C1	la vigilia	isim, dişil
+C1	la villetta	isim, dişil
+C1	la vitamina	isim, dişil
+C1	largamente	zarf
+C1	lassù	zarf
+C1	laterale	sıfat
+C1	lecito	sıfat
+C1	licenziare	fiil
+C1	lieto	sıfat
+C1	lineare	sıfat
+C1	liquidare	fiil
+C1	lo sbocco	isim, eril
+C1	lo scarico	isim, eril
+C1	lo scatto	isim, eril
+C1	lo scherzo	isim, eril
+C1	lo schieramento	isim, eril
+C1	lo scisma	isim, eril
+C1	lo scoglio	isim, eril
+C1	lo sconto	isim, eril
+C1	lo Shanghai	isim, eril
+C1	lo slogan	isim, eril
+C1	lo smaltimento	isim, eril
+C1	lo spessore	isim, eril
+C1	lo sponsor	isim, eril
+C1	lo stage	isim, eril
+C1	lo stand	isim, eril
+C1	lo stop	isim, eril
+C1	lo stress	isim, eril
+C1	lo zio	isim, eril
+C1	lo zucchero	isim, eril
+C1	lordo	sıfat
+C1	lucido	sıfat
+C1	l’abbigliamento	isim, eril
+C1	l’abbonamento	isim, eril
+C1	l’abbraccio	isim, eril
+C1	l’abolizione	isim, dişil
+C1	l’Abruzzo	isim, eril
+C1	l’accento	isim, eril
+C1	l’accessorio	isim, eril
+C1	l’acciaio	isim, eril
+C1	l’accompagnamento	isim, eril
+C1	l’addio	isim, eril
+C1	l’adulto	isim, eril
+C1	l’affitto	isim, eril
+C1	l’aggettivo	isim, eril
+C1	l’aggressione	isim, dişil
+C1	l’ago	isim, eril
+C1	l’aliquota	isim, dişil
+C1	l’allargamento	isim, eril
+C1	l’alleato	isim, eril
+C1	l’allenamento	isim, eril
+C1	l’allenatore	isim, eril
+C1	l’allevamento	isim, eril
+C1	l’alterazione	isim, dişil
+C1	l’ambasciatore	isim, eril
+C1	l’ambizione	isim, dişil
+C1	l’Ancona	isim, dişil
+C1	l’angoscia	isim, dişil
+C1	l’anniversario	isim, eril
+C1	l’annullamento	isim, eril
+C1	l’anomalia	isim, dişil
+C1	l’anteprima	isim, dişil
+C1	l’apparecchiatura	isim, dişil
+C1	l’apparenza	isim, dişil
+C1	l’applauso	isim, eril
+C1	l’apprezzamento	isim, eril
+C1	l’appunto	isim, eril
+C1	l’arena	isim, dişil
+C1	l’Argentina	isim, dişil
+C1	l’argento	isim, eril
+C1	l’argomentazione	isim, dişil
+C1	l’armadio	isim, eril
+C1	l’aspirazione	isim, dişil
+C1	l’assalto	isim, eril
+C1	l’attitudine	isim, dişil
+C1	l’attrazione	isim, dişil
+C1	l’ausilio	isim, eril
+C1	l’Australia	isim, dişil
+C1	l’eco	isim, dişil
+C1	l’Egitto	isim, eril
+C1	l’elica	isim, dişil
+C1	l’Eolie	isim, dişil
+C1	l’escursione	isim, dişil
+C1	l’esemplare	isim, eril
+C1	l’esercitazione	isim, dişil
+C1	l’esibizione	isim, dişil
+C1	l’esportazione	isim, dişil
+C1	l’espulsione	isim, dişil
+C1	l’etica	isim, dişil
+C1	l’ettaro	isim, eril
+C1	l’euforia	isim, dişil
+C1	l’europeo	isim, eril
+C1	l’evaso	isim, eril
+C1	l’icona	isim, dişil
+C1	l’igiene	isim, dişil
+C1	l’ignoranza	isim, dişil
+C1	l’illuminazione	isim, dişil
+C1	l’illustrazione	isim, dişil
+C1	l’imbarcazione	isim, dişil
+C1	l’imperatore	isim, eril
+C1	l’implicazione	isim, dişil
+C1	l’importazione	isim, dişil
+C1	l’impotenza	isim, dişil
+C1	l’impronta	isim, dişil
+C1	l’imputato	isim, eril
+C1	l’inaugurazione	isim, dişil
+C1	l’incapacità	isim, dişil
+C1	l’incubo	isim, eril
+C1	l’indifferenza	isim, dişil
+C1	l’infermiere	isim, eril
+C1	l’inferno	isim, eril
+C1	l’infezione	isim, dişil
+C1	l’inflazione	isim, dişil
+C1	l’ingiustizia	isim, dişil
+C1	l’integrità	isim, dişil
+C1	l’interfaccia	isim, dişil
+C1	l’interrogativo	isim, eril
+C1	l’intervallo	isim, eril
+C1	l’invasione	isim, dişil
+C1	l’irritazione	isim, dişil
+C1	l’isolamento	isim, eril
+C1	l’ispettore	isim, eril
+C1	l’obbiettivo	isim, eril
+C1	l’obiezione	isim, dişil
+C1	l’occhiata	isim, dişil
+C1	l’Olanda	isim, dişil
+C1	l’operatività	isim, dişil
+C1	l’orchestra	isim, dişil
+C1	l’ordinazione	isim, dişil
+C1	l’organizzatore	isim, eril
+C1	l’originalità	isim, dişil
+C1	l’orologio	isim, eril
+C1	l’ossessione	isim, dişil
+C1	l’ostaggio	isim, eril
+C1	l’ovest	isim, eril
+C1	l’uccello	isim, eril
+C1	l’Udine	isim, dişil
+C1	l’uguaglianza	isim, dişil
+C1	l’Umbria	isim, dişil
+C1	l’unanimità	isim, dişil
+C1	l’urlo	isim, eril
+C1	macchinista	isim, eril / dişil
+C1	maestoso	sıfat
+C1	magnifico	sıfat
+C1	mai più	zarf
+C1	manifesto	sıfat
+C1	manuale	sıfat
+C1	marino	sıfat
+C1	marittimo	sıfat
+C1	maschio	sıfat
+C1	medievale	sıfat
+C1	metallico	sıfat
+C1	miliardario	sıfat
+C1	militante	sıfat
+C1	mobilitare	fiil
+C1	moderato	sıfat
+C1	monetario	sıfat
+C1	monitorare	fiil
+C1	morbido	sıfat
+C1	morto	sıfat
+C1	multiplo	sıfat
+C1	natale	sıfat
+C1	nemico	sıfat
+C1	nipote	isim, eril / dişil
+C1	nono	sıfat
+C1	novecento	sayı
+C1	occupato	sıfat
+C1	oggetto	sıfat
+C1	olandese	sıfat
+C1	omonimo	sıfat
+C1	onesto	sıfat
+C1	onorare	fiil
+C1	opportunamente	zarf
+C1	optare	fiil
+C1	orgoglioso	sıfat
+C1	originare	fiil
+C1	originariamente	zarf
+C1	orizzontale	sıfat
+C1	orribile	sıfat
+C1	ottanta	sayı
+C1	ottimale	sıfat
+C1	ottimista	sıfat
+C1	pagano	sıfat
+C1	palese	sıfat
+C1	palestinese	sıfat
+C1	paragonare	fiil
+C1	parco	sıfat
+C1	parecchio	zarf · sıfat
+C1	partorire	fiil
+C1	passeggiare	fiil
+C1	patrimoniale	sıfat
+C1	peculiare	sıfat
+C1	peggiorare	fiil
+C1	penetrare	fiil
+C1	percentuale	sıfat
+C1	perfezionare	fiil
+C1	periodicamente	zarf
+C1	pertinente	sıfat
+C1	pescare	fiil
+C1	pessimo	sıfat
+C1	piazzare	fiil
+C1	pietoso	sıfat
+C1	piovere	fiil
+C1	pitturare	fiil
+C1	plastico	sıfat
+C1	pluriennale	sıfat
+C1	politicamente	zarf
+C1	porco	sıfat
+C1	porgere	fiil
+C1	posare	fiil
+C1	positivamente	zarf
+C1	possibilmente	zarf
+C1	potenzialmente	zarf
+C1	preannunciare	fiil
+C1	predire	fiil
+C1	prelevare	fiil
+C1	prenotare	fiil
+C1	preside	isim, eril / dişil
+C1	prevedibile	sıfat
+C1	preventivamente	zarf
+C1	prima che	bağlaç
+C1	privilegiato	sıfat
+C1	produttore	sıfat
+C1	proibire	fiil
+C1	promozionale	sıfat
+C1	proporzionale	sıfat
+C1	proprietario	sıfat
+C1	protestare	fiil
+C1	prudente	sıfat
+C1	psichico	sıfat
+C1	pubblicamente	zarf
+C1	pulire	fiil
+C1	puramente	zarf
+C1	racchiudere	fiil
+C1	raddoppiare	fiil
+C1	radicalmente	zarf
+C1	raffigurare	fiil
+C1	raffinato	sıfat
+C1	raggiungibile	sıfat
+C1	rallentare	fiil
+C1	raramente	zarf
+C1	ratificare	fiil
+C1	realistico	sıfat
+C1	referente	sıfat
+C1	regnare	fiil
+C1	residuo	sıfat
+C1	restaurare	fiil
+C1	restringere	fiil
+C1	ribelle	sıfat
+C1	richiedente	isim, eril / dişil
+C1	ricoverare	fiil
+C1	ridicolo	sıfat
+C1	rigorosamente	zarf
+C1	rilassare	fiil
+C1	rileggere	fiil
+C1	rinforzare	fiil
+C1	rinnovabile	sıfat
+C1	rinvenire	fiil
+C1	ripagare	fiil
+C1	riparare	fiil
+C1	ripensare	fiil
+C1	ripercorrere	fiil
+C1	riposare	fiil
+C1	ripristinare	fiil
+C1	riscuotere	fiil
+C1	ritardare	fiil
+C1	rodere	fiil
+C1	romantico	sıfat
+C1	rovesciare	fiil
+C1	rozzo	sıfat
+C1	ruotare	fiil
+C1	sacrificare	fiil
+C1	Salerno	isim, eril / dişil
+C1	sbattere	fiil
+C1	scartare	fiil
+C1	scavare	fiil
+C1	scemo	sıfat
+C1	schiacciare	fiil
+C1	scivolare	fiil
+C1	scontrare	fiil
+C1	sconvolgere	fiil
+C1	scuotere	fiil
+C1	selezionato	sıfat
+C1	selvaggio	sıfat
+C1	sequestrare	fiil
+C1	settentrionale	sıfat
+C1	sfidare	fiil
+C1	show	isim
+C1	siglare	fiil
+C1	silenzioso	sıfat
+C1	slittare	fiil
+C1	socialdemocratico	sıfat
+C1	socialista	sıfat
+C1	socialmente	zarf
+C1	soddisfacente	sıfat
+C1	sofisticato	sıfat
+C1	solitario	sıfat
+C1	sospetto	sıfat
+C1	sostituto	sıfat
+C1	sotterraneo	sıfat
+C1	sottovalutare	fiil
+C1	sovietico	sıfat
+C1	spargere	fiil
+C1	spaventare	fiil
+C1	spengere	fiil
+C1	spiccare	fiil
+C1	sporco	sıfat
+C1	sprecare	fiil
+C1	stagionale	sıfat
+C1	storicamente	zarf
+C1	strozzare	fiil
+C1	studentesco	sıfat
+C1	stupefacente	sıfat
+C1	stupido	sıfat
+C1	superficiale	sıfat
+C1	svariato	sıfat
+C1	svizzero	sıfat
+C1	tanto è vero che	bağlaç
+C1	tattico	sıfat
+C1	tecnicamente	zarf
+C1	tempestivamente	zarf
+C1	tempestivo	sıfat
+C1	termico	sıfat
+C1	terroristico	sıfat
+C1	terrorizzare	fiil
+C1	teso	sıfat
+C1	tollerare	fiil
+C1	travolgere	fiil
+C1	ultimamente	zarf
+C1	undici	sayı
+C1	uniforme	sıfat
+C1	utilizzabile	sıfat
+C1	valutario	sıfat
+C1	vano	sıfat
+C1	vegetale	sıfat
+C1	veneto	sıfat
+C1	vigilare	fiil
+C1	vincente	sıfat
+C1	vivace	sıfat
+C1	voltare	fiil
+C1	volto	sıfat
+C1	zitto	sıfat
+C2	addetto	sıfat
+C2	agitare	fiil
+C2	ambiguo	sıfat
+C2	anomalo	sıfat
+C2	apposta	zarf
+C2	aspro	sıfat
+C2	bilaterale	sıfat
+C2	brasiliano	sıfat
+C2	chirurgico	sıfat
+C2	cieco	sıfat
+C2	costiero	sıfat
+C2	crudo	sıfat
+C2	delimitare	fiil
+C2	efficacemente	zarf
+C2	emergente	sıfat
+C2	equiparare	fiil
+C2	esagerare	fiil
+C2	extra	sıfat
+C2	faticoso	sıfat
+C2	francamente	zarf
+C2	geniale	sıfat
+C2	igienico	sıfat
+C2	il cacciatore	isim, eril
+C2	il cappello	isim, eril
+C2	il cavo	isim, eril
+C2	il cieco	isim, eril
+C2	il cimitero	isim, eril
+C2	il dottorato	isim, eril
+C2	il jazz	isim, eril
+C2	il liquido	isim, eril
+C2	il logo	isim, eril
+C2	il Messico	isim, eril
+C2	il miele	isim, eril
+C2	il montaggio	isim, eril
+C2	il nastro	isim, eril
+C2	il paragone	isim, eril
+C2	il pescatore	isim, eril
+C2	il pomodoro	isim, eril
+C2	il questionario	isim, eril
+C2	il ricco	isim, eril
+C2	il vaso	isim, eril
+C2	il viaggiatore	isim, eril
+C2	illuminato	sıfat
+C2	imitare	fiil
+C2	imperiale	sıfat
+C2	implementare	fiil
+C2	incorporare	fiil
+C2	introduttivo	sıfat
+C2	inviato	sıfat
+C2	isolato	sıfat
+C2	la barra	isim, dişil
+C2	la Basilicata	isim, dişil
+C2	la biologia	isim, dişil
+C2	la cantina	isim, dişil
+C2	la cautela	isim, dişil
+C2	la clientela	isim, dişil
+C2	la convergenza	isim, dişil
+C2	la corona	isim, dişil
+C2	la crema	isim, dişil
+C2	la depressione	isim, dişil
+C2	la diocesi	isim, dişil
+C2	la dirigenza	isim, dişil
+C2	la farina	isim, dişil
+C2	la Ginevra	isim, dişil
+C2	la giuria	isim, dişil
+C2	la goccia	isim, dişil
+C2	la lavoratrice	isim, dişil
+C2	la localizzazione	isim, dişil
+C2	la mela	isim, dişil
+C2	la modernità	isim, dişil
+C2	la nonna	isim, dişil
+C2	la nostalgia	isim, dişil
+C2	la password	isim, dişil
+C2	la penisola	isim, dişil
+C2	la pluralità	isim, dişil
+C2	la punizione	isim, dişil
+C2	la questura	isim, dişil
+C2	la ratifica	isim, dişil
+C2	la retorica	isim, dişil
+C2	la ricaduta	isim, dişil
+C2	la riparazione	isim, dişil
+C2	la rovina	isim, dişil
+C2	la saggezza	isim, dişil
+C2	la taglia	isim, dişil
+C2	la tempesta	isim, dişil
+C2	la vena	isim, dişil
+C2	lo psicologo	isim, eril
+C2	lo scioglimento	isim, eril
+C2	lo spettro	isim, eril
+C2	l’addestramento	isim, eril
+C2	l’altare	isim, eril
+C2	l’avanzamento	isim, eril
+C2	l’estrazione	isim, dişil
+C2	l’immaginario	isim, eril
+C2	l’incompatibilità	isim, dişil
+C2	l’incrocio	isim, eril
+C2	l’intreccio	isim, eril
+C2	l’intuizione	isim, dişil
+C2	l’istinto	isim, eril
+C2	l’oliva	isim, dişil
+C2	l’ospitalità	isim, dişil
+C2	l’umore	isim, eril
+C2	maestro	sıfat
+C2	magnetico	sıfat
+C2	mollare	fiil
+C2	oltretutto	zarf
+C2	operaio	sıfat
+C2	ottavo	sıfat
+C2	ottocento	sayı
+C2	parcheggiare	fiil
+C2	pianificare	fiil
+C2	preferito	sıfat
+C2	prego	
+C2	procedurale	sıfat
+C2	prolungato	sıfat
+C2	raggruppare	fiil
+C2	rapire	fiil
+C2	rapportare	fiil
+C2	retribuire	fiil
+C2	ridare	fiil
+C2	rispecchiare	fiil
+C2	robusto	sıfat
+C2	selvatico	sıfat
+C2	sfilare	fiil
+C2	sforzare	fiil
+C2	societario	sıfat
+C2	solenne	sıfat
+C2	sorprendente	sıfat
+C2	sospettare	fiil
+C2	spaccare	fiil
+C2	subentrare	fiil
+C2	subordinato	sıfat
+C2	temporaneamente	zarf
+C2	teste	isim, eril / dişil
+C2	vissuto	sıfat

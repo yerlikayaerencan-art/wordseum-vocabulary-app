@@ -1,0 +1,127 @@
+name: Build and test
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Build
+        run: |
+          dotnet build windows/Wordseum.csproj -c Release -o out/app
+          if ($LASTEXITCODE) { exit 1 }
+          Remove-Item -Recurse windows/obj
+          dotnet build windows/Wordseum.csproj -c Release -p:Checks=true -o out/checks
+          if ($LASTEXITCODE) { exit 1 }
+      - name: Run checks on real Windows
+        run: |
+          $failed = $false
+          $runs = @(@{ n = 'checks'; a = @() }, @{ n = 'screens'; a = @('ekran', 'results', 'en') })
+          foreach ($r in $runs) {
+            $p = @{ FilePath = 'out/checks/Wordseum.exe'; PassThru = $true; RedirectStandardOutput = "$($r.n).txt" }
+            if ($r.a.Count) { $p.ArgumentList = $r.a }
+            $run = Start-Process @p; $null = $run.Handle
+            if (-not $run.WaitForExit(180000)) { $run.Kill(); $failed = $true; Write-Host "$($r.n) timed out" }
+            elseif ($run.ExitCode -ne 0) { $failed = $true; Write-Host "$($r.n) failed" }
+            Get-Content "$($r.n).txt" -Encoding utf8
+          }
+          if ($failed) { exit 1 }
+      - name: Start the app and measure it
+        run: |
+          $app = Start-Process 'out/app/Wordseum.exe' -ArgumentList '--arka' -PassThru
+          Start-Sleep 10
+          $app.Refresh(); $before = $app.TotalProcessorTime.TotalMilliseconds
+          Start-Sleep 20
+          $app.Refresh()
+          if ($app.HasExited) { Write-Host 'The app closed by itself'; exit 1 }
+          Write-Host ("Idle CPU in 20 s: {0:N0} ms, private memory: {1:N0} MB" -f ($app.TotalProcessorTime.TotalMilliseconds - $before), ($app.PrivateMemorySize64 / 1MB))
+          $app.Kill()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-results
+          path: |
+            results/**/*.png
+            *.txt
+          retention-days: 3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-app
+          path: out/app
+          retention-days: 3
+
+  mac-checks:
+    runs-on: macos-26
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [levels, base]
+    steps:
+      - uses: actions/checkout@v4
+      - run: mac/Tools/test-local.sh
+        env:
+          HSK_CHECKS: ${{ matrix.part }}
+
+  mac:
+    runs-on: macos-26
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: mac/Tools/build-local.sh "$PWD/out/Wordseum"
+      - name: Package
+        run: |
+          cp LICENSE.md "out/Wordseum/LICENSE.txt"
+          cp SOURCES.md "out/Wordseum/SOURCES.txt"
+          ditto -c -k --norsrc --keepParent "out/Wordseum" Wordseum-Mac.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mac-app
+          path: Wordseum-Mac.zip
+          retention-days: 3
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [windows, mac-checks, mac]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: windows-app
+          path: package/Wordseum
+      - uses: actions/download-artifact@v4
+        with:
+          name: mac-app
+          path: .
+      - name: Create a draft release
+        run: |
+          cp LICENSE.md package/Wordseum/LICENSE.txt
+          cp SOURCES.md package/Wordseum/SOURCES.txt
+          cp windows/README.md package/Wordseum/OKU.txt
+          cp -r mac/Data/Lisanslar package/Wordseum/Lisanslar
+          (cd package && zip -qr ../Wordseum-Windows.zip Wordseum)
+          sha256sum Wordseum-*.zip > SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" Wordseum-Mac.zip Wordseum-Windows.zip SHA256SUMS.txt --draft --title "Wordseum ${GITHUB_REF_NAME#v}" --notes-file docs/release-notes.md
