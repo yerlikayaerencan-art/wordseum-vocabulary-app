@@ -15,8 +15,8 @@ namespace DillerCemberi {
     /// Kelimenin kart ve ayrıntıda ortak görünen parçaları.
     static class Parts {
         public static UIElement Meaning(Shell app, Word w, double size) {
-            var s = app.Store; var state = s.MeaningState(w); if (state == "loading") app.Meaning(w);
-            return state == "ready" ? Ui.Label(s.Meaning(w), size) : Ui.Label(Text.T(state == "off" ? "Anlam için dil ayarlarından sözlüğü aç." : state == "missing" ? "Bu kelime sözlükte bulunamadı." : "Anlamı sözlükten alınıyor…"), 13, "Faint");
+            var s = app.Store; var state = s.MeaningState(w); app.Meaning(w);
+            return state == "ready" ? Ui.Label(s.Meaning(w), size) : Ui.Label(Text.T(state == "off" ? "Anlam için dil ayarlarından sözlüğü aç." : state == "missing" ? "Bu kelime sözlükte bulunamadı." : app.Waiting ? "Sözlüğe ulaşılamadı." : "Anlamı sözlükten alınıyor…"), 13, "Faint");
         }
         public static TextBlock Term(Word w, double size) {
             var t = Ui.Label(w.Title, w.Lang == "zh" ? size * 1.25 : size, "Ink", true, w.Lang == "arz" ? new FontFamily("Segoe UI, Arial") : w.Lang == "zh" ? new FontFamily("Microsoft YaHei UI, SimSun, Arial Unicode MS") : Ui.Serif); return t;

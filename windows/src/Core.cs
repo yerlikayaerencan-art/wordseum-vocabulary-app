@@ -528,10 +528,38 @@ namespace DillerCemberi {
         // Sözlükten anlam
 
         string MeaningKey(string code, string term) { return code + "|" + MeaningCode(code) + "|" + term; }
-        public string Meaning(Word w) {
-            string found;
-            if (!string.IsNullOrEmpty(w.Meaning)) return w.Meaning;
+        /// meanings-<dil>.tsv dosyasındaki sütunlar, bkz. mac/Tools/make-meanings.py
+        static readonly string[] meaningColumns = { "tr", "en", "fr", "de", "es", "it", "zh", "arz", "la" };
+        /// Bu dillerin Vikisözlük sürümü bütünüyle tarandı. Burada yoksa internette de yoktur.
+        static readonly string[] complete = { "tr", "en", "fr" };
+        readonly Dictionary<string, Dictionary<string, string>> ready = new Dictionary<string, Dictionary<string, string>>();
+        /// Denetimler internet yolunu sınarken kapatır.
+        public bool UsesBundledMeanings = true;
+        /// Hazır listelerdeki kelimelerin uygulamayla gelen anlamı. Yoksa boş döner.
+        public string BundledMeaning(string code, string term, string language) {
+            int column = Array.IndexOf(meaningColumns, language == "ar" ? "arz" : language); string line; if (!UsesBundledMeanings || column < 0) return "";
+            Dictionary<string, string> lines;
+            lock (ready) if (!ready.TryGetValue(code, out lines)) {
+                lines = ready[code] = new Dictionary<string, string>(); var path = Path.Combine(data, "meanings-" + code + ".tsv");
+                if (File.Exists(path)) foreach (var l in File.ReadLines(path, Encoding.UTF8)) { int tab = l.IndexOf('\t'); if (tab > 0) lines[l.Substring(0, tab)] = l.Substring(tab + 1); }
+            }
+            if (!lines.TryGetValue(term ?? "", out line)) return "";
+            var cells = line.Split('\t'); return column < cells.Length ? cells[column] : "";
+        }
+        /// Anlam dilindeki karşılık: önce uygulamayla gelen, sonra internetten alınıp saklanan.
+        string Exact(Word w) {
+            var found = BundledMeaning(w.Lang, w.Term, MeaningCode(w.Lang)); if (found.Length > 0) return found;
             lock (meanings) return meanings.TryGetValue(MeaningKey(w.Lang, w.Term), out found) ? found : "";
+        }
+        public string Meaning(Word w) {
+            if (w.Lang == "zh") {
+                // Katalogda yalnız İngilizcesi vardır. Kullanıcının kendi yazdığı anlam değişmez.
+                bool mine = State.Words.Contains(w) && !string.IsNullOrEmpty(w.Meaning) && !Bundled("zh").Any(b => b.Term == w.Term && b.Meaning == w.Meaning);
+                var found = mine ? "" : BundledMeaning("zh", w.Term, MeaningCode("zh")); return found.Length > 0 ? found : w.Meaning ?? "";
+            }
+            if (!string.IsNullOrEmpty(w.Meaning)) return w.Meaning;
+            // Anlam dilinde karşılık yoksa İngilizcesi gösterilir.
+            var exact = Exact(w); return exact.Length > 0 ? exact : BundledMeaning(w.Lang, w.Term, "en");
         }
         /// ready, off, missing veya loading
         public string MeaningState(Word w) {
@@ -540,7 +568,11 @@ namespace DillerCemberi {
             lock (meanings) return missing.Contains(MeaningKey(w.Lang, w.Term)) ? "missing" : "loading";
         }
         /// Sözlüğe sorulması gerekiyorsa anahtarı verir. Pencere iş parçacığında çağrılır.
-        public string Question(Word w) { return MeaningState(w) == "loading" ? MeaningKey(w.Lang, w.Term) : null; }
+        public string Question(Word w) { 
+            if (w.Lang == "zh" || !string.IsNullOrEmpty(w.Meaning) || !Settings(w.Lang).Dictionary || Exact(w).Length > 0) return null;
+            if (complete.Contains(MeaningCode(w.Lang)) && BundledMeaning(w.Lang, w.Term, "en").Length > 0) return null;
+            var key = MeaningKey(w.Lang, w.Term); lock (meanings) return missing.Contains(key) ? null : key;
+        }
         /// Cevabı saklar. Boş cevap "bulunamadı" sayılır ve bir daha sorulmaz.
         public void Remember(string key, string found) {
             lock (meanings) {

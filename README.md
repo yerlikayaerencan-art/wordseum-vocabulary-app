@@ -59,7 +59,7 @@ The Windows version is new. Every change is built and checked automatically on a
 
 - No account, no ads, no tracking and no cookies. Your words stay in a file on your computer.
 - Screenshots are read on your computer and never uploaded.
-- When a card or a word you add has no meaning yet, that word alone is looked up on [Wiktionary](https://www.wiktionary.org). You can turn the dictionary off for each language.
+- Meanings of the ready-made words come with the app. When a word has no meaning in your language there, or you add a new word, that word alone is looked up on [Wiktionary](https://www.wiktionary.org). You can turn the dictionary off for each language.
 - On the Mac, the system's own translation may offer to download a language pack.
 
 ## Word lists

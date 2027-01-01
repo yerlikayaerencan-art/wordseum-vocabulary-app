@@ -2,4 +2,4 @@
 Fransızca FLELex, İspanyolca ELELex, Almanca DAFlex: CEFRLex, UCLouvain, CC BY-NC-SA 4.0.
 İtalyanca ve Arapça: Kelly Project, University of Leeds, CC BY-NC-SA 2.0.
 Çince: Complete HSK Vocabulary (MIT), anlamlar CC-CEDICT, CC BY-SA 4.0.
-Anlamlar ve isim cinsiyetleri: Vikisözlük, CC BY-SA 4.0.
+Anlamlar ve isim cinsiyetleri: Vikisözlük, CC BY-SA 4.0. Yerleşik anlamlar (meanings-*.tsv) kaikki.org dökümlerinden seçilip kısaltıldı.

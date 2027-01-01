@@ -50,7 +50,7 @@ Windows 10 (1903 veya sonrası) ve Windows 11 içindir. [Son sürümden](https:/
 
 - Hesap, reklam, izleme ve çerez yoktur. Kelimelerin bilgisayarındaki bir dosyada durur.
 - Ekran görüntüleri bilgisayarında okunur, hiçbir yere gönderilmez.
-- Bir kartın ya da eklediğin kelimenin anlamı yoksa yalnız o kelime [Vikisözlük](https://www.wiktionary.org)’e sorulur. Sözlüğü her dil için ayrı ayrı kapatabilirsin.
+- Hazır kelimelerin anlamları uygulamayla gelir. Bir kelimenin senin dilinde anlamı yoksa ya da yeni kelime eklersen yalnız o kelime [Vikisözlük](https://www.wiktionary.org)’e sorulur. Sözlüğü her dil için ayrı ayrı kapatabilirsin.
 - Mac’te sistemin kendi çevirisi dil paketi indirmeyi sorabilir.
 
 ## Kelime listeleri

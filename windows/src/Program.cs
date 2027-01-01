@@ -77,6 +77,7 @@ namespace DillerCemberi {
         // Sözlük soruları teker teker gider.
 
         void Fill() { foreach (var c in Store.State.Langs.ToList()) { var w = Store.Card(c); if (w != null) Meaning(w); } }
+        public bool Waiting { get { return DateTime.Now < quietUntil; } }
         public void Meaning(Word w) {
             var key = Store.Question(w);
             if (key == null || DateTime.Now < quietUntil || questions.Any(q => q.Key == key)) return;
@@ -86,11 +87,14 @@ namespace DillerCemberi {
             if (questions.Count == 0) { asking = false; return; }
             asking = true; var q = questions.Peek(); var parts = q.Key.Split('|'); var noun = Articles.Noun(q.Value.Term, q.Value.Lang);
             ThreadPool.QueueUserWorkItem(_ => {
-                string found = null; bool failed = false;
-                try { var a = Wiki.Find(noun, parts[0], parts[1]); found = a == null ? null : a.Items[0]; } catch (Exception) { failed = true; }
+                string found = null; int wait = 0;
+                try { var a = Wiki.Find(noun, parts[0], parts[1]); found = a == null ? null : a.Items[0]; } catch (Wiki.Busy busy) { wait = busy.Seconds; } catch (Exception) { wait = 30; }
                 Dispatcher.BeginInvoke((Action)(() => {
-                    // Bağlantı yoksa iki dakika beklenir.
-                    if (failed) { questions.Clear(); quietUntil = DateTime.Now.AddMinutes(2); asking = false; return; }
+                    // Beklenir, sonra görünen kartlar kendiliğinden yeniden sorulur.
+                    if (wait > 0) {
+                        questions.Clear(); quietUntil = DateTime.Now.AddSeconds(wait); asking = false; var changed = Refreshed; if (changed != null) changed();
+                        var again = new DispatcherTimer { Interval = TimeSpan.FromSeconds(wait + 1) }; again.Tick += (s, e) => { again.Stop(); Refresh(); }; again.Start(); return;
+                    }
                     questions.Dequeue(); Store.Remember(q.Key, found); var r = Refreshed; if (r != null) r(); Next();
                 }));
             });

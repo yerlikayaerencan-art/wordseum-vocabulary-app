@@ -11,7 +11,7 @@
     <Prefer32Bit>false</Prefer32Bit>
     <AssemblyName>Wordseum</AssemblyName>
     <RootNamespace>DillerCemberi</RootNamespace>
-    <Version>3.4.0</Version>
+    <Version>3.5.0</Version>
     <Product>Wordseum</Product>
     <AssemblyTitle>Wordseum</AssemblyTitle>
     <ApplicationIcon>app.ico</ApplicationIcon>

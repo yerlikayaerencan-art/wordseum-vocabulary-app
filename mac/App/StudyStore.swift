@@ -148,7 +148,10 @@ final class StudyStore: ObservableObject {
     typealias Lookup = (_ term: String, _ code: String, _ meaning: String) async throws -> String?
     private let lookup: Lookup?
     private var looking = false
-    private var lookAgain = Date.distantPast
+    @Published private var lookAgain = Date.distantPast
+    private var bundledMeanings: [String: [String: Substring]] = [:]
+    /// Denetimler internet yolunu sınarken kapatılır.
+    static var usesBundledMeanings = true
     /// Sözlükte bulunmayanlar yeniden sorulmaz.
     @Published private var missing: Set<String> = []
     private var dayObserver: AnyCancellable?
@@ -349,7 +352,7 @@ final class StudyStore: ObservableObject {
         let found = entries(for: deck).filter { terms.contains($0.term) }
         // Yalnız öteki HSK sürümünde bulunan işaretli kelimeler de görünür.
         let rest = deck == .chinese ? terms.subtracting(found.map(\.term)).compactMap(word) : []
-        return (found + rest.map { VocabularyEntry(deck: deck, term: $0.hanzi, pinyin: $0.pinyin, meaning: $0.shortEnglish) })
+        return (found + rest.map { VocabularyEntry(deck: deck, term: $0.hanzi, pinyin: $0.pinyin, meaning: chineseMeaning($0)) })
             .sorted { $0.title.localizedStandardCompare($1.title) == .orderedAscending }
     }
 
@@ -470,7 +473,7 @@ final class StudyStore: ObservableObject {
         let now = Date.now
         var updated = preferences
         // Sözlükten gelen anlam kopyaya yazılmaz, anlam dili değişince o da değişsin.
-        let text = meaning ?? (entry.meaning == cachedMeaning(entry.term, in: deck) && storedMeaning(entry.term, in: deck).isEmpty ? "" : entry.meaning)
+        let text = meaning ?? (entry.meaning == cachedMeaning(entry.term, in: deck) && (deck == .chinese || storedMeaning(entry.term, in: deck).isEmpty) ? "" : entry.meaning)
         if deck == .chinese {
             var copy = VocabularyEntry(deck: deck, level: entry.level, term: entry.term, pinyin: entry.pinyin, grammar: entry.grammar,
                                        meaning: text, example: entry.example, notes: entry.notes)
@@ -681,7 +684,43 @@ final class StudyStore: ObservableObject {
         [deck.info.code, preferences.meaningCode(for: deck), term].joined(separator: "|")
     }
 
-    private func cachedMeaning(_ term: String, in deck: Deck) -> String? { meanings[meaningKey(term, in: deck)] }
+    private func bundledMeaning(_ term: String, in deck: Deck, language: String) -> String? {
+        guard Self.usesBundledMeanings else { return nil }
+        let code = deck.info.code
+        if bundledMeanings[code] == nil { bundledMeanings[code] = BundledMeanings.load(code) }
+        return bundledMeanings[code]?[term].flatMap { BundledMeanings.cell($0, language: language) }
+    }
+
+    /// Anlam dilindeki karşılık: önce uygulamayla gelen, sonra internetten alınıp saklanan.
+    private func exactMeaning(_ term: String, in deck: Deck) -> String? {
+        bundledMeaning(term, in: deck, language: preferences.meaningCode(for: deck)) ?? meanings[meaningKey(term, in: deck)]
+    }
+
+    /// Anlam dilinde karşılık yoksa İngilizcesi gösterilir.
+    private func cachedMeaning(_ term: String, in deck: Deck) -> String? {
+        exactMeaning(term, in: deck) ?? bundledMeaning(term, in: deck, language: "en")
+    }
+
+    /// Kelime kendi anlamını taşımıyorsa ve uygulamada da yoksa internete sorulur.
+    func needsMeaning(_ term: String, _ meaning: String, in deck: Deck) -> Bool {
+        guard deck != .chinese, exactMeaning(term, in: deck) == nil, !missing.contains(meaningKey(term, in: deck)) else { return false }
+        guard let english = bundledMeaning(term, in: deck, language: "en") else { return meaning.isEmpty }
+        return (meaning.isEmpty || meaning == english) && !BundledMeanings.complete.contains(preferences.meaningCode(for: deck))
+    }
+
+    /// Hazır Çince kelimenin anlamı. Katalogda yalnız İngilizcesi vardır.
+    private func chineseMeaning(_ word: Word) -> String {
+        bundledMeaning(word.hanzi, in: .chinese, language: preferences.meaningCode(for: .chinese)) ?? word.shortEnglish
+    }
+
+    /// Listeye taşınırken İngilizcesi kopyalanmış kelime de anlam diline uyar.
+    private func localized(_ entry: VocabularyEntry) -> VocabularyEntry {
+        guard let word = word(entry.term), entry.meaning.isEmpty || entry.meaning == word.shortEnglish else { return entry }
+        var copy = VocabularyEntry(deck: entry.deck, level: entry.level, term: entry.term, pinyin: entry.pinyin, grammar: entry.grammar,
+                                   meaning: chineseMeaning(word), example: entry.example, notes: entry.notes)
+        copy.list = entry.list
+        return copy
+    }
 
     private func storedMeaning(_ term: String, in deck: Deck) -> String {
         if deck == .chinese { return preferences.chineseWords?.first { $0.term == term }?.meaning ?? word(term)?.shortEnglish ?? "" }
@@ -693,18 +732,19 @@ final class StudyStore: ObservableObject {
         return AdvancedWord(deck: word.deck, level: word.level, term: word.term, grammar: word.grammar, meaning: found, example: word.example, notes: word.notes)
     }
 
-    enum MeaningState { case ready, loading, missing, off }
+    enum MeaningState { case ready, loading, missing, offline, off }
 
     func meaningState(_ term: String, _ meaning: String, in deck: Deck) -> MeaningState {
         if !meaning.isEmpty || cachedMeaning(term, in: deck) != nil { return .ready }
         if !settings(for: deck).usesDictionary { return .off }
-        return missing.contains(meaningKey(term, in: deck)) ? .missing : .loading
+        if missing.contains(meaningKey(term, in: deck)) { return .missing }
+        return Date.now < lookAgain ? .offline : .loading
     }
 
     /// Kartta ve ayrıntıda görünen kelimenin anlamını sözlükten alıp saklar.
     func findMeaning(of term: String, in deck: Deck) async {
         let key = meaningKey(term, in: deck)
-        guard let lookup, settings(for: deck).usesDictionary, meanings[key] == nil, !missing.contains(key) else { return }
+        guard let lookup, settings(for: deck).usesDictionary, Date.now >= lookAgain, exactMeaning(term, in: deck) == nil, !missing.contains(key) else { return }
         let noun = Articles.split(term.components(separatedBy: .newlines)[0], deck: deck).noun
         do {
             if let found = try await lookup(noun, deck.info.code, preferences.meaningCode(for: deck)) {
@@ -713,7 +753,8 @@ final class StudyStore: ObservableObject {
                 missing.insert(key)
             }
         } catch is CancellationError {
-        } catch { lookAgain = Date.now.addingTimeInterval(120) }
+        } catch let busy as DictionaryBusy { lookAgain = Date.now.addingTimeInterval(min(max(busy.seconds, 5), 120))
+        } catch { lookAgain = Date.now.addingTimeInterval(30) }
     }
 
     private func remember(_ meaning: String, key: String) {
@@ -731,7 +772,7 @@ final class StudyStore: ObservableObject {
             let cards = published.words(for: deck)
             for step in 0..<min(3, cards.count) {
                 let word = cards[(today + step) % cards.count]
-                if word.meaning.isEmpty, meaningState(word.term, "", in: deck) == .loading { wanted.append((deck, word.term)) }
+                if needsMeaning(word.term, word.meaning, in: deck) { wanted.append((deck, word.term)) }
             }
         }
         guard !wanted.isEmpty else { return }
@@ -796,10 +837,10 @@ final class StudyStore: ObservableObject {
 
     private func allEntries(for deck: Deck) -> [VocabularyEntry] {
         if deck == .chinese {
-            let personal = (preferences.chineseWords ?? []).reversed()
+            let personal = (preferences.chineseWords ?? []).reversed().map(localized)
             let own = Set(personal.map(\.term))
             return personal + catalog(hskEdition).ordered.filter { !own.contains($0.hanzi) }.map {
-                VocabularyEntry(deck: .chinese, level: String($0.level), term: $0.hanzi, pinyin: $0.pinyin, meaning: $0.shortEnglish)
+                VocabularyEntry(deck: .chinese, level: String($0.level), term: $0.hanzi, pinyin: $0.pinyin, meaning: chineseMeaning($0))
             }
         }
         let personal = (preferences.customWords ?? []).filter { $0.deck == deck }.reversed()
@@ -1209,11 +1250,12 @@ final class StudyStore: ObservableObject {
 
     private func reviewEntry(deck: Deck, term: String) -> VocabularyEntry? {
         if deck == .chinese {
-            if let personal = preferences.chineseWords?.first(where: { $0.term == term }) { return personal }
+            if let personal = preferences.chineseWords?.first(where: { $0.term == term }) { return localized(personal) }
             guard let word = word(term) else { return nil }
             let translation = state.course.first(where: { $0.hanzi == term })?.turkish
             return VocabularyEntry(deck: deck, level: String(word.level), term: term, pinyin: word.pinyin,
-                                   meaning: translation.flatMap { $0.isEmpty ? nil : $0 } ?? word.english)
+                                   meaning: translation.flatMap { $0.isEmpty ? nil : $0 }
+                                       ?? bundledMeaning(term, in: deck, language: preferences.meaningCode(for: deck)) ?? word.english)
         }
         guard let word = advancedCatalog(for: deck).first(where: { $0.term == term }) else { return nil }
         return VocabularyEntry(deck: deck, level: word.level, term: word.term, grammar: word.grammar,
@@ -1387,7 +1429,7 @@ final class StudyStore: ObservableObject {
 
     private func makeCard(_ learned: CourseWord, language: MeaningLanguage, personal: VocabularyEntry?, in settings: DeckPreferences? = nil) -> Card? {
         let lesson = textbookLesson(for: learned.hanzi, level: learned.level, in: settings)
-        if let personal {
+        if let personal = personal.map(localized) {
             let reading = Reading(pinyin: personal.pinyin ?? "", meanings: [personal.meaning])
             return Card(word: Word(hanzi: personal.term, level: learned.level, readings: [reading]),
                         courseLevel: learned.level, unit: 0, fullMeaning: personal.meaning,
@@ -1395,11 +1437,14 @@ final class StudyStore: ObservableObject {
                         example: personal.example, notes: personal.notes, textbookLesson: lesson, list: personal.list ?? Deck.personalLevel)
         }
         guard let word = word(learned.hanzi) else { return nil }
+        // Kullanıcının ders listesindeki Türkçe anlam önceliklidir.
+        let usesCourse = preferences.meaningCode(for: .chinese) == "tr" && !learned.turkish.isEmpty
+        let bundled = usesCourse ? nil : bundledMeaning(word.hanzi, in: .chinese, language: preferences.meaningCode(for: .chinese))
         let actualLanguage: MeaningLanguage = language == .turkish && !learned.turkish.isEmpty ? .turkish : .english
         return Card(
             word: word, courseLevel: learned.level, unit: learned.unit,
-            fullMeaning: actualLanguage == .turkish ? learned.turkish : word.english,
-            shortMeaning: actualLanguage == .turkish ? learned.turkish : word.shortEnglish,
+            fullMeaning: actualLanguage == .turkish ? learned.turkish : bundled ?? word.english,
+            shortMeaning: actualLanguage == .turkish ? learned.turkish : bundled ?? word.shortEnglish,
             meaningLanguage: actualLanguage,
             diagrams: [], textbookLesson: lesson
         )

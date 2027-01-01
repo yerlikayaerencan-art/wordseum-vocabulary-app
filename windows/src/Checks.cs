@@ -140,18 +140,95 @@ namespace DillerCemberi {
             Is(wiki.Parse("<h2>Sehnsucht (<a>Deutsch</a>)</h2><p>Bedeutungen:</p><dl><dd>[1] inniges Verlangen</dd></dl><p>Herkunft:</p><dl><dd>[1] yok</dd></dl>", "de", "de").SequenceEqual(new[] { "inniges Verlangen" }), "Almanca sürüm");
             var asked = new List<string>(); wiki.Page = (t, h) => { asked.Add(h + ":" + t); return h == "en" && t == "house" ? "<h2>English</h2><ol><li>building</li></ol>" : null; };
             var a = wiki.Find("House", "en", "tr"); Is(a.Items[0] == "building" && a.Language == "en" && asked.Count == 4 && wiki.Find("House", "en", "tr") == a, "İngilizceye düşer, saklar");
-            var s = new Store(dir, data); s.Change("de", x => x.Meaning = "tr"); int calls = 0; bool offline = true;
+            var s = new Store(dir, data) { UsesBundledMeanings = false }; s.Change("de", x => x.Meaning = "tr"); int calls = 0; bool offline = true;
             s.Lookup = (t, c, m) => { calls++; if (offline) throw new System.Net.WebException("yok"); return t == "Tisch" ? "masa" : null; };
             var word = s.Words("de").FirstOrDefault(w => Articles.Noun(w.Term, "de") == "Tisch");
             if (word != null) {
                 try { s.FindMeaning(word); } catch (System.Net.WebException) { } Is(s.MeaningState(word) == "loading", "bağlantı yokken kaybolmaz");
-                offline = false; s.FindMeaning(word); s.FindMeaning(word); Is(s.Meaning(word) == "masa" && calls == 2, "anlam bir kez sorulur"); Is(new Store(dir, data).Lookup == null && new Store(dir, data).Meaning(word) == "masa", "anlam saklanır");
+                offline = false; s.FindMeaning(word); s.FindMeaning(word); Is(s.Meaning(word) == "masa" && calls == 2, "anlam bir kez sorulur"); Is(new Store(dir, data).Lookup == null && new Store(dir, data) { UsesBundledMeanings = false }.Meaning(word) == "masa", "anlam saklanır");
                 s.Change("de", x => x.Meaning = "fr"); Is(s.Meaning(word) == "" && s.MeaningState(word) == "loading", "anlam dili değişince yeniden sorulur");
+            }
+            // Yerleşik sözlük: dokuz anlam dilinde, internete çıkmadan.
+            var offlineStore = new Store(dir + "9", data) { Lookup = (t, c, m) => { throw new System.Net.WebException("internete çıkılmamalı"); } };
+            foreach (var l in new[] { "en", "fr", "de", "es", "it", "arz", "zh" }) foreach (var target in Lang.All.Where(x => x.Code != l)) {
+                offlineStore.Change(l, x => x.Meaning = target.Code); var all = offlineStore.Words(l); int shown = all.Count(w => offlineStore.Meaning(w).Length > 0);
+                Is(shown >= all.Count * 9 / 10, l + " → " + target.Code + " anlam: " + shown + "/" + all.Count);
+            }
+            foreach (var p in MeaningPairs) {
+                var q = p.Split('|'); offlineStore.Change(q[0], x => x.Meaning = q[2]); var w = offlineStore.Words(q[0]).First(x => Articles.Noun(x.Term, q[0]) == q[1]);
+                Is(offlineStore.Meaning(w).Contains(q[3]) && offlineStore.Question(w) == null, p + " → " + offlineStore.Meaning(w));
             }
             if (args.Contains("ag")) foreach (var p in new[] { "Tisch|de|tr", "house|en|en", "maison|fr|de", "学习|zh|en" }) {
                 var q = p.Split('|'); var r = new Wiki(data).Find(q[0], q[1], q[2]); Console.WriteLine("      " + p + " → " + (r == null ? "yok" : r.Language + ": " + r.Items[0])); Is(r != null, p); System.Threading.Thread.Sleep(2500);
             }
         }
+
+        /// Kaynak dil | kelime | anlam dili | anlamda geçmesi gereken. Aynı liste Mac denemesinde de var.
+        static readonly string[] MeaningPairs = {
+            "en|house|tr|ev",
+            "en|house|fr|maison",
+            "en|house|de|Haus",
+            "en|house|es|casa",
+            "en|house|it|casa",
+            "en|house|zh|房子",
+            "en|house|arz|بَيْت",
+            "en|house|la|domus",
+            "en|induction|tr|tümevarım",
+            "en|edifice|tr|bina",
+            "en|truck|tr|kamyon",
+            "fr|déterminer|tr|belirlemek",
+            "fr|déterminer|en|determine",
+            "fr|table|tr|masa",
+            "fr|table|en|table",
+            "fr|table|de|Tisch",
+            "fr|table|es|mesa",
+            "fr|table|it|tavolo",
+            "fr|table|zh|桌子",
+            "fr|table|arz|طَاوِلَة",
+            "fr|table|la|mensa",
+            "fr|être|tr|olmak",
+            "de|Haus|tr|ev",
+            "de|Haus|en|house",
+            "de|Haus|fr|Maison",
+            "de|Haus|es|casa",
+            "de|Haus|it|casa",
+            "de|Haus|zh|房子",
+            "de|Haus|arz|بَيْت",
+            "de|Haus|la|domus",
+            "es|perro|tr|köpek",
+            "es|perro|en|dog",
+            "es|perro|fr|Chien",
+            "es|perro|de|Hund",
+            "es|perro|it|cane",
+            "es|perro|zh|狗",
+            "es|perro|arz|كَلْب",
+            "es|perro|la|canis",
+            "it|libro|tr|kitap",
+            "it|libro|en|book",
+            "it|libro|fr|Livre",
+            "it|libro|de|Buch",
+            "it|libro|es|libro",
+            "it|libro|zh|书",
+            "it|libro|arz|كِتَاب",
+            "it|libro|la|liber",
+            "zh|桌子|tr|masa",
+            "zh|桌子|en|table",
+            "zh|桌子|fr|Table",
+            "zh|桌子|de|Tisch",
+            "zh|桌子|es|mesa",
+            "zh|桌子|it|tavola",
+            "zh|桌子|arz|طَاوِلَة",
+            "zh|桌子|la|mensa",
+            "zh|发展|tr|gelişme",
+            "arz|سلاح|tr|silah",
+            "arz|سلاح|en|weapon",
+            "arz|سلاح|fr|Arme",
+            "arz|سلاح|de|Waffe",
+            "arz|سلاح|es|arma",
+            "arz|سلاح|it|arma",
+            "arz|سلاح|zh|武器",
+            "arz|سلاح|la|arma",
+        };
     }
 
     /// Pencereleri çizip PNG olarak kaydeder. Sözlük cevapları uydurmadır, internete çıkılmaz.

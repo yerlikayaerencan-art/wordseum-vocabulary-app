@@ -6,8 +6,9 @@ struct Checks {
     @MainActor static func main() async throws {
         setvbuf(stdout, nil, _IOLBF, 0)
         // Bağımsız iki parça: "levels" ve geri kalanı. İkisi aynı anda çalıştırılabilir.
+        StudyStore.usesBundledMeanings = false
         let part = ProcessInfo.processInfo.environment["HSK_CHECKS"]
-        if part != "base" { try await checkLevels() }
+        if part != "base" { try await checkMeanings(); try await checkLevels() }
         if part == "levels" { return }
         StudyStore.includesLevelLists = false
         if let archive = ProcessInfo.processInfo.environment["HSK_RANGE_TEST_ARCHIVE"] {
@@ -692,6 +693,111 @@ struct Checks {
         print("PASS  User lists: create, validate, intake, share target, move, rename, delete, cards and restart in four languages")
     }
 
+    /// Kaynak dil | kelime | anlam dili | anlamda geçmesi gereken. Aynı liste Windows denemesinde de var.
+    static let meaningPairs: [(String, String, String, String)] = [
+        ("en", "house", "tr", "ev"),
+        ("en", "house", "fr", "maison"),
+        ("en", "house", "de", "Haus"),
+        ("en", "house", "es", "casa"),
+        ("en", "house", "it", "casa"),
+        ("en", "house", "zh", "房子"),
+        ("en", "house", "arz", "بَيْت"),
+        ("en", "house", "la", "domus"),
+        ("en", "induction", "tr", "tümevarım"),
+        ("en", "edifice", "tr", "bina"),
+        ("en", "truck", "tr", "kamyon"),
+        ("fr", "déterminer", "tr", "belirlemek"),
+        ("fr", "déterminer", "en", "determine"),
+        ("fr", "table", "tr", "masa"),
+        ("fr", "table", "en", "table"),
+        ("fr", "table", "de", "Tisch"),
+        ("fr", "table", "es", "mesa"),
+        ("fr", "table", "it", "tavolo"),
+        ("fr", "table", "zh", "桌子"),
+        ("fr", "table", "arz", "طَاوِلَة"),
+        ("fr", "table", "la", "mensa"),
+        ("fr", "être", "tr", "olmak"),
+        ("de", "Haus", "tr", "ev"),
+        ("de", "Haus", "en", "house"),
+        ("de", "Haus", "fr", "Maison"),
+        ("de", "Haus", "es", "casa"),
+        ("de", "Haus", "it", "casa"),
+        ("de", "Haus", "zh", "房子"),
+        ("de", "Haus", "arz", "بَيْت"),
+        ("de", "Haus", "la", "domus"),
+        ("es", "perro", "tr", "köpek"),
+        ("es", "perro", "en", "dog"),
+        ("es", "perro", "fr", "Chien"),
+        ("es", "perro", "de", "Hund"),
+        ("es", "perro", "it", "cane"),
+        ("es", "perro", "zh", "狗"),
+        ("es", "perro", "arz", "كَلْب"),
+        ("es", "perro", "la", "canis"),
+        ("it", "libro", "tr", "kitap"),
+        ("it", "libro", "en", "book"),
+        ("it", "libro", "fr", "Livre"),
+        ("it", "libro", "de", "Buch"),
+        ("it", "libro", "es", "libro"),
+        ("it", "libro", "zh", "书"),
+        ("it", "libro", "arz", "كِتَاب"),
+        ("it", "libro", "la", "liber"),
+        ("zh", "桌子", "tr", "masa"),
+        ("zh", "桌子", "en", "table"),
+        ("zh", "桌子", "fr", "Table"),
+        ("zh", "桌子", "de", "Tisch"),
+        ("zh", "桌子", "es", "mesa"),
+        ("zh", "桌子", "it", "tavola"),
+        ("zh", "桌子", "arz", "طَاوِلَة"),
+        ("zh", "桌子", "la", "mensa"),
+        ("zh", "发展", "tr", "gelişme"),
+        ("arz", "سلاح", "tr", "silah"),
+        ("arz", "سلاح", "en", "weapon"),
+        ("arz", "سلاح", "fr", "Arme"),
+        ("arz", "سلاح", "de", "Waffe"),
+        ("arz", "سلاح", "es", "arma"),
+        ("arz", "سلاح", "it", "arma"),
+        ("arz", "سلاح", "zh", "武器"),
+        ("arz", "سلاح", "la", "arma"),
+    ]
+
+    /// Yerleşik sözlük: her dilin hazır kelimeleri dokuz anlam dilinde, internete çıkmadan.
+    @MainActor static func checkMeanings() async throws {
+        StudyStore.includesLevelLists = true
+        StudyStore.usesBundledMeanings = true
+        defer { StudyStore.includesLevelLists = false; StudyStore.usesBundledMeanings = false }
+        let dir = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
+        try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: dir) }
+        let store = StudyStore(stateDirectory: dir, widgetFile: dir.appending(path: "w.json")) { _, _, _ in throw URLError(.notConnectedToInternet) }
+        for deck in Deck.catalog.map(\.deck) where !["la", "tr"].contains(deck.info.code) {
+            for target in Deck.catalog.map(\.code) where target != deck.info.code {
+                store.updateSettings(deck) { $0.meaning = target }
+                let all = store.entries(for: deck), shown = all.filter { !$0.meaning.isEmpty }.count
+                precondition(shown * 10 >= all.count * 9, "\(deck.info.code) → \(target): \(shown)/\(all.count)")
+            }
+        }
+        for pair in meaningPairs {
+            let deck = Deck.catalog.first { $0.code == pair.0 }!.deck
+            store.updateSettings(deck) { $0.meaning = pair.2 }
+            let entry = store.entries(for: deck).first { Articles.split($0.term, deck: deck).noun == pair.1 }!
+            precondition(entry.meaning.contains(pair.3), "\(pair) → \(entry.meaning)")
+            precondition(!store.needsMeaning(entry.term, entry.meaning, in: deck))
+        }
+        // Kartlar internet yokken de anlamla gelir ve Çince kart anlam diline uyar.
+        store.setDecks([.chinese, .french, .english])
+        for deck in [Deck.chinese, .french, .english] { store.updateSettings(deck) { $0.meaning = "tr" } }
+        for _ in 0..<60 {
+            store.refresh()
+            precondition(store.display.chinese?.shortMeaning.isEmpty == false)
+        }
+        // Taşınan Çince kelime İngilizcesine dönmez.
+        store.move(["桌子"], in: .chinese, to: Deck.personalLevel)
+        precondition(store.entries(for: .chinese).first { $0.term == "桌子" }?.meaning.contains("masa") == true)
+        store.updateSettings(.chinese) { $0.meaning = "de" }
+        precondition(store.entries(for: .chinese).first { $0.term == "桌子" }?.meaning.contains("Tisch") == true)
+        print("PASS  Bundled meanings for seven languages in nine meaning languages without internet")
+    }
+
     /// A1–C2 listeleri, listeler arası toplu taşıma ve sözlükten gelen anlamlar.
     @MainActor static func checkLevels() async throws {
         StudyStore.includesLevelLists = true
@@ -772,7 +878,7 @@ struct Checks {
         offline = true
         let other = store.entries(for: german).first { $0.meaning.isEmpty && $0.term != table }!.term
         await store.findMeaning(of: other, in: german)
-        precondition(store.meaningState(other, "", in: german) == .loading && store.error == nil)
+        precondition(store.meaningState(other, "", in: german) == .offline && store.error == nil)
         offline = false
         // Taşınan kelimenin sözlük anlamı kopyaya yazılmaz.
         store.file(store.entries(for: german).first { $0.term == shown.term }!, in: Deck.personalLevel)

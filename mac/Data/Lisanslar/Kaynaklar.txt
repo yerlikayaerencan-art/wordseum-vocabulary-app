@@ -38,3 +38,7 @@ Seviye listeleri (Data/levels-*.tsv, Tools/make-levels.py ile üretildi)
 - İsim cinsiyetleri: Wiktionary, CC BY-SA 4.0.
 Yapılan değişiklikler: yalnız kelime, seviye ve tür alındı; tekrarlar çıkarıldı; İspanyolca ve Almancada seviye, kelimenin toplamda en az üç metinde görüldüğü ilk seviye olarak hesaplandı; isimlere cinsiyet eklendi.
 hsk2.json: soyadı ve "variant of" türü açıklamalar asıl anlamların arkasına alındı (Tools/sort-hsk.py).
+
+Yerleşik anlamlar (Data/meanings-*.tsv, Tools/make-meanings.py ile üretildi)
+Vikisözlük’ün İngilizce, Fransızca ve Türkçe sürümlerinin kaikki.org dökümleri (https://kaikki.org/dictionary/), CC BY-SA 4.0.
+Yapılan değişiklikler: yalnız seviye listelerindeki kelimeler alındı, anlamlar kısaltıldı. Doğrudan çevirisi olmayan dillerde karşılık, kelimenin İngilizce anlamı üzerinden bulundu.

@@ -8,6 +8,34 @@ struct Definitions: Equatable {
     var url: URL
 }
 
+/// Hazır listelerdeki kelimelerin uygulamayla gelen anlamları. İnternet gerekmez.
+enum BundledMeanings {
+    /// meanings-<dil>.tsv dosyasındaki sütunlar, bkz. Tools/make-meanings.py
+    static let languages = ["tr", "en", "fr", "de", "es", "it", "zh", "arz", "la"]
+    /// Bu dillerin Vikisözlük sürümü bütünüyle tarandı. Burada yoksa internette de yoktur.
+    static let complete: Set<String> = ["tr", "en", "fr"]
+
+    static func load(_ code: String) -> [String: Substring] {
+        guard let url = Bundle.main.url(forResource: "meanings-\(code)", withExtension: "tsv"),
+              let text = try? String(contentsOf: url, encoding: .utf8) else { return [:] }
+        var lines: [String: Substring] = [:]
+        for line in text.split(separator: "\n") {
+            guard let tab = line.firstIndex(of: "\t") else { continue }
+            lines[String(line[..<tab])] = line[line.index(after: tab)...]
+        }
+        return lines
+    }
+
+    static func cell(_ line: Substring, language: String) -> String? {
+        guard let column = languages.firstIndex(of: language == "ar" ? "arz" : language) else { return nil }
+        let cells = line.split(separator: "\t", maxSplits: column + 1, omittingEmptySubsequences: false)
+        return cells.count > column && !cells[column].isEmpty ? String(cells[column]) : nil
+    }
+}
+
+/// Sözlük "çok sık soruyorsun" dedi.
+struct DictionaryBusy: Error { let seconds: Double }
+
 actor WordDictionary {
     static let shared = WordDictionary()
     private var cache: [String: Definitions] = [:]
@@ -77,7 +105,10 @@ actor WordDictionary {
         var request = URLRequest(url: url, timeoutInterval: 12)
         request.setValue("VocabularyApp/1.0", forHTTPHeaderField: "User-Agent")
         let (data, response) = try await Self.session.data(for: request)
-        guard (response as? HTTPURLResponse)?.statusCode == 200 else { throw URLError(.badServerResponse) }
+        let http = response as? HTTPURLResponse
+        // Vikisözlük dakikada sınırlı sayıda soruya cevap verir ve ne kadar beklenmesi gerektiğini söyler.
+        if http?.statusCode == 429 { throw DictionaryBusy(seconds: Double(http?.value(forHTTPHeaderField: "Retry-After") ?? "") ?? 30) }
+        guard http?.statusCode == 200 else { throw URLError(.badServerResponse) }
         struct Reply: Decodable { struct Page: Decodable { let text: String }; let parse: Page? }
         return try JSONDecoder().decode(Reply.self, from: data).parse?.text
     }

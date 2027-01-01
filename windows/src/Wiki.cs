@@ -48,6 +48,15 @@ namespace DillerCemberi {
             var request = (HttpWebRequest)WebRequest.Create("https://" + host + ".wiktionary.org/w/api.php?action=parse&prop=text&redirects=1&format=json&formatversion=2&disablelimitreport=1&disableeditsection=1&page=" + Uri.EscapeDataString(term));
             request.UserAgent = "VocabularyApp/1.0"; request.Timeout = 12000; request.ReadWriteTimeout = 12000;
             request.AutomaticDecompression = DecompressionMethods.GZip | DecompressionMethods.Deflate;
+            try { return Read(request); } catch (WebException e) {
+                // Vikisözlük dakikada sınırlı sayıda soruya cevap verir ve ne kadar beklenmesi gerektiğini söyler.
+                var answer = e.Response as HttpWebResponse; if (answer == null || (int)answer.StatusCode != 429) throw;
+                int seconds; throw new Busy { Seconds = int.TryParse(answer.Headers["Retry-After"], out seconds) ? Math.Max(5, Math.Min(seconds, 120)) : 30 };
+            }
+        }
+        /// Sözlük "çok sık soruyorsun" dedi.
+        public sealed class Busy : Exception { public int Seconds; }
+        static string Read(HttpWebRequest request) {
             using (var response = request.GetResponse()) using (var stream = response.GetResponseStream()) {
                 var reply = Json.Read<Reply>(stream);
                 return reply.Parse == null ? null : reply.Parse.Text;

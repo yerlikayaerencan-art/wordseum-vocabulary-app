@@ -174,6 +174,8 @@ struct CardColumns: View {
     var refresh: ((Deck) -> Void)? = nil
     var chineseTerm: ((Card) -> AnyView)? = nil
     var listActions: ((Deck) -> AnyView)? = nil
+    /// Anlamı henüz olmayan kelimenin durumu.
+    var missingMeaning: ((Deck, AdvancedWord) -> AnyView)? = nil
 
     var body: some View {
         HStack(alignment: .top, spacing: compact ? 9 : 16) {
@@ -222,7 +224,11 @@ struct CardColumns: View {
                 }
             } else if let word = cards.word(for: deck) {
                 FrenchTerm(word: word) { term($0) }
-                meaning(word.meaning.isEmpty ? "…" : word.meaning)
+                if !word.meaning.isEmpty { meaning(word.meaning) } else if let missingMeaning {
+                    missingMeaning(deck, word)
+                } else {
+                    meaning(String(localized: "Anlamı sözlükten alınıyor…"))
+                }
             } else {
                 meaning(String(localized: "Bu listede henüz kelime yok."))
             }

@@ -108,11 +108,12 @@ struct MeaningText: View {
             case .ready: Text(meaning)
             case .loading: Text("Anlamı sözlükten alınıyor…").foregroundStyle(.secondary)
             case .missing: Text("Bu kelime sözlükte bulunamadı.").foregroundStyle(.secondary)
+            case .offline: Text("Sözlüğe ulaşılamadı.").foregroundStyle(.secondary)
             case .off: Text("Anlam için dil ayarlarından sözlüğü aç.").foregroundStyle(.secondary)
             }
         }
         .task(id: "\(deck.rawValue)|\(term)|\(store.preferences.meaningCode(for: deck))") {
-            if meaning.isEmpty { await store.findMeaning(of: term, in: deck) }
+            if store.needsMeaning(term, meaning, in: deck) { await store.findMeaning(of: term, in: deck) }
         }
     }
 }
@@ -166,6 +167,8 @@ struct MenuCard: View {
                 AnyView(MenuStrokeOrder(card: card).id(card.word.id))
             }, listActions: { deck in
                 AnyView(WordActions(store: store, deck: deck, term: store.term(for: deck) ?? "", spoken: store.display.title(for: deck), next: true).font(.body))
+            }, missingMeaning: { deck, word in
+                AnyView(MeaningText(store: store, deck: deck, term: word.term, meaning: "").font(.callout).lineLimit(4))
             })
             .frame(height: 225)
             Divider()
