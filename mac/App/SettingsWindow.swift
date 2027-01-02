@@ -124,6 +124,7 @@ private struct ArchiveSettings: View {
         Form {
             Section {
                 Button("Dosyadan Kelime Al…", action: importWords)
+                Button("Excel’e Aktar…", action: exportExcel)
                 Button("Yedekle…", action: export)
                 Button("Arşiv Klasörünü Seç…", action: selectArchive)
                 if let text = message ?? store.archiveNotice { Text(text).foregroundStyle(.secondary) }
@@ -171,6 +172,12 @@ private struct ArchiveSettings: View {
     private func export() {
         guard let folder = folder(String(localized: "Yedekle")) else { return }
         do { try store.exportBackup(to: folder); message = String(localized: "Yedek oluşturuldu.") } catch { store.showError(error) }
+    }
+
+    private func exportExcel() {
+        do {
+            if try ExcelPanel.save(named: "Wordseum", store.excelFile) { message = String(localized: "Excel dosyası kaydedildi.") }
+        } catch { store.showError(error) }
     }
 
     private func selectArchive() {

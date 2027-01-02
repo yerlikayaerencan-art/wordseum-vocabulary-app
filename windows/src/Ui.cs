@@ -84,7 +84,7 @@ namespace DillerCemberi {
             { "tamam", "M2.5,8.5 L6.5,12.5 L13.5,4" }, { "ileri", "M2,8 L14,8 M9.5,3.5 L14,8 L9.5,12.5" }, { "ayar", "M2,4 L14,4 M2,8 L14,8 M2,12 L14,12 M5,2.5 L5,5.5 M11,6.5 L11,9.5 M7,10.5 L7,13.5" },
             { "arti", "M8,2.5 L8,13.5 M2.5,8 L13.5,8" }, { "yenile", "M13.5,8 A5.5,5.5 0 1 1 11.5,3.8 M11.8,1 L11.8,4.2 L8.6,4.2" }, { "klasor", "M1.5,3.5 L6,3.5 L7.5,5 L14.5,5 L14.5,13 L1.5,13 Z" },
             { "sil", "M3,4 L13,4 M6,4 L6,2 L10,2 L10,4 M4.2,4 L5,14 L11,14 L11.8,4" }, { "kalem", "M2.5,13.5 L3.2,10.5 L11,2.8 L13.2,5 L5.5,12.8 Z" }, { "gunes", "M8,5 A3,3 0 1 1 7.99,5 M8,1 L8,2.6 M8,13.4 L8,15 M1,8 L2.6,8 M13.4,8 L15,8" }, { "carpi", "M3.5,3.5 L12.5,12.5 M12.5,3.5 L3.5,12.5" },
-            { "yukari", "M3,10 L8,5 L13,10" }, { "asagi", "M3,6 L8,11 L13,6" } };
+            { "aktar", "M8,10.5 L8,1.5 M4.5,5 L8,1.5 L11.5,5 M4,8 L2.5,8 L2.5,14.5 L13.5,14.5 L13.5,8 L12,8" }, { "yukari", "M3,10 L8,5 L13,10" }, { "asagi", "M3,6 L8,11 L13,6" } };
         public static Path Glyph(string name, string color = "Soft", bool filled = false) {
             var p = new Path { Data = Geometry.Parse(icons[name]), Width = 16, Height = 16, Stretch = Stretch.None, StrokeThickness = 1.4, StrokeLineJoin = PenLineJoin.Round, StrokeStartLineCap = PenLineCap.Round, StrokeEndLineCap = PenLineCap.Round, VerticalAlignment = VerticalAlignment.Center };
             p.SetResourceReference(Shape.StrokeProperty, color); if (filled) p.SetResourceReference(Shape.FillProperty, color); return p;

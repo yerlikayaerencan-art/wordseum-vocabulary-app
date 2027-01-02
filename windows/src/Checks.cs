@@ -19,7 +19,7 @@ namespace DillerCemberi {
             try {
                 Text.Load(data, "tr", "tr");
                 Run("listeler", () => Lists(dir + "a", data)); Run("kartlar", () => Cards(dir + "b", data));
-                Run("yedek", () => Backup(dir + "c", data)); Run("okuma", () => Reading(dir + "d", data)); Run("sözlük", () => Dictionary(dir + "e", data, args));
+                Run("yedek", () => Backup(dir + "c", data)); Run("güncelleme ve Excel", () => Upgrade(dir + "g", data)); Run("okuma", () => Reading(dir + "d", data)); Run("sözlük", () => Dictionary(dir + "e", data, args));
             } finally { foreach (var d in Directory.GetDirectories(Path.GetTempPath(), Path.GetFileName(dir) + "*")) Directory.Delete(d, true); }
             Console.WriteLine(failed == 0 ? "SONUC: hepsi gecti" : "SONUC: " + failed + " hata");
             return failed == 0 ? 0 : 1;
@@ -67,7 +67,11 @@ namespace DillerCemberi {
             foreach (var c in s.State.Langs.ToList()) s.RemoveLang(c); Is(s.State.Langs.Count == 1, "son dil kalır");
             // Bozuk arşivin üstüne yazılmaz.
             var file = Path.Combine(dir, "Diller-Cemberi.json"); File.WriteAllText(file, "{bozuk");
-            s = new Store(dir, data); Is(s.Problem != null, "bozuk arşiv bildirilir"); s.AddLang("it"); Is(File.ReadAllText(file) == "{bozuk", "bozuk arşiv korunur");
+            var saved = Path.Combine(dir, "Diller-Cemberi-Yedekler"); int words = s.State.Words.Count;
+            s = new Store(dir, data); Is(s.Problem != null && s.State.Words.Count == words, "bozuk arşivde son yedek açılır"); Is(Directory.GetFiles(saved, "bozuk-*.json").Any(f => File.ReadAllText(f) == "{bozuk"), "bozuk arşiv saklanır");
+            s.AddLang("it"); s = new Store(dir, data); Is(s.Problem == null && s.State.Words.Count == words && s.State.Langs.Contains("it"), "kurtarılan arşiv yazılır");
+            File.WriteAllText(file, "{\"Version\":2}"); s = new Store(dir, data); Is(s.Problem != null, "yeni arşiv sürümü bildirilir"); s.AddLang("es"); Is(File.ReadAllText(file) == "{\"Version\":2}", "yeni arşiv sürümü korunur");
+            Directory.Delete(saved, true); File.WriteAllText(file, "{bozuk"); s = new Store(dir, data); s.AddLang("es"); Is(s.Problem != null && File.ReadAllText(file) == "{bozuk", "yedek yoksa bozuk arşive dokunulmaz");
         }
 
         static void Cards(string dir, string data) {
@@ -114,6 +118,27 @@ namespace DillerCemberi {
             var csv = s.ExportCsv(); var t = new Store(dir + "2", data); Is(t.ImportCsv("\uFEFF" + csv) == 21, "yedekten dönüş"); Is(t.Count("fr", "Kitap") == 20 && t.Find("arz", "بيت").Meaning == "ev, \"yuva\"", "alanlar korunur");
             Is(t.ImportCsv(csv) == 0, "ikinci alım boş"); int count = t.State.Words.Count;
             Is(Throws(() => t.ImportCsv("a,b")) && Throws(() => t.ImportCsv(csv + "\"Klingonca\",\"A1\",\"x\",\"\",\"\",\"y\",\"\",\"\"\r\n")) && Throws(() => t.ImportCsv(csv + "\"açık")) && t.State.Words.Count == count, "bozuk dosya hiçbir şey eklemez");
+        }
+
+        /// Eski sürümün listeleri, işaretleri ve kelimeleri dokuz dilde de kalır.
+        static void Upgrade(string dir, string data) {
+            var day = new DateTime(2027, 1, 2, 9, 0, 0); var s = new Store(dir, data, () => day);
+            foreach (var l in Lang.All) { s.CreateList(l.Code, "Gezi"); s.Add(new Word { Lang = l.Code, Term = l.IsChinese ? "测试旅" : "Zzword", Pinyin = l.IsChinese ? "cè" : "", Meaning = "a<b & \"c\"", Notes = "satır\nikinci", List = "Gezi" }); s.State.Marks[l.Code + "|eskikelime"] = "important"; }
+            s.ChangeState(x => x.Daily = false); var file = Path.Combine(dir, "Diller-Cemberi.json");
+            // 3.5 arşivi: sürüm alanı yok, bir liste adı da ayarlardan düşmüş.
+            var old = File.ReadAllText(file).Replace("\"App\":\"" + Store.AppVersion + "\",", "").Replace("\"Kelimelerim\",\"Gezi\"", "\"Kelimelerim\""); File.WriteAllText(file, old); Is(!old.Contains("\"App\""), "eski arşiv");
+            s = new Store(dir, data, () => day); var copy = Path.Combine(dir, "Diller-Cemberi-Yedekler", "surum-oncesi-" + Store.AppVersion + ".json");
+            Is(s.Problem == null && File.ReadAllText(copy) == old, "güncelleme öncesi kopya");
+            foreach (var l in Lang.All) Is(s.Settings(l.Code).Lists.Contains("Gezi") && s.Count(l.Code, "Gezi") == 1 && s.Marked(l.Code, "important").Any(w => w.Term == "eskikelime"), l.Key + " listeleri güncellemede kalır");
+            for (int i = 0; i < 20; i++) { day = day.AddDays(1); s.ChangeState(x => x.Daily = !x.Daily); } Is(File.Exists(copy) && File.ReadAllText(copy) == old, "kopya silinmez");
+
+            var bytes = Excel.Everything(s); using (var zip = new System.IO.Compression.ZipArchive(new MemoryStream(bytes))) {
+                var sheets = zip.Entries.Where(x => x.FullName.StartsWith("xl/worksheets/")).ToList(); Is(sheets.Count == 9, "her dil ayrı sayfada");
+                System.Xml.Linq.XNamespace n = "http://schemas.openxmlformats.org/spreadsheetml/2006/main";
+                foreach (var x in zip.Entries) using (var f = x.Open()) { var d = System.Xml.Linq.XDocument.Load(f); if (!sheets.Contains(x)) continue;
+                    var cells = d.Descendants(n + "t").Select(t => t.Value).ToList(); Is(cells.Contains("a<b & \"c\"") && cells.Contains("satır\nikinci") && cells.Contains("Gezi") && cells.Contains("eskikelime"), x.FullName + " içeriği"); }
+            }
+            var names = Excel.Names(new[] { "a/b", "A b", new string('x', 40), new string('x', 40), "" }); Is(names.Distinct().Count() == 5 && names.All(x => x.Length > 0 && x.Length <= 31), "sayfa adları");
         }
 
         static void Reading(string dir, string data) {

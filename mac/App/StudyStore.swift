@@ -199,8 +199,12 @@ final class StudyStore: ObservableObject {
             let manager = FileManager.default
             strokes = try HSK.resource("strokes", as: StrokeCatalog.self).characters
             if manager.fileExists(atPath: archiveFile.path) || customArchiveAccess {
-                let archive = try decoder.decode(LocalArchive.self, from: Data(contentsOf: archiveFile))
-                try install(archive)
+                let data = try Data(contentsOf: archiveFile)
+                do {
+                    let archive = try decoder.decode(LocalArchive.self, from: data)
+                    try install(archive)
+                    if archive.app != Self.version { keepCopyBeforeUpgrade(data) }
+                } catch { try recover(from: data, after: error) }
             } else {
                 secondEdition = Catalog(try HSK.resource("hsk2", as: [Word].self), lessons: "textbook-lessons")
                 bundledAdvancedWords = try HSK.resource("advanced", as: [AdvancedWord].self)
@@ -229,6 +233,39 @@ final class StudyStore: ObservableObject {
         if customArchiveAccess { archiveFile.deletingLastPathComponent().stopAccessingSecurityScopedResource() }
     }
 
+    /// Test paketinde sürüm yoktur.
+    static var version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "test"
+    private var backupFolder: URL { archiveFile.deletingLastPathComponent().appending(path: "Diller-Cemberi-Yedekler") }
+
+    /// Yeni sürüm ilk kez yazmadan önce eski arşivi olduğu gibi saklar. Günlük yedeklerle birlikte silinmez.
+    private func keepCopyBeforeUpgrade(_ data: Data) {
+        let copy = backupFolder.appending(path: "surum-oncesi-\(Self.version).json")
+        guard !FileManager.default.fileExists(atPath: copy.path) else { return }
+        do {
+            try FileManager.default.createDirectory(at: backupFolder, withIntermediateDirectories: true)
+            try data.write(to: copy, options: .atomic)
+        } catch { backupError = String(localized: "Otomatik yedek kaydedilemedi: \(error.localizedDescription)") }
+    }
+
+    /// Arşiv okunamıyorsa en yeni sağlam yedek açılır. Okunamayan dosya da saklanır.
+    private func recover(from broken: Data, after problem: Error) throws {
+        struct Header: Decodable { let version: Int }
+        // Daha yeni bir uygulamanın arşivi bozuk değildir, ona dokunulmaz.
+        if let header = try? JSONDecoder().decode(Header.self, from: broken), header.version > 1 { throw problem }
+        func date(_ file: URL) -> Date { (try? file.resourceValues(forKeys: [.contentModificationDateKey]).contentModificationDate) ?? .distantPast }
+        let backups = ((try? FileManager.default.contentsOfDirectory(at: backupFolder, includingPropertiesForKeys: [.contentModificationDateKey])) ?? [])
+            .filter { $0.pathExtension == "json" && !$0.lastPathComponent.hasPrefix("bozuk-") }.sorted { date($0) > date($1) }
+        for backup in backups {
+            guard let data = try? Data(contentsOf: backup), let archive = try? JSONDecoder().decode(LocalArchive.self, from: data) else { continue }
+            guard (try? install(archive)) != nil else { continue }
+            let stamp = Date.now.ISO8601Format().replacingOccurrences(of: ":", with: "-")
+            try broken.write(to: backupFolder.appending(path: "bozuk-\(stamp).json"), options: .atomic)
+            self.error = String(localized: "Arşiv okunamadı, son sağlam yedek açıldı: \(backup.lastPathComponent)")
+            return
+        }
+        throw problem
+    }
+
     private func install(_ archive: LocalArchive) throws {
         guard archive.version == 1, (1...6).contains(archive.study.level),
               !archive.hsk.isEmpty, Set(archive.hsk.map(\.hanzi)).count == archive.hsk.count,
@@ -239,7 +276,21 @@ final class StudyStore: ObservableObject {
         // Eski sürümlerdeki kişisel sözlük artık uygulamanın parçası değil.
         bundledAdvancedWords = archive.advanced.filter { $0.level != "Altın Sözlük" }.map { $0.level == "C2+" ? $0.moved(to: "C2") : $0 }
         state = archive.study
-        preferences = Self.upgraded(archive.preferences)
+        preferences = Self.withEveryList(Self.upgraded(archive.preferences))
+    }
+
+    /// Kelimesi olan her liste görünür kalır. Yeni sürümde adı kalkmış bir liste de kullanıcının listesi olur.
+    private static func withEveryList(_ old: DeckPreferences) -> DeckPreferences {
+        var updated = old
+        func keep(_ list: String, _ deck: Deck) {
+            guard !updated.collections(for: deck).contains(list) else { return }
+            updated.deckSettings = updated.deckSettings ?? [:]
+            updated.deckSettings![deck.rawValue, default: DeckSettings()].lists.append(list)
+        }
+        updated.customWords = old.customWords?.map { $0.level.trimmingCharacters(in: .whitespaces).isEmpty ? $0.moved(to: Deck.personalLevel) : $0 }
+        for word in updated.customWords ?? [] { keep(word.level, word.deck) }
+        for word in updated.chineseWords ?? [] { keep(word.list ?? Deck.personalLevel, .chinese) }
+        return updated
     }
 
     /// Listeler ve dil ayarları gelmeden önce kaydedilmiş arşivleri çevirir.
@@ -350,9 +401,12 @@ final class StudyStore: ObservableObject {
         let terms = Set(preferences.words(in: list, deck: deck))
         guard !terms.isEmpty else { return [] }
         let found = entries(for: deck).filter { terms.contains($0.term) }
-        // Yalnız öteki HSK sürümünde bulunan işaretli kelimeler de görünür.
-        let rest = deck == .chinese ? terms.subtracting(found.map(\.term)).compactMap(word) : []
-        return (found + rest.map { VocabularyEntry(deck: deck, term: $0.hanzi, pinyin: $0.pinyin, meaning: chineseMeaning($0)) })
+        // Yalnız öteki HSK sürümünde bulunan veya yeni sürümün listelerinden çıkmış işaretli kelimeler de görünür.
+        let rest = terms.subtracting(found.map(\.term)).map { term in
+            let word = deck == .chinese ? word(term) : nil
+            return VocabularyEntry(deck: deck, term: term, pinyin: word?.pinyin, meaning: word.map(chineseMeaning) ?? cachedMeaning(term, in: deck) ?? "")
+        }
+        return (found + rest)
             .sorted { $0.title.localizedStandardCompare($1.title) == .orderedAscending }
     }
 
@@ -866,6 +920,10 @@ final class StudyStore: ObservableObject {
             : (preferences.customWords ?? []).contains { $0.deck == deck && $0.term == term }
     }
 
+    func personalTerms(in deck: Deck) -> Set<String> {
+        deck == .chinese ? Set((preferences.chineseWords ?? []).map(\.term)) : Set((preferences.customWords ?? []).filter { $0.deck == deck }.map(\.term))
+    }
+
     /// Yalnız kullanıcının eklediği kelimeyi siler. Hazır kelimelere dokunmaz.
     func deleteWord(_ term: String, from deck: Deck) {
         guard isPersonal(term, in: deck) else { return }
@@ -1062,7 +1120,7 @@ final class StudyStore: ObservableObject {
 
     private func archiveData(state: StudyState, preferences: DeckPreferences) throws -> Data {
         try JSONEncoder().encode(LocalArchive(version: 1, study: state, preferences: preferences,
-                                             hsk: secondEdition.ordered, advanced: bundledAdvancedWords))
+                                             hsk: secondEdition.ordered, advanced: bundledAdvancedWords, app: Self.version))
     }
 
     func useArchiveFolderOnRestart(_ folder: URL) throws {
@@ -1331,7 +1389,7 @@ final class StudyStore: ObservableObject {
         state = newState
         preferences = updated
         do {
-            let backups = directory.appending(path: "Diller-Cemberi-Yedekler")
+            let backups = backupFolder
             try manager.createDirectory(at: backups, withIntermediateDirectories: true)
             let formatter = ISO8601DateFormatter()
             formatter.formatOptions = [.withFullDate]

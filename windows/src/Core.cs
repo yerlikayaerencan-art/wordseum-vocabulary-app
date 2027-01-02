@@ -83,6 +83,8 @@ namespace DillerCemberi {
 
     [DataContract] public sealed class State {
         [DataMember] public int Version = 1;
+        /// Arşivi son yazan uygulama sürümü. 3.6’dan önce yoktu.
+        [DataMember] public string App;
         [DataMember] public string Ui = "", Watch = "", Seed = Guid.NewGuid().ToString("N");
         [DataMember] public bool Ready, Daily = true;
         [DataMember] public List<string> Langs = new List<string> { "zh", "fr", "en" };
@@ -189,7 +191,10 @@ namespace DillerCemberi {
             Folder = folder; this.data = data; this.now = now ?? (() => DateTime.Now);
             State = new State();
             try {
-                if (File.Exists(Archive)) using (var f = File.OpenRead(Archive)) State = Repair(Json.Read<State>(f));
+                if (File.Exists(Archive)) {
+                    var old = File.ReadAllBytes(Archive);
+                    try { State = Open(old); if (State.App != AppVersion) KeepCopyBeforeUpgrade(old); } catch (Exception e) { if (!Recover(old)) throw new UserError(e.Message); }
+                }
                 readable = true;
             } catch (Exception e) { Problem = Text.T("Arşiv açılamadı. %@", e.Message); }
             try { if (File.Exists(MeaningFile)) using (var f = File.OpenRead(MeaningFile)) meanings = Json.Read<Dictionary<string, string>>(f) ?? meanings; } catch (Exception) { }
@@ -197,6 +202,29 @@ namespace DillerCemberi {
 
         string Archive { get { return Path.Combine(Folder, "Diller-Cemberi.json"); } }
         string MeaningFile { get { return Path.Combine(Folder, "Anlamlar.json"); } }
+
+        string Backups { get { return Path.Combine(Folder, "Diller-Cemberi-Yedekler"); } }
+        public static string AppVersion = typeof(Store).Assembly.GetName().Version.ToString(2);
+        static State Open(byte[] data) { using (var m = new MemoryStream(data)) return Repair(Json.Read<State>(m)); }
+
+        /// Yeni sürüm ilk kez yazmadan önce eski arşivi olduğu gibi saklar. Günlük yedeklerle birlikte silinmez.
+        void KeepCopyBeforeUpgrade(byte[] data) {
+            var copy = Path.Combine(Backups, "surum-oncesi-" + AppVersion + ".json");
+            try { if (!File.Exists(copy)) Json.Save(copy, data); } catch (Exception e) { Problem = Text.T("Kaydedilemedi: %@", e.Message); }
+        }
+        [DataContract] sealed class Header { [DataMember] public int Version; }
+        /// Arşiv okunamıyorsa en yeni sağlam yedek açılır. Okunamayan dosya da saklanır.
+        bool Recover(byte[] broken) {
+            // Daha yeni bir uygulamanın arşivi bozuk değildir, ona dokunulmaz.
+            try { using (var m = new MemoryStream(broken)) if (Json.Read<Header>(m).Version > 1) return false; } catch (Exception) { }
+            if (!Directory.Exists(Backups)) return false;
+            foreach (var file in Directory.GetFiles(Backups, "*.json").Where(f => !Path.GetFileName(f).StartsWith("bozuk-", StringComparison.Ordinal)).OrderByDescending(File.GetLastWriteTimeUtc)) {
+                State found; try { found = Open(File.ReadAllBytes(file)); } catch (Exception) { continue; }
+                Json.Save(Path.Combine(Backups, "bozuk-" + now().ToString("yyyy-MM-dd-HHmmss", CultureInfo.InvariantCulture) + ".json"), broken);
+                State = found; Problem = Text.T("Arşiv okunamadı, son sağlam yedek açıldı: %@", Path.GetFileName(file)); return true;
+            }
+            return false;
+        }
 
         /// Eksik alanlı veya elle değiştirilmiş arşiv de açılır.
         static State Repair(State s) {
@@ -213,6 +241,12 @@ namespace DillerCemberi {
             }
             s.Words = (s.Words ?? new List<Word>()).Where(w => w != null && Lang.Of(w.Lang) != null && !string.IsNullOrWhiteSpace(w.Term)).ToList();
             foreach (var w in s.Words) { w.Meaning = w.Meaning ?? ""; w.Grammar = w.Grammar ?? ""; w.Example = w.Example ?? ""; w.Pinyin = w.Pinyin ?? ""; w.Notes = w.Notes ?? ""; }
+            // Kelimesi olan her liste görünür kalır. Yeni sürümde adı kalkmış bir liste de kullanıcının listesi olur.
+            foreach (var w in s.Words) {
+                LangSettings x; if (!s.Settings.TryGetValue(w.Lang, out x) || x == null) s.Settings[w.Lang] = x = new LangSettings();
+                if (string.IsNullOrWhiteSpace(w.List)) w.List = x.Lists[0];
+                if (!Lang.Of(w.Lang).BuiltIn.Contains(w.List) && !x.Lists.Contains(w.List)) x.Lists.Add(w.List);
+            }
             s.Marks = s.Marks ?? new Dictionary<string, string>(); s.Cards = s.Cards ?? new Dictionary<string, Position>();
             s.Reviews = s.Reviews ?? new Dictionary<string, Review>(); s.Seed = s.Seed ?? "1"; s.Ui = s.Ui ?? ""; s.Watch = s.Watch ?? "";
             return s;
@@ -222,9 +256,9 @@ namespace DillerCemberi {
         void Save(bool notify = true) {
             shown.Clear();
             if (readable) try {
-                var bytes = Json.Write(State);
+                State.App = AppVersion; var bytes = Json.Write(State);
                 Json.Save(Archive, bytes);
-                var backups = Path.Combine(Folder, "Diller-Cemberi-Yedekler");
+                var backups = Backups;
                 Json.Save(Path.Combine(backups, now().ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) + ".json"), bytes);
                 foreach (var old in Directory.GetFiles(backups, "????-??-??.json").OrderByDescending(f => f, StringComparer.Ordinal).Skip(14)) File.Delete(old);
                 Problem = null;
@@ -302,8 +336,8 @@ namespace DillerCemberi {
         public void Show(string code, string list, bool on) { var p = ShownLists(code); if (on) p.Add(list); else p.Remove(list); SetShown(code, p); }
         public List<Word> Marked(string code, string mark) { 
             var all = Words(code).Where(w => Mark(code, w.Term) == mark).ToList();
-            // Yalnız öteki HSK sürümünde bulunan işaretli kelimeler de görünür.
-            if (code == "zh") { var found = new HashSet<string>(all.Select(w => w.Term)); foreach (var t in State.Marks.Where(m => m.Value == mark && m.Key.StartsWith("zh|", StringComparison.Ordinal)).Select(m => m.Key.Substring(3)).Where(t => !found.Contains(t))) { var w = Other(t); if (w != null) all.Add(w); } }
+            // Yalnız öteki HSK sürümünde bulunan veya yeni sürümün listelerinden çıkmış işaretli kelimeler de görünür.
+            { var found = new HashSet<string>(all.Select(w => w.Term)); foreach (var t in State.Marks.Where(m => m.Value == mark && m.Key.StartsWith(code + "|", StringComparison.Ordinal)).Select(m => m.Key.Substring(code.Length + 1)).Where(t => !found.Contains(t))) all.Add((code == "zh" ? Other(t) : null) ?? new Word { Lang = code, Term = t, List = "" }); }
             return all.OrderBy(w => w.Title, StringComparer.CurrentCulture).ToList(); }
         Word Other(string term) {
             List<Word> words; var s = Settings("zh"); var key = s.IsHsk3 ? "zh" : "zh3";

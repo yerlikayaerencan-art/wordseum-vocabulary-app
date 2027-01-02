@@ -35,6 +35,12 @@ namespace DillerCemberi {
             var lang = Lang.Of(code); bool ok = false; try { ok = Pc.Say(text, lang); } catch (Exception) { }
             if (!ok) Ui.Ask(Application.Current == null ? null : Application.Current.MainWindow, Text.T("%@ sesi bu bilgisayarda yok. Windows Ayarları → Saat ve dil → Konuşma bölümünden ekleyebilirsin.", lang.Name), Text.T("Tamam"));
         }
+        /// Excel dosyasının nereye kaydedileceğini sorar.
+        public static void SaveExcel(Window owner, string name, Func<byte[]> data) {
+            foreach (var c in Path.GetInvalidFileNameChars()) name = name.Replace(c, '-');
+            var d = new Microsoft.Win32.SaveFileDialog { FileName = name + ".xlsx", Filter = "Excel|*.xlsx" }; if (d.ShowDialog(owner) != true) return;
+            try { File.WriteAllBytes(d.FileName, data()); Ui.Ask(owner, Text.T("Excel dosyası kaydedildi."), Text.T("Tamam")); } catch (Exception e) { Ui.Ask(owner, Text.T("Kaydedilemedi: %@", e.Message), Text.T("Tamam")); }
+        }
         public static string Level(Word w) { 
             if (w.Lang != "zh") return Text.ListName(w.List ?? "");
             var at = w.Lesson == null ? null : Unit(w.Lesson);
@@ -186,7 +192,7 @@ namespace DillerCemberi {
         public DeckPage(Shell app, MainWindow window, Lang lang) {
             this.app = app; store = app.Store; this.lang = lang; none = Ui.Label("", 14, "Faint").Middle();
             move = Ui.Icon("klasor", Text.T("Listeye Taşı"), () => Parts.Open(Parts.MoveMenu(store, lang.Code, Chosen, Chosen().Count == 1 ? store.Find(lang.Code, Chosen()[0]).List : null), move), "Soft", false, false);
-            var head = window.Header(lang.Name, null, window.AddButton(), move, Ui.Icon("ayar", Text.T("Dil Ayarları"), () => { new LangSettingsDialog(app, window, lang).ShowDialog(); Refill(); })); ((StackPanel)head.Children[1]).Children.Add(count); Children.Add(head.Dock(Dock.Top));
+            var head = window.Header(lang.Name, null, window.AddButton(), move, Ui.Icon("aktar", Text.T("Görünen kelimeleri Excel’e aktar"), Export), Ui.Icon("ayar", Text.T("Dil Ayarları"), () => { new LangSettingsDialog(app, window, lang).ShowDialog(); Refill(); })); ((StackPanel)head.Children[1]).Children.Add(count); Children.Add(head.Dock(Dock.Top));
             System.Windows.Automation.AutomationProperties.SetName(search, Text.T("%@ kelimelerinde ara", lang.Name)); var hint = Ui.Label(Text.T("%@ kelimelerinde ara", lang.Name), 13, "Faint").At(10); hint.IsHitTestVisible = false; hint.TextWrapping = TextWrapping.NoWrap; var box = new Grid { Children = { search, hint } };
             search.TextChanged += (s, e) => { hint.Visibility = search.Text.Length == 0 ? Visibility.Visible : Visibility.Collapsed; typing.Stop(); typing.Start(); }; typing.Tick += (s, e) => { typing.Stop(); Refill(); };
             var filters = Ui.Pick(new[] { Ui.Item("all", Text.T("Tümü")), Ui.Item("mine", Text.T("Eklediklerim")), Ui.Item("important", Text.T("★ Yıldızlılar")), Ui.Item("known", Text.T("✕ Kara Liste")) }, "all", v => { filter = v; Refill(); }); Children.Add(new WrapPanel { Margin = new Thickness(28, 0, 24, 8), Children = { lists, filters.At(8, 0, 8), box } }.Dock(Dock.Top)); Children.Add(detail.Dock(Dock.Right));
@@ -195,6 +201,10 @@ namespace DillerCemberi {
         }
         static DataTemplate Template() {
             return (DataTemplate)System.Windows.Markup.XamlReader.Parse(@"<DataTemplate xmlns='http://schemas.microsoft.com/winfx/2006/xaml/presentation'><DockPanel><TextBlock DockPanel.Dock='Right' Text='{Binding Level}' FlowDirection='{Binding LevelFlow}' FontSize='12' Foreground='{DynamicResource Faint}' VerticalAlignment='Center' Margin='12,0,0,0'/><TextBlock DockPanel.Dock='Right' Text='{Binding Mark}' FontFamily='Segoe UI Symbol, Arial Unicode MS' Foreground='{DynamicResource Warn}' VerticalAlignment='Center'/><StackPanel><StackPanel Orientation='Horizontal'><TextBlock Text='{Binding Title}' FlowDirection='{Binding TitleFlow}' FontSize='16' FontWeight='SemiBold' FontFamily='Cambria, Georgia, Microsoft YaHei UI, Segoe UI'/><TextBlock Text='{Binding Pinyin}' FlowDirection='{Binding PinyinFlow}' Margin='10,0,0,0' Foreground='{DynamicResource Soft}' VerticalAlignment='Center'/></StackPanel><TextBlock Text='{Binding Meaning}' FlowDirection='{Binding MeaningFlow}' TextTrimming='CharacterEllipsis' HorizontalAlignment='Left'><TextBlock.Style><Style TargetType='TextBlock'><Setter Property='Foreground' Value='{DynamicResource Soft}'/><Style.Triggers><Trigger Property='Text' Value=''><Setter Property='Visibility' Value='Collapsed'/></Trigger></Style.Triggers></Style></TextBlock.Style></TextBlock></StackPanel></DockPanel></DataTemplate>");
+        }
+        void Export() {
+            var name = shown == "*" ? lang.Name : lang.Name + " - " + (shown.Contains("|") ? shown.Split('|')[0] + " " + Parts.Unit(shown.Split('|')[1]) : Text.ListName(shown));
+            Parts.SaveExcel(Window.GetWindow(this), name, () => Excel.Data(new[] { Excel.Of(store, lang.Code, list.Items.Cast<Line>().Select(l => l.Word), shown == "*" ? lang.Name : name.Substring(lang.Name.Length + 3)) }));
         }
         List<string> Chosen() { return list.SelectedItems.Cast<Line>().Select(l => l.Word.Term).ToList(); }
 
@@ -341,7 +351,7 @@ namespace DillerCemberi {
             var general = Ui.Column(Ui.Line(Text.T("Uygulama dili"), Ui.Pick(new[] { Ui.Item("", Text.T("Sistem dili")), }.Concat(Text.Interface), store.State.Ui, v => { app.Language(v); Ui.Direction(this); if (Owner != null) Ui.Direction(Owner); Dispatcher.BeginInvoke((Action)Draw); })), Ui.Check(Text.T("Her gün yeni kelime göster"), store.State.Daily, on => store.ChangeState(s => s.Daily = on)), Ui.Check(Text.T("Oturum açıldığında başlat"), starts, on => Pc.StartsWithWindows = on), Ui.Check(Text.T("Resme sağ tıklayınca “Wordseum’a ekle” görünsün"), menu, on => Pc.InImageMenu = on), Ui.Check(Text.T("Yeni ekran görüntülerinden kelime al"), store.State.Watch != "", Watch));
             if (store.State.Watch != "") general.Children.Add(Ui.Label(store.State.Watch, 12, "Soft")); general.Children.Add(Ui.Label(Text.T("Görüntüde kelime, anlam ve örnek varsa doğru dile eklenir. Emin olunamazsa sana sorulur. Görüntüler bilgisayarından çıkmaz."), 12, "Soft").At(0, 4));
             var order = new StackPanel(); var langs = store.Langs.ToList(); foreach (var l in langs) { var x = l; int i = langs.IndexOf(l); var p = new DockPanel { Margin = new Thickness(0, 3, 0, 3) }; p.Children.Add(Ui.Row(Ui.Icon("yukari", Text.T("Yukarı taşı"), () => { store.MoveLang(x.Code, -1); Draw(); }, "Soft", false, i > 0), Ui.Icon("asagi", Text.T("Aşağı taşı"), () => { store.MoveLang(x.Code, 1); Draw(); }, "Soft", false, i < langs.Count - 1)).Dock(Dock.Right)); p.Children.Add(Ui.Row(Ui.Mark(l, 22), Ui.Label(l.Name).At(10))); order.Children.Add(p); }
-            var data = Ui.Column(Ui.Row(Ui.Push(Text.T("Yedekle…"), Export), Ui.Push(Text.T("Dosyadan Kelime Al…"), Import).At(8)), Ui.Label(Text.T("Yedek dosyası Mac ve Windows sürümlerinde aynıdır."), 12, "Soft").At(0, 8), Ui.Label(Text.T("Kelimelerin yalnız bu bilgisayarda durur: %@", store.Folder), 12, "Soft").At(0, 4));
+            var data = Ui.Column(Ui.Push(Text.T("Excel’e Aktar…"), () => Parts.SaveExcel(this, "Wordseum", () => Excel.Everything(store))).At(0, 0, 0, 8), Ui.Row(Ui.Push(Text.T("Yedekle…"), Export), Ui.Push(Text.T("Dosyadan Kelime Al…"), Import).At(8)), Ui.Label(Text.T("Yedek dosyası Mac ve Windows sürümlerinde aynıdır."), 12, "Soft").At(0, 8), Ui.Label(Text.T("Kelimelerin yalnız bu bilgisayarda durur: %@", store.Folder), 12, "Soft").At(0, 4));
             Func<string, UIElement> head = t => Ui.Label(Text.T(t), 13, "Ink", true).At(0, 18, 0, 6);
             view.Content = Ui.Column(head("Genel"), Ui.Box(general, 14), head("Diller"), Ui.Box(order, 14), head("Arşiv"), Ui.Box(data, 14), head("Kaynaklar"), Ui.Box(Ui.Label(File.ReadAllText(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Veri", "kaynaklar.txt"), Encoding.UTF8).Trim(), 12, "Soft"), 14)).At(22, 4, 22, 22);
         }

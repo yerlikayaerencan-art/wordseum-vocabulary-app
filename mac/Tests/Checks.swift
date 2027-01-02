@@ -325,6 +325,7 @@ struct Checks {
         print("PASS  JSON backup and CSV reimport")
 
         try checkLists()
+        try checkUpgradeKeepsLists()
         checkReader()
         let german = Deck(rawValue: "Almanca")
         let frenchBefore = replay.preferences.words(in: .important, deck: .french)
@@ -605,6 +606,86 @@ struct Checks {
     }
 
     /// Kullanıcı listeleri, dil başına ayarlar ve hazır kelimeyi listeye alma.
+    /// Eski sürümün listeleri, işaretleri ve kelimeleri dokuz dilde de kalır. Excel dosyası hepsini taşır.
+    @MainActor static func checkUpgradeKeepsLists() throws {
+        let manager = FileManager.default, dir = manager.temporaryDirectory.appending(path: UUID().uuidString)
+        try manager.createDirectory(at: dir, withIntermediateDirectories: true)
+        defer { try? manager.removeItem(at: dir) }
+        let widget = dir.appending(path: "w.json"), file = dir.appending(path: "Diller-Cemberi.json"), backups = dir.appending(path: "Diller-Cemberi-Yedekler")
+        let all = Deck.catalog.map(\.deck)
+        precondition(all.count == 9)
+        func term(_ deck: Deck) -> String { deck == .chinese ? "测试旅" : "Zzword" }
+        func open() -> StudyStore { StudyStore(stateDirectory: dir, widgetFile: widget) }
+        var store = open()
+        for deck in all {
+            try store.createList("Gezi", in: deck)
+            let added = try store.accept(CaptureDraft(deck: deck, term: term(deck), meaning: "a<b & \"c\"", isSure: true, isNoun: false, list: "Gezi"))
+            precondition(added)
+            store.toggle(term(deck), in: deck, .known)
+        }
+        // 3.5 arşivi: sürüm alanı yok, liste adı ayarlardan düşmüş, yıldızlı kelime de yeni listelerde yok.
+        var archive = try JSONSerialization.jsonObject(with: Data(contentsOf: file)) as! [String: Any]
+        precondition(archive.removeValue(forKey: "app") as? String == StudyStore.version)
+        var preferences = archive["preferences"] as! [String: Any], settings = preferences["deckSettings"] as! [String: [String: Any]]
+        for key in settings.keys { settings[key]!["lists"] = [Deck.personalLevel] }
+        preferences["deckSettings"] = settings
+        var typed = try JSONDecoder().decode(DeckPreferences.self, from: JSONSerialization.data(withJSONObject: preferences))
+        for deck in all { typed.lists![deck]!["eskikelime"] = .important }
+        archive["preferences"] = try JSONSerialization.jsonObject(with: JSONEncoder().encode(typed))
+        let old = try JSONSerialization.data(withJSONObject: archive)
+        try old.write(to: file)
+        store = open()
+        let copy = backups.appending(path: "surum-oncesi-\(StudyStore.version).json")
+        func same(_ url: URL, _ data: Data) throws -> Bool { try Data(contentsOf: url) == data }
+        do { let kept = try same(copy, old); precondition(store.error == nil && store.backupError == nil && kept) }
+        for deck in all {
+            precondition(store.settings(for: deck).lists.contains("Gezi") && store.personalList(of: term(deck), in: deck) == "Gezi", deck.rawValue)
+            precondition(store.list(of: term(deck), in: deck) == .known && store.marked(.important, in: deck).map(\.term) == ["eskikelime"], deck.rawValue)
+        }
+        // Daha sonraki kayıtlar ve açılışlar o kopyaya dokunmaz.
+        store.setDaily(false); store = open()
+        do { let kept = try same(copy, old); precondition(kept) }
+
+        // Excel: geçerli ZIP, her dil ayrı sayfa, özel işaretler bozulmaz.
+        let excel = dir.appending(path: "liste.xlsx")
+        try store.excelFile().write(to: excel)
+        func unzip(_ arguments: [String]) throws -> (Int32, String) {
+            let process = Process(), pipe = Pipe()
+            process.executableURL = URL(fileURLWithPath: "/usr/bin/unzip"); process.arguments = arguments; process.standardOutput = pipe
+            try process.run()
+            let text = String(decoding: pipe.fileHandleForReading.readDataToEndOfFile(), as: UTF8.self)
+            process.waitUntilExit()
+            return (process.terminationStatus, text)
+        }
+        do { let test = try unzip(["-tq", excel.path]); precondition(test.0 == 0, test.1) }
+        for (index, _) in store.excelDecks.enumerated() {
+            let sheet = try unzip(["-p", excel.path, "xl/worksheets/sheet\(index + 1).xml"]).1
+            let cells = try XMLDocument(xmlString: sheet).nodes(forXPath: "//*[local-name()='t']").compactMap(\.stringValue)
+            precondition(["a<b & \"c\"", "Gezi", "eskikelime"].allSatisfy(cells.contains), "Excel sayfası \(index + 1)")
+        }
+        precondition(Set(store.excelDecks) == Set(all))
+        let names = Excel.names(["a/b", "A b", String(repeating: "x", count: 40), String(repeating: "x", count: 40), ""])
+        precondition(Set(names).count == 5 && names.allSatisfy { !$0.isEmpty && $0.utf16.count <= 31 })
+
+        // Bozuk arşivde son yedek açılır, daha yeni sürümün arşivine dokunulmaz.
+        try Data("{bozuk".utf8).write(to: file)
+        store = open()
+        precondition(store.error != nil && all.allSatisfy { store.personalList(of: term($0), in: $0) == "Gezi" })
+        let broken = try manager.contentsOfDirectory(at: backups, includingPropertiesForKeys: nil).first { $0.lastPathComponent.hasPrefix("bozuk-") }!
+        do { let kept = try same(broken, Data("{bozuk".utf8)); precondition(kept) }
+        store = open()
+        precondition(store.error == nil && store.personalList(of: term(.english), in: .english) == "Gezi")
+        let newer = Data(#"{"version":2}"#.utf8)
+        try newer.write(to: file)
+        store = open(); store.setDaily(true)
+        do { let kept = try same(file, newer); precondition(store.error != nil && kept) }
+        try manager.removeItem(at: backups)
+        try Data("{bozuk".utf8).write(to: file)
+        store = open(); store.setDaily(true)
+        do { let kept = try same(file, Data("{bozuk".utf8)); precondition(store.error != nil && kept) }
+        print("PASS  Lists, marks and words of all nine languages survive an upgrade, recovery from backup, Excel export")
+    }
+
     @MainActor static func checkLists() throws {
         let dir = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
         try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)

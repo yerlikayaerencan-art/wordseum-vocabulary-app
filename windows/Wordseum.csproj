@@ -11,7 +11,7 @@
     <Prefer32Bit>false</Prefer32Bit>
     <AssemblyName>Wordseum</AssemblyName>
     <RootNamespace>DillerCemberi</RootNamespace>
-    <Version>3.5.0</Version>
+    <Version>3.6.0</Version>
     <Product>Wordseum</Product>
     <AssemblyTitle>Wordseum</AssemblyTitle>
     <ApplicationIcon>app.ico</ApplicationIcon>
@@ -32,6 +32,7 @@
     <None Include="$(Ortak)/Data/*.tsv;$(Ortak)/Data/advanced.json;$(Ortak)/Data/hsk?.json;$(Ortak)/Data/textbook-lessons*.json;$(Ortak)/Shared/Diller/ceviri.tsv;Veri/*" LinkBase="Veri" CopyToOutputDirectory="PreserveNewest" />
     <Reference Include="System.Runtime.Serialization" />
     <Reference Include="System.Speech" />
+    <Reference Include="System.IO.Compression" />
     <EmbeddedResource Include="app.ico" LogicalName="app.ico" />
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net48" Version="1.0.3" PrivateAssets="all" />
   </ItemGroup>

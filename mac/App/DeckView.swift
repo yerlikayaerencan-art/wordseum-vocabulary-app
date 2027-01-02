@@ -1,4 +1,5 @@
 import SwiftUI
+import UniformTypeIdentifiers
 
 /// Tek dilin kendi listesi.
 struct DeckView: View {
@@ -86,6 +87,10 @@ struct DeckView: View {
                 Menu { ListButtons(store: store, deck: deck, terms: selection) } label: { Label("Listeye Taşı", systemImage: "folder") }
                     .disabled(selection.isEmpty).help("Seçili kelimeleri başka listeye taşı")
             }
+            ToolbarItem {
+                Button(action: export) { Label("Excel’e Aktar…", systemImage: "square.and.arrow.up") }
+                    .disabled(entries.isEmpty).help("Görünen kelimeleri Excel’e aktar")
+            }
             ToolbarItem { Button { editing = true } label: { Label("Dil Ayarları", systemImage: "slider.horizontal.3") }.help("\(deck.name) ayarları") }
         }
         .sheet(isPresented: $editing) { DeckSettingsView(store: store, deck: deck) }
@@ -99,6 +104,12 @@ struct DeckView: View {
         .inspector(isPresented: Binding(get: { selected != nil }, set: { if !$0 { selection = [] } })) {
             if let entry = selected { WordDetail(store: store, entry: entry).inspectorColumnWidth(min: 240, ideal: 290, max: 380) }
         }
+    }
+
+    private func export() {
+        let name = collection == Deck.everything ? deck.name : Deck.listName(collection)
+        let file = collection == Deck.everything ? deck.name : "\(deck.name) - \(name)"
+        do { _ = try ExcelPanel.save(named: file) { Excel.data([store.excelSheet(visible, in: deck, name: name)]) } } catch { store.showError(error) }
     }
 
     private var selected: VocabularyEntry? {
@@ -116,7 +127,7 @@ struct DeckView: View {
     private var visible: [VocabularyEntry] {
         let all = store.entries(for: deck)
         let lists = store.preferences.lists?[deck] ?? [:]
-        let mine = filter == .mine ? Set(all.filter { store.isPersonal($0.term, in: deck) }.map(\.term)) : []
+        let mine = filter == .mine ? store.personalTerms(in: deck) : []
         let own = deck != .chinese ? nil : (store.preferences.chineseWords ?? []).reduce(into: [String: String]()) { $0[$1.term] = $1.list ?? Deck.personalLevel }
         return all.filter { entry in
             if collection != Deck.everything {
@@ -134,6 +145,18 @@ struct DeckView: View {
             return query.isEmpty || entry.term.localizedStandardContains(query) || entry.meaning.localizedStandardContains(query)
                 || (entry.pinyin ?? "").localizedStandardContains(query)
         }
+    }
+}
+
+/// Excel dosyasının nereye kaydedileceğini sorar.
+enum ExcelPanel {
+    @MainActor static func save(named name: String, _ data: () -> Data) throws -> Bool {
+        let panel = NSSavePanel()
+        panel.allowedContentTypes = [UTType(filenameExtension: "xlsx") ?? .data]
+        panel.nameFieldStringValue = name.replacingOccurrences(of: "/", with: "-").replacingOccurrences(of: ":", with: "-") + ".xlsx"
+        guard panel.runModal() == .OK, let url = panel.url else { return false }
+        try data().write(to: url, options: .atomic)
+        return true
     }
 }
 

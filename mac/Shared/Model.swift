@@ -825,6 +825,8 @@ struct LocalArchive: Codable {
     let preferences: DeckPreferences
     let hsk: [Word]
     let advanced: [AdvancedWord]
+    /// Arşivi son yazan uygulama sürümü. 3.6’dan önce yoktu.
+    var app: String?
 }
 
 struct VocabularyReview: Codable, Equatable {
